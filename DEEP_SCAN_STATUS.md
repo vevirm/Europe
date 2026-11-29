@@ -6,40 +6,40 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **3414** (Main **1488** + Historical **1926**)
-- Automatic queue still needing V2 verification: **139** (Main **45** + Historical **94**)
-- Currently assigned to workers: **72** (Main **40** + Historical **32**)
-- Bounded access-recovery retries still eligible: **11**
+- Authoritative V2 verified: **3444** (Main **1490** + Historical **1954**)
+- Automatic queue still needing V2 verification: **109** (Main **43** + Historical **66**)
+- Currently assigned to workers: **72** (Main **7** + Historical **65**)
+- Bounded access-recovery retries still eligible: **15**
 - Dropped after three failed recovery passes (archived): **204**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **67**
+- Automatic queue pending and not yet assigned: **37**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261129T114004Z-8735a8947212`
+- Current package: `worker-a-20261129T123342Z-ee3fa5b67277`
 - Assigned unresolved records: **36**
-  1. `link:https://economy-finance.ec.europa.eu/publications/who-finances-whom-europe-revamped-finflows-coherent-dataset-domestic-and-cross-border-financial_en` — Who Finances Whom in Europe? The Revamped Finflows: A Coherent Dataset on Domestic and Cross Border Financial Investment Stocks and Flows
-  2. `link:https://doi.org/10.1007/s43681-026-01538-w` — Algorithmic equity and digital jurisprudence: contestable AI, cybersecurity, and blockchain evidence in contemporary justice systems
-  3. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=367eefb5-e9a5-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Preparation of the Competitiveness Council (Internal Market, Industry, Research, and Space) on 3 December 2026: Regulation on accelerating industrial capacity and decarbonisation (Industrial Accelerator Act) - Policy debate - Publications Office of the EU
-  4. `link:https://doi.org/10.1016/j.sciaf.2026.e03765` — Do droughts cross borders? Climate-induced agricultural import demand and deforestation leakage
-  5. `link:https://www.ispionline.it/en/publication/after-the-dust-settles-rethinking-the-mena-region-252082` — MED 2026: What Lies Ahead for Mediterranean Security? | ISPI
-  6. `link:https://data.consilium.europa.eu/doc/document/ST-16058-2026-INIT/en/pdf` — 16058/26 2 ANNEX COMPET.1 EN ANNEX Industrial Accelerator Act: Strengthening Europe’s Resilience Time is of the essence for European industry.
-  7. `link:https://doi.org/10.1016/j.inteco.2026.100765` — Trade and Climate Policy Interactions: The Case of an EU-India FTA and a Carbon Border Adjustment Mechanism
-  8. `link:https://doi.org/10.1177/22779779261505227` — Implementing Corporate Sustainability Due Diligence Within the Governance Practices of Finnish State-owned Enterprises
+  1. `historical:id:cd7aca6b026107fa` — Economic security: The strategic argument for Ukraine’s EU membership
+  2. `historical:id:fe3ab3aaa79c043a` — EU-Mongolia Relations: Toward a Strategic Partnership
+  3. `historical:id:d47d737421d21fce` — Why the proposed Brussels buyers club to procure critical minerals is a bad idea
+  4. `historical:id:88070538e26b35bb` — What can the European Union learn from America's COVID-19 vaccine supply chain policy?
+  5. `historical:id:4a9823e97c03f580` — Conference Report CFIS 2022 - CELIS Institute
+  6. `historical:id:0d2f248c9ec50cab` — Smart diversification: Economic security through diplomacy
+  7. `historical:id:d11c36385a3b8e9a` — Russia’s defeat in Ukraine must be the top transatlantic priority
+  8. `historical:id:7a79ed6d8d245c95` — G7: Exit globalisation, enter the like-minded and economic security?
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261129T114013Z-8ab995065450`
+- Current package: `worker-b-20261129T123353Z-7d02d5b81b11`
 - Assigned unresolved records: **36**
-  1. `link:https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en` — BATTLEVERSE's first open cascade call attracts over 400 proposals from across Europe
-  2. `link:https://cordis.europa.eu/article/id/468814-holistic-digital-ecosystems-for-more-sustainable-mining` — Holistic digital ecosystems for more sustainable mining
-  3. `historical:id:abc19d04b889dc2e` — Chinese investment rises to 7-year high - Chinese FDI in Europe: 2025 Update
-  4. `historical:id:5264b9f2ebc43272` — Beyond Tariffs & Subsidies - How China's EV Dominance is Shaping EU Trade Strategy - Egmont Institute
-  5. `historical:id:7e526e8f00e2e882` — Trade and economic security - Institut Jacques Delors
-  6. `historical:id:a9043a5474b2421a` — CELIS Update on Investment Screening and Economic Security – April 2026 - CELIS Institute
-  7. `historical:id:9e77e71468b556a9` — Can – and should – the EU align with US economic security policy? - CELIS Institute
-  8. `historical:id:246694f29b67a566` — The Public Procurement Act: How Economic Security Considerations and Industrial Policy Increasingly Shape EU Procurement Law - CELIS Institute
+  1. `historical:id:665273fed080fd93` — Fostering Europe’s Strategic Autonomy - Digital sovereignty for growth, rules and cooperation
+  2. `historical:id:212b341bf6cb0a69` — Fostering Europe’s Strategic Autonomy - A question of purpose and action
+  3. `historical:id:a2c99ab8b8054146` — Fostering Europe’s Strategic Autonomy - A new Agenda for Trade and Investment
+  4. `historical:id:20c3513e753e3598` — THE ROLE OF THE EUROPEAN UNION FOR THE SETTLEMENT OF THE CONFLICT IN SYRIA
+  5. `historical:id:7f8ec3233587e102` — The EU–Japan cooperation: sluggish but gradual and stable road to strategic partnership
+  6. `historical:id:62cf629ac4d80465` — Myanmar: Open for Business or Closed by Sanctions?
+  7. `historical:id:1822648267fbfb5a` — The EU-Japan Economic Partnership Agreement: Second Best Option or New Generation of Preferential Trade Arrangements?
+  8. `historical:id:624a760c665b4230` — The EU, China and Their Changing Relations
   - … plus 28 more in the package manifest
 
 ### Worker SINGLE
