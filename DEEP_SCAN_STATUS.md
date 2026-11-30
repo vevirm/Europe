@@ -6,28 +6,21 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **3491** (Main **1521** + Historical **1970**)
-- Automatic queue still needing V2 verification: **88** (Main **21** + Historical **67**)
-- Currently assigned to workers: **44** (Main **10** + Historical **34**)
+- Authoritative V2 verified: **3532** (Main **1531** + Historical **2001**)
+- Automatic queue still needing V2 verification: **46** (Main **10** + Historical **36**)
+- Currently assigned to workers: **10** (Main **5** + Historical **5**)
 - Bounded access-recovery retries still eligible: **21**
-- Dropped after three failed recovery passes (archived): **204**
+- Dropped after three failed recovery passes (archived): **205**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **44**
+- Automatic queue pending and not yet assigned: **36**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261130T130017Z-abd4c8b5fc83`
-- Assigned unresolved records: **36**
-  1. `historical:id:665273fed080fd93` — Fostering Europe’s Strategic Autonomy - Digital sovereignty for growth, rules and cooperation
-  2. `historical:id:212b341bf6cb0a69` — Fostering Europe’s Strategic Autonomy - A question of purpose and action
-  3. `historical:id:a2c99ab8b8054146` — Fostering Europe’s Strategic Autonomy - A new Agenda for Trade and Investment
-  4. `historical:id:20c3513e753e3598` — THE ROLE OF THE EUROPEAN UNION FOR THE SETTLEMENT OF THE CONFLICT IN SYRIA
-  5. `historical:id:7f8ec3233587e102` — The EU–Japan cooperation: sluggish but gradual and stable road to strategic partnership
-  6. `historical:id:62cf629ac4d80465` — Myanmar: Open for Business or Closed by Sanctions?
-  7. `historical:id:1822648267fbfb5a` — The EU-Japan Economic Partnership Agreement: Second Best Option or New Generation of Preferential Trade Arrangements?
-  8. `historical:id:624a760c665b4230` — The EU, China and Their Changing Relations
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261130T130335Z-0d5c3b67b805`
+- Assigned unresolved records: **2**
+  1. `historical:id:cc6907d9a775500f` — Report: 5G set for 2021 investment boom | – Advanced Television - CELIS Institute — recovery attempt 2/3
+  2. `historical:id:b5407abbf447371f` — France: New plant won’t change Huawei 5G phase-out – POLITICO.eu - CELIS Institute — recovery attempt 2/3
 
 ### Worker B
 - Current package: `worker-b-20261130T130022Z-96bfe56dc878`
