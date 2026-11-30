@@ -7,37 +7,40 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **3475** (Main **1521** + Historical **1954**)
-- Automatic queue still needing V2 verification: **78** (Main **12** + Historical **66**)
-- Currently assigned to workers: **42** (Main **10** + Historical **32**)
+- Automatic queue still needing V2 verification: **104** (Main **21** + Historical **83**)
+- Currently assigned to workers: **62** (Main **11** + Historical **51**)
 - Bounded access-recovery retries still eligible: **20**
 - Dropped after three failed recovery passes (archived): **204**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **36**
+- Automatic queue pending and not yet assigned: **42**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261129T123728Z-d49e466e1949`
-- Assigned unresolved records: **6**
-  1. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=38d67121-ea10-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Semiconductor industrial policy - Publications Office of the EU — recovery attempt 2/3
-  2. `link:https://doi.org/10.1080/1523908x.2026.2753155` — The geopolitics of green industrial policy integration: comparing divergent pathways and functional convergence in EU and South Korean hydrogen strategies — recovery attempt 2/3
-  3. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnpuc0FCRzZjNXFLRFJWSk02YlZ2SkVlV1ZsWTd0ck9Vdnh5bjFuMGc3UHBSdWlFSFpqbkU5dWNjUFV3dWFoTFJLdWZ5RVBWUzUwNWxxQnlIQV95aVhMQnFZSzk5dWpXV1NjTWVSem04ZmsyakVFczBxcUhUdTByTEpDblI?oc=5` — EU weighs tighter export controls to prevent battery waste going to China — recovery attempt 2/3
-  4. `link:https://doi.org/10.1080/00396338.2026.2755240` — Establishing Hybrid Deterrence in Europe — recovery attempt 2/3
-  5. `link:https://doi.org/10.1080/23745118.2026.2770746` — Governing strategic interdependence in EU–China relations: Spain’s differentiated de-risking — recovery attempt 2/3
-  6. `historical:id:72b669ea25c812b4` — EU must address FDI screening weaknesses, bloc’s top auditor says – Global Competition Review - CELIS Institute — recovery attempt 2/3
+- Current package: `worker-a-20261130T121301Z-1f32dc2659ff`
+- Assigned unresolved records: **44**
+  1. `link:https://doi.org/10.2478/ie-2026-0039` — Green Transition, Energy and Economic Security: An Avoidable Dilemma
+  2. `link:https://doi.org/10.2478/ie-2026-0032` — Tracking the EU Clean Industrialisation Process: A Focus on Batteries and Electric Vehicles
+  3. `link:https://doi.org/10.1016/j.ssaho.2026.104039` — Socio-economic performance, the energy crisis, and trust in government: Evidence from the Russia–Ukraine conflict in Europe
+  4. `link:https://doi.org/10.1111/jwip.70047` — Green trademarks as a tool for Greenwashing: Rethinking India's Legal framework for Sustainable claims
+  5. `link:https://doi.org/10.1017/sus.2026.10078` — Deradicalizing transformations: how EU green transition neutralizes degrowth, justice, and decoloniality
+  6. `link:https://doi.org/10.2478/ie-2026-0040` — Europe’s Twin Imperative: Securing Energy Supply While Advancing Climate Goals
+  7. `link:https://wiiw.ac.at/publications-2-all-all-all-10-year-desc-0-.html` — wiiw Research Reports
+  8. `link:https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc?oc=5` — PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash
+  - … plus 36 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261129T123353Z-7d02d5b81b11`
-- Assigned unresolved records: **36**
-  1. `historical:id:665273fed080fd93` — Fostering Europe’s Strategic Autonomy - Digital sovereignty for growth, rules and cooperation
-  2. `historical:id:212b341bf6cb0a69` — Fostering Europe’s Strategic Autonomy - A question of purpose and action
-  3. `historical:id:a2c99ab8b8054146` — Fostering Europe’s Strategic Autonomy - A new Agenda for Trade and Investment
-  4. `historical:id:20c3513e753e3598` — THE ROLE OF THE EUROPEAN UNION FOR THE SETTLEMENT OF THE CONFLICT IN SYRIA
-  5. `historical:id:7f8ec3233587e102` — The EU–Japan cooperation: sluggish but gradual and stable road to strategic partnership
-  6. `historical:id:62cf629ac4d80465` — Myanmar: Open for Business or Closed by Sanctions?
-  7. `historical:id:1822648267fbfb5a` — The EU-Japan Economic Partnership Agreement: Second Best Option or New Generation of Preferential Trade Arrangements?
-  8. `historical:id:624a760c665b4230` — The EU, China and Their Changing Relations
-  - … plus 28 more in the package manifest
+- Current package: `worker-b-20261130T121316Z-3f0bc1228059`
+- Assigned unresolved records: **18**
+  1. `historical:id:732e290285677a0e` — Spreading ‘green’ infrastructural harm: mapping conflicts and socio-ecological disruptions within the European Union’s transnational energy grid
+  2. `historical:id:fd83da8c2ebf0854` — A Key Development In M&A: Spanish FDI Screening – Law.com - CELIS Institute
+  3. `historical:id:0ebea08e5d1969b8` — COVID-19 And The Global Tightening Of The FDI Screening – Government, Public Sector – India – Mondaq News Alerts - CELIS Institute
+  4. `historical:id:407a8f8a6a8b6d72` — Extraterritorial sanctions with a Chinese trademark – CEPS
+  5. `historical:id:bc9517e8003a53a8` — Extraterritorial sanctions on trade and investments and European responses – CEPS
+  6. `historical:id:6b8e338dd530b038` — The EU-US Trade and Technology Council: Mapping the challenges and opportunities for transatlantic cooperation on trade, climate and digital
+  7. `historical:id:bdf9f28667e9c030` — Russia’s destabilisation of Ukraine: A litmus test for transatlantic partners
+  8. `historical:id:d9ef8873038a5e8c` — Requesting Trade Sanctions? The European Parliament and the Generalized Scheme of Preferences
+  - … plus 10 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
