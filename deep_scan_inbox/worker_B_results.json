@@ -1,0 +1,821 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261201T125737Z-b6c04ce4c4f5",
+  "results": [
+    {
+      "record_key": "historical:id:708d852398036b32",
+      "source_hash": "1c8b9b7b",
+      "identity_hash": "c5a7f175bc7eec81",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.epc.eu/publication/EUs-quest-for-energy-security-2521dc/: package retrieval limited; matching alternate source examined"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://www.files.ethz.ch/isn/189047/pub_5374_eu_s_quest_for_energy_security.pdf: matching source recovered and inspected"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_or_repository_document",
+            "url": "https://www.files.ethz.ch/isn/189047/pub_5374_eu_s_quest_for_energy_security.pdf",
+            "title": "EU's quest for energy security - What role for the Energy Union?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Identity matched against title, issuing source and publication metadata in https://www.files.ethz.ch/isn/189047/pub_5374_eu_s_quest_for_energy_security.pdf. Matching recovered source inspected. Historical diagnosis and recommendations; not evidence of current import shares."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_ECONSEC",
+        "reason": "Direct historical evidence on European energy security and supplier leverage."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Annika Hedberg",
+          "date": "2015-03-03"
+        },
+        "unset": [],
+        "reason": "Bibliographic details in the cited matching primary publication."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Energy Union as a response to supply vulnerability",
+      "reader_what": "Hedberg argues that bilateral energy deals and fragmented national policies weaken the EU’s ability to address import dependence.",
+      "reader_why": "Cross-border energy coordination can strengthen the EU’s position toward external suppliers.",
+      "reader_more": "The 2015 brief examines dependence on imported energy, particularly from Russia, and shortcomings of national approaches. It argues for a more coherent Energy Union.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "Hedberg argues that bilateral energy deals and fragmented national policies weaken the EU’s ability to address import dependence.",
+        "method_or_basis": "Policy brief using EU import data and analysis of energy market and policy coordination.",
+        "qualification": "Historical diagnosis and recommendations; not evidence of current import shares.",
+        "radar_relevance": "Direct historical evidence on European energy security and supplier leverage.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.supply_resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Annika Hedberg",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "intention",
+          "status_date": "2015-03-03",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Historical diagnosis and recommendations; not evidence of current import shares.",
+          "text": "Hedberg argues that bilateral energy deals and fragmented national policies weaken the EU’s ability to address import dependence.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.bruegel.org/first-glance/moving-closer-eu-uk-economic-and-security-relationship",
+      "source_hash": "6ae3a944",
+      "identity_hash": "6f8097367e0645fe",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.bruegel.org/first-glance/moving-closer-eu-uk-economic-and-security-relationship: package reports no substantive text; direct access unsuccessful"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact title confirmed in Bruegel outlet and author indexing."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Search Zettelmeyer + EU-UK economic and security relationship + November 2026 found author listing and Bruegel-linked announcement."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "Bruegel first-glance page returned 403; Muck Rack profile open did not expose the current article."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Two searches for Bruegel Zettelmeyer November article and EU-UK economic security relationship repository yielded official summit documents and link previews, not the matching article. The official summit statement is a different work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://muckrack.com/jeromin-zettelmeyer/articles",
+            "title": "Moving closer: the EU-UK economic and security relationship",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Third-attempt hard-final pass: Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Two searches for Bruegel Zettelmeyer November article and EU-UK economic security relationship repository yielded official summit documents and link previews, not the matching article. The official summit statement is a different work."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=b20bca19-e82f-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "01d1fb47",
+      "identity_hash": "9c4bb778f1cabfa4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Package supplied Publications Office download returned a 404 page; title confirmed via Austrian registry."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact title confirmed in Austrian parliamentary EU document registry."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Search WK 17818/26 and 2026/0273(COD) matched the title and Council date 17 November 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "Austrian Parliament registry entry marks Council document WK 17818/26 LIMITE; no substantive document text accessible."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Search WK 17818/26 Council document and separate search b20bca19-e82f-11f1-b745-01aa75ed71a1 returned registry references, not an accessible copy. No attempt to bypass restrictions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/104142",
+            "title": "Presidency Flash for the Working Party on Competitiveness and Growth (Internal Market) on 24-25 November 2026 - Publications Office of the EU",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Third-attempt hard-final pass: Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Search WK 17818/26 Council document and separate search b20bca19-e82f-11f1-b745-01aa75ed71a1 returned registry references, not an accessible copy. No attempt to bypass restrictions."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxQbkF3U1dUMGY4ZkV6NDUtOUNQTXloME80UXFxTmg5cnd6c0ctRVhaQ25MZ1pzZHZSclZGWjN2WW1vNEZnZUlIamJMbWViZTM1WXF2VEltWFZEcVhvNVpISjhibm53Snc4NjNSZDhfb3BCMzAxcmtuZ3B2OGhndk9UbGVNYkc?oc=5",
+      "source_hash": "9d33a1d5",
+      "identity_hash": "eb91e479a652e364",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Google News RSS route supplied no text in package; canonical FT title recovered but subscription required."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact title found at Financial Times canonical URL."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Search White Pfeifer Kirchfeld + November 26 2026 returned matching FT article and author listings."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "Canonical FT page opened but displayed subscription requirement; RUSI article reference links to same FT article."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Search FT article identifier for syndication and distinct title/author search returned RUSI reference and Dealroom secondary summary, not matching accessible original. No paywall bypass."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://www.ft.com/content/651b89f5-7262-43e8-a022-a068b935950b",
+            "title": "European arms makers race to untangle supply chains from China and US",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Third-attempt hard-final pass: Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Search FT article identifier for syndication and distinct title/author search returned RUSI reference and Dealroom secondary summary, not matching accessible original. No paywall bypass."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "C",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:0533a12327b52abd",
+      "source_hash": "43fbc078",
+      "identity_hash": "3ce077157400959a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.bruegel.org/working-paper/financing-europes-satellite-infrastructure: package reports no substantive text; direct access unsuccessful"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact title found in Bruegel working-paper record on RePEc."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Frieda and Wolff authors confirmed by Scilit and RePEc metadata; working paper 31/2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "Bruegel landing page and PDF inaccessible; DOI 10.64153/mrrp2861 also inaccessible."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Two searches for authors and paper number, and DOI repository, located abstract and secondary coverage, not accessible matching full text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://ideas.repec.org/p/bre/wpaper/node_12720.html",
+            "title": "Financing Europe’s satellite infrastructure",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Two searches for authors and paper number, and DOI repository, located abstract and secondary coverage, not accessible matching full text."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:83e7094366642e32",
+      "source_hash": "5ce6c750",
+      "identity_hash": "9847847a754652d9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://celis.institute/belgium-two-years-of-the-new-fdi-screening-regime-global-competition-review/: package reports no substantive text; direct access unsuccessful"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact title found on Global Competition Review and its co-published Lexology article."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Vincent Reijns, Van Bael & Bellis, 23 October 2025 confirmed in GCR and Lexology metadata."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "CELIS route unavailable; GCR and Lexology article opens returned 403."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Search author and law-firm site returned related updates and a different 2027 contribution, not an accessible copy of the exact 2025 article."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://globalcompetitionreview.com/hub/foreign-direct-investment-regulation-hub-archived/fifth-edition/article/belgium-two-years-of-the-new-fdi-screening-regime",
+            "title": "Belgium: two years of the new FDI screening regime – Global Competition Review - CELIS Institute",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Search author and law-firm site returned related updates and a different 2027 contribution, not an accessible copy of the exact 2025 article."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:9992a36ef024056b",
+      "source_hash": "e25d7a43",
+      "identity_hash": "14920cfa6fed8500",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.bruegel.org/topics/macroeconomic-policy-and-governance: package reports no substantive text; direct access unsuccessful"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact title matches Bruegel research category in its annual report and programme."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Bruegel + macroeconomic policy and governance topic search confirms category label, not a separately authored study."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "Supplied topic URL returned 403; Bruegel research programme lists the category but is a separate document."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Search site:bruegel.org/topics and the exact category title located research programme and annual report, not accessible matching page content."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://www.bruegel.org/topics/macroeconomic-policy-and-governance",
+            "title": "Macroeconomic policy and governance",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Search site:bruegel.org/topics and the exact category title located research programme and annual report, not accessible matching page content."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:d8ef449c89b45ea0",
+      "source_hash": "1cd787ba",
+      "identity_hash": "5b2ccd12207f8c50",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.bruegel.org/topics/global-economy-and-trade-policy: package reports no substantive text; direct access unsuccessful"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact title matches Bruegel research agenda category in its institutional materials."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Search Bruegel global economy and trade policy topic confirmed the category name in its brochure and annual report."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "Bruegel topic URL returned 403; institutional brochure confirms topic but is not the assigned page."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Separate searches for Bruegel topic URL/category returned programme and brochure, not a substantive matching page."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://www.bruegel.org/topics/global-economy-and-trade-policy",
+            "title": "Global economy and trade policy",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Separate searches for Bruegel topic URL/category returned programme and brochure, not a substantive matching page."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:3cb518406d952852",
+      "source_hash": "798c70e8",
+      "identity_hash": "345c201855687d84",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://celis.institute/eu-fdi-screening-database-would-speed-up-national-reviews-official-says-global-competition-review-2/: package reports no substantive text; direct access unsuccessful"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact headline confirmed in CELIS and GCR listing results."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Search CELIS EU FDI screening database July 2024 identified same headline and outlet."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "CELIS archive redirect failed; GCR investment regulation listing returned 403."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Search distinctive phrase cross-border database of EU foreign direct investment reviews yielded GCR listing only, not accessible original article."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://www.celis.institute/celis-news/eu-fdi-screening-database-would-speed-up-national-reviews-official-says-global-competition-review/",
+            "title": "EU FDI screening database would speed up national reviews, official says – Global Competition Review - CELIS Institute",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Search distinctive phrase cross-border database of EU foreign direct investment reviews yielded GCR listing only, not accessible original article."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:252dd5e932ab753a",
+      "source_hash": "4e6c1a50",
+      "identity_hash": "2b0a02aaa6ad3ac5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://celis.institute/eu-unveils-proposed-reforms-to-fdi-screening-regime-global-competition-review/: package reports no substantive text; direct access unsuccessful"
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI supplied for this work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "identity_only",
+            "note": "Exact headline confirmed in GCR publication indexes."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "identity_only",
+            "note": "Search January 2024 GCR proposed reforms FDI screening found same title, plus related policy reports."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "identity_only",
+            "note": "CELIS link unavailable and GCR category page returned 403."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "identity_only",
+            "note": "Search distinctive headline and EU screening reform proposals found unrelated legal analyses and original outlet indexes, not matching accessible article."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "identity_record",
+            "url": "https://globalcompetitionreview.com/industry/publishing?page=3",
+            "title": "EU unveils proposed reforms to FDI screening regime – Global Competition Review - CELIS Institute",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Bibliographic identity confirmed, but no substantive matching accessible text; related works not substituted. Search distinctive headline and EU screening reform proposals found unrelated legal analyses and original outlet indexes, not matching accessible article."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity confirmed, but the available matching material is insufficient for a substantive admission decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    }
+  ]
+}
