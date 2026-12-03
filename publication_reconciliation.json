@@ -1,7 +1,107 @@
 {
   "profile": "publication-date-reconciliation-v1",
-  "cutoff": "2026-06-01",
+  "cutoff": "2026-06-03",
   "recent_from_earlier": [
+    {
+      "id": "56be269c1ae80dcb",
+      "title": "Feeding the beast: Energy security as a precondition for the EU's AI power",
+      "date": "2026-09-15",
+      "year": 2026,
+      "url": "https://www.iss.europa.eu/sites/default/files/2026-09/Brief_2026-15_Energy%20security.pdf",
+      "landing_page_url": "https://www.iss.europa.eu/publications/briefs/feeding-beast-energy-security-precondition-eus-ai-power",
+      "authors": "Clotilde Bômont; Caspar Hobhouse",
+      "source": "EU Institute for Security Studies",
+      "source_kind": "official_eu",
+      "venue": "EU Institute for Security Studies",
+      "publisher": "EU Institute for Security Studies",
+      "source_merit_score": 92,
+      "source_merit_label": "Historical top tier · Main A/B gate",
+      "strand": "A",
+      "b_route": "",
+      "method_evidence": [],
+      "topics": [
+        "dependencies",
+        "energy",
+        "industry"
+      ],
+      "topic_labels": [
+        "Strategic dependencies and supply chains",
+        "Energy security",
+        "Industrial policy and competitiveness"
+      ],
+      "reader_point": "As the global AI race accelerates, abundant, affordable and reliable energy is becoming a key source of technological power.",
+      "why_it_matters": "It links Europe's digital capacity ambitions to energy-system limits and dependence on imported fossil fuels.",
+      "matrix_dimension": "infrastructure",
+      "matrix_outcome": "D",
+      "matrix_basis": "Source evidence: BRIEF / 15 Sept 2026 FEEDING THE BEAST Energy security as a precondition for the EU’s AI power by Clotilde Bômont Senior Policy Analyst, EUISS Caspar Hobhouse Research Analyst, EUISS Summary › Energy availability is increasingly shaping the global AI race.",
+      "discovery": "direct source · EU Institute for Security Studies",
+      "metadata_corrected": true,
+      "metadata_corrected_fields": [
+        "authors",
+        "date"
+      ],
+      "metadata_correction_reason": "The PDF cover names both authors and gives the publication date as 15 September 2026; the scanner had omitted authors and supplied an earlier date.",
+      "metadata_correction_source": "deep_scan_v2",
+      "reader_title": "Energy security as a precondition for EU AI capacity",
+      "reader_what": "An EUISS brief argues AI data-centre expansion should be planned around electricity supply, grid constraints and renewables.",
+      "reader_why": "It links Europe's digital capacity ambitions to energy-system limits and dependence on imported fossil fuels.",
+      "reader_more": "The brief treats electricity as a strategic prerequisite for Europe's AI ambitions. It recommends aligning data-centre siting and flexible demand with grid capacity and available renewable electricity, while considering the security implications of new energy demand. It is a policy brief and recommendation set, not a forecast of approved projects.",
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-03T08:30:33Z",
+      "deep_analysis": {
+        "work_kind": "EUISS policy brief",
+        "research_question": "How can the EU expand AI compute while maintaining energy security and avoiding new energy bottlenecks?",
+        "main_finding": "The brief argues that AI data-centre expansion can become an energy-security challenge for the EU, and recommends a computing geography aligned with grid realities, surplus renewable electricity, flexible power-use requirements and compute-allocation priorities.",
+        "method_or_basis": "Policy analysis of AI compute demand, data-centre electricity needs, grid constraints, renewable generation, energy prices and EU exposure to imported energy.",
+        "qualification": "The brief is a policy analysis and set of recommendations; it does not quantify the total electricity demand of future AI workloads or identify specific data-centre projects already approved.",
+        "radar_relevance": "It connects strategic digital capacity with energy supply, grid resilience and energy dependencies, making it relevant to both technology and energy security.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "claims": [
+        {
+          "object": "datacentre.energy_supply",
+          "secondary_objects": [],
+          "actor": {
+            "name": "EU Institute for Security Studies",
+            "class": "eu_body"
+          },
+          "mechanism": "aligns",
+          "direction": "mixed",
+          "status": "proposed",
+          "status_date": "2026-09-15",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The brief is a policy analysis and set of recommendations; it does not quantify the total electricity demand of future AI workloads or identify specific data-centre projects already approved.",
+          "text": "The EUISS brief recommends aligning AI data-centre locations and flexible workloads with grid capacity and surplus renewable electricity to reduce energy-system pressure during EU compute expansion.",
+          "confidence": "high",
+          "record_key": "historical:id:56be269c1ae80dcb",
+          "merit": 100,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:1e60aa74c090c7ff:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1",
+      "what": "An EUISS brief argues AI data-centre expansion should be planned around electricity supply, grid constraints and renewables.",
+      "core_message": "The brief argues that AI data-centre expansion can become an energy-security challenge for the EU, and recommends a computing geography aligned with grid realities, surplus renewable electricity, flexible power-use requirements and compute-allocation priorities.",
+      "summary": "The brief treats electricity as a strategic prerequisite for Europe's AI ambitions. It recommends aligning data-centre siting and flexible demand with grid capacity and available renewable electricity, while considering the security implications of new energy demand. It is a policy brief and recommendation set, not a forecast of approved projects.",
+      "relevance_note": "It connects strategic digital capacity with energy supply, grid resilience and energy dependencies, making it relevant to both technology and energy security.",
+      "deep_scan_authoritative": true,
+      "semantic_source": "deep_scan_v2",
+      "reconciled_from": "historical",
+      "original_record_key": "historical:id:56be269c1ae80dcb",
+      "admission_status": "keep",
+      "link": "https://www.iss.europa.eu/sites/default/files/2026-09/Brief_2026-15_Energy%20security.pdf"
+    },
     {
       "id": "032dff042e421560",
       "title": "Why generals need economists to win long wars",
@@ -2271,6 +2371,7 @@
     }
   ],
   "recent_from_earlier_keys": [
+    "historical:id:56be269c1ae80dcb",
     "historical:id:032dff042e421560",
     "historical:id:246694f29b67a566",
     "historical:id:7bbe1f0e1e69ffbf",
@@ -2361,6 +2462,12 @@
       "decision": "drop"
     },
     {
+      "key": "historical:id:848d7cdff18d2f7b",
+      "reason": "ambiguous_date",
+      "old": "2026-01-01",
+      "corrected": "2026-11"
+    },
+    {
       "key": "historical:id:8c753eec214ac648",
       "reason": "ambiguous_date",
       "old": "2026-01-01",
@@ -2394,6 +2501,11 @@
       "decision": "drop"
     },
     {
+      "key": "historical:id:482d440e58ee871f",
+      "reason": "not_approved",
+      "decision": "drop"
+    },
+    {
       "key": "historical:id:3828d9b281559560",
       "reason": "ambiguous_date",
       "old": "2026-01-01",
@@ -2401,11 +2513,6 @@
     },
     {
       "key": "historical:id:b6093870aea4eea5",
-      "reason": "not_approved",
-      "decision": "drop"
-    },
-    {
-      "key": "historical:id:7006a14c63116431",
       "reason": "not_approved",
       "decision": "drop"
     },
@@ -2492,6 +2599,12 @@
       "reason": "ambiguous_date",
       "old": "2024-01-01",
       "corrected": "2024-09"
+    },
+    {
+      "key": "historical:id:76eebad690a1d7a5",
+      "reason": "ambiguous_date",
+      "old": "2024-01-01",
+      "corrected": "2026-11"
     },
     {
       "key": "historical:id:c37edac38b7af60a",
@@ -2692,6 +2805,12 @@
       "corrected": "2019-06"
     },
     {
+      "key": "historical:id:0384bc8df4893fc2",
+      "reason": "ambiguous_date",
+      "old": "2019-01-01",
+      "corrected": "2019-11"
+    },
+    {
       "key": "historical:id:5c873cb80e5cabbb",
       "reason": "ambiguous_date",
       "old": "2019-01-01",
@@ -2806,6 +2925,12 @@
       "corrected": "2026-10"
     },
     {
+      "key": "link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWlRU2RqcGpmcE9MYVRvVWUxbXo5ZTBlS2M3cUtmY0tsdEloUW40OUdKemtCc2QxNEYyNmFzb2UwSmI2WXNJUU1sdk5ZdU1nNENxRWgxQTN5QU4tLUdkam5KOVVOQUhtUmZVeUlZOXpsRlNUa0YtclNtUlFOOG16ZWJEMzVYWkdmSXFBQXQ0WTNNTmxrX0NZYmoxNTNxRmp6UV9CR1BNQmY?oc=5",
+      "reason": "ambiguous_date",
+      "old": "2026-12-01T12:31Z",
+      "corrected": "2026-12-01"
+    },
+    {
       "key": "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxQd3FhZU5pZGJLN2ZJUzNrMDJybkl6SV9fbW14Y2hNTHRYajVmUmEzZVY5QzgyZkE2U2t3MjVaOUFTcXVPbjhCQkpWX1lKZTNsbm9jMEwyWTJHQldZcHZFU2FoZmNsLTYzclM5bzVLS3M2XzZQcFpUMWp1NnlNWWJ2enBJeUg3bnhXQVN4WWJVTjNCZ3Q5NWpaOTNUZGEySnhBY2lfbVQySTd4dUdvdG05cVFYWTc?oc=5",
       "reason": "ambiguous_date",
       "old": "2026-11-24T08:21Z",
@@ -2908,12 +3033,6 @@
       "corrected": "2026-09-30"
     },
     {
-      "key": "link:https://news.google.com/rss/articles/CBMiowFBVV95cUxOemlnd1lGT2NJY3Z1dlZwczJlU1Z4eFg3cklraDRENXNIZzV5M05OSkc1bDVYRm1JazB0VUFnUzNlMGUxQ09vUDdmNE9va3ZaWHZURmRxVk9mSy0ySnBjeVY4WWZaQng3RV92cGxGamc5ZmtPczNOYkNZWnRETGRwRl8zYnlLYjI3WnRsZ1RBUG5YcV83ZTdpNXItQXA2bXNXNjJZ?oc=5",
-      "reason": "ambiguous_date",
-      "old": "2026-09-03T07:00Z",
-      "corrected": "2026-09-03"
-    },
-    {
       "key": "link:https://news.google.com/rss/articles/CBMi8AFBVV95cUxOY29yNVBQdkJmVDN6M1lXQTFPV1ZSRGp3VWd2cU1XU1c1dzZ1TzVQM2l4UUZjbWpzQzNQaDBSOERaNDVyeU52aFNmVTRoamNIUm50RFBNZFBUNmNtLWpsN1hxLWtsaDNrRkFYR2tvcWpzOGpDODlfeF92ZHlhRGFsRUVocWEyVXFzcGtxQ015ZUdqdTdKblZ6blYtNXVnZVJXNHR5LVJWRWV1SWh3TDBTWEMwUmZPc0RVTE1KMmhOQkdmbTl3bXlid3pFVERqLTJqc0RaU0ZjQ1NlaEdIUTRUNzliR1FKZUtUeXROOE41MFk?oc=5",
       "reason": "ambiguous_date",
       "old": "2026-08-13T04:08Z",
@@ -2921,8 +3040,8 @@
     }
   ],
   "counts": {
-    "recent_from_earlier": 17,
+    "recent_from_earlier": 18,
     "earlier_from_recent": 7,
-    "review": 105
+    "review": 108
   }
 }
