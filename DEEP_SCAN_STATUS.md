@@ -6,41 +6,41 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **3595** (Main **1546** + Historical **2049**)
-- Automatic queue still needing V2 verification: **122** (Main **78** + Historical **44**)
-- Currently assigned to workers: **72** (Main **67** + Historical **5**)
-- Bounded access-recovery retries still eligible: **20**
+- Authoritative V2 verified: **3656** (Main **1602** + Historical **2054**)
+- Automatic queue still needing V2 verification: **61** (Main **22** + Historical **39**)
+- Currently assigned to workers: **61** (Main **22** + Historical **39**)
+- Bounded access-recovery retries still eligible: **31**
 - Dropped after three failed recovery passes (archived): **213**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **50**
+- Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261205T112846Z-1ea2b9c47b12`
+- Current package: `worker-a-20261205T131728Z-d8c78ee84afd`
 - Assigned unresolved records: **36**
-  1. `link:https://data.consilium.europa.eu/doc/document/WK-16125-2026-INIT/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
-  2. `link:https://doi.org/10.1080/14782804.2026.2770564` — Chinese state ownership, electricity grids and submarine cables in Portugal: vulnerability, leverage and European economic security
-  3. `link:https://data.consilium.europa.eu/doc/document/ST-16357-2026-REV-2/en/pdf` — As regards permanent magnets and critical raw materials, it advocates stronger EU measures to improve their collection, selective removal, recove
-  4. `link:https://data.consilium.europa.eu/doc/document/ST-16357-2026-REV-1/en/pdf` — As regards permanent magnets and critical raw materials, it advocates stronger EU measures to improve their collection, selective removal, recovery and retention within the Eur
-  5. `link:https://celis.institute/wp-content/uploads/2026/11/CELIS_Non-Paper_02-2026.pdf` — Investment Screening and Economic Security: CFIS 2026
-  6. `link:https://merics.org/en/report/profiling-european-countries-resilience-towards-china-2026-update` — Profiling European countries' resilience towards China - 2026 Update
-  7. `link:https://doi.org/10.47459/lasr.2026.24.2` — Main Challenges Facing the European Defence Industry in Light of the Russo-Ukrainian War
-  8. `link:https://www.ispionline.it/en/publication/russias-hybrid-war-with-europe-active-measures-in-the-ai-era-253601` — Russia’s Hybrid War With Europe: Active Measures in the AI Era | ISPI
+  1. `historical:id:97b12f2245e07cbd` — EU Foreign Subsidies Regulation in Its Third Year | CELIS
+  2. `historical:id:5a319fd680bc9bac` — Foreign Investment in EU Defence: Screening and Autonomy
+  3. `historical:id:0d5a85fcd3a8b362` — FDI Screening, FSR and EU Strategic Technologies | CELIS
+  4. `historical:id:1069f799196fc1d7` — EU Economic Security and the Transatlantic Shift | CELIS
+  5. `historical:id:e88d9b703e4d51b9` — Sovereign Wealth Funds, Pension Funds and FDI Screening
+  6. `historical:id:6fd93abedddc8abd` — Investment Screening in EU Candidate Countries | CELIS
+  7. `historical:id:0fb85dc648516671` — Investment Screening in Defence: Security and Openness
+  8. `historical:id:af5c7c33ac2a7766` — Export Controls and Outbound Investment Screening | CELIS
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261205T112858Z-5cba5472cb2b`
-- Assigned unresolved records: **36**
-  1. `link:https://doi.org/10.1002/aiv2.70011` — Who Owns the Output? Authorship, Creative Labour, and Innovation Capability in Human‐AI Collaboration
-  2. `link:https://defence-industry-space.ec.europa.eu/info-session-civilian-companies-edip-industrial-reinforcement-actions-ira-2026-12-03_en` — Info Session for civilian companies - EDIP Industrial Reinforcement Actions (IRA)
-  3. `link:https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en` — Commission receives expressions of interest from 9 Member States to allocate remaining SAFE loans
-  4. `link:https://defence-industry-space.ec.europa.eu/launch-tour-commissioner-kubilius-visited-sweden-and-italy-november-2026-12-01_en` — Launch Tour: Commissioner Kubilius visited Sweden and Italy in November
-  5. `link:https://doi.org/10.1016/j.iref.2026.106174` — Measuring Geoeconomic Fragmentation Risk: A Multidimensional Index for the European Union
-  6. `link:https://doi.org/10.1007/s40518-026-00303-1` — The Changing Logic of Security of Supply through the Lens of the European Gas System
-  7. `link:https://doi.org/10.1002/jwmg.70311` — Methods for evaluating compliance with and the effectiveness of lead shot restrictions in Europe
-  8. `link:https://doi.org/10.1086/745137` — Dominant Currency Pricing in International Trade of Services
-  - … plus 28 more in the package manifest
+- Current package: `worker-b-20261205T131742Z-967f081c14c4`
+- Assigned unresolved records: **25**
+  1. `link:https://doi.org/10.1016/j.ets.2026.100080` — A logistics trilemma: Assessing transport infrastructure and route viability for Kazakh oil exports to Europe — recovery attempt 2/3
+  2. `link:https://borderlex.net/2026/11/30/eu-countries-eye-next-china-sectors-before-hybrid-safeguard/` — EU countries eye next China sectors before hybrid safeguard - Borderlex - European trade policy — recovery attempt 2/3
+  3. `link:https://doi.org/10.15407/ingedu2026.59.336` — Agricultural machinery manufacturing in Ukraine’s national economy: historical stages, production structure and development factors — recovery attempt 2/3
+  4. `link:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM3RXT2NwbXpKZnN6Mm9Ec2NHVnY2ZGV6anBsTkVRcDJDUGt0MDRVN2JpYU0wenFNNm5Cd0J0MEJXSkhCdWgwbUN2R003d0Z0NjFsR2JRbEJBWHdlYlhhdjhoT2tkLWJnaTFIeFYzRV9jV3ZLb2R1V2NsV0xRNGkwWGVORFJGdkhOS055ZmZJOEhjMi0yNllXM05VcU14V1JqUDB6ZXQwSThxSzU5WGhtU0x5ZHFWVkdMLWZNOGEwcUZMZk8wWV9aRW9rbUdOcnhQWXRTdldyanI?oc=5` — Chinese AI for Europe’s defense + When artificial intelligence becomes emotional comfort - Table.Briefings — recovery attempt 2/3
+  5. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1J2cWZuSlBORDh0TUp5YTc5em5zV2RxQTN1MGpVT0wxemR0NFlmclVkNVVXeTdXTENEVWFsMTU3eThUQVZNWmo0c3BhSzR6anhNN0FYVFhCdjFSeVdLbWV5U1Z0aVc3MTdKU2owT3dSOVR2Y0VPdzFia3huNWRQUDliZkc?oc=5` — France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea — recovery attempt 2/3
+  6. `historical:id:83e7094366642e32` — Belgium: two years of the new FDI screening regime – Global Competition Review - CELIS Institute — recovery attempt 3/3
+  7. `historical:id:3cb518406d952852` — EU FDI screening database would speed up national reviews, official says – Global Competition Review - CELIS Institute — recovery attempt 3/3
+  8. `historical:id:252dd5e932ab753a` — EU unveils proposed reforms to FDI screening regime – Global Competition Review - CELIS Institute — recovery attempt 3/3
+  - … plus 17 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
