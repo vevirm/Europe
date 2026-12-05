@@ -1,0 +1,2807 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261205T112858Z-5cba5472cb2b",
+  "results": [
+    {
+      "record_key": "link:https://doi.org/10.1002/aiv2.70011",
+      "source_hash": "0cad0202",
+      "identity_hash": "d2e79d0dfc3cfb4c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact title resolves to the Wiley article with matching authors and publication metadata."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aiv2.70011",
+            "kind": "publisher_full_text",
+            "note": "The Wiley article page provides the article and abstract; its focus is authorship, creative labour and human–AI innovation capability, with the EU one comparative jurisdiction.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Wiley article page provides the article and abstract; its focus is authorship, creative labour and human–AI innovation capability, with the EU one comparative jurisdiction."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "NOT_EU_SECURITY_SCOPE",
+        "reason": "The article studies authorship and creative labour in human-AI collaboration; the EU is one comparator and the work does not analyse strategic economic-security exposure."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://defence-industry-space.ec.europa.eu/info-session-civilian-companies-edip-industrial-reinforcement-actions-ira-2026-12-03_en",
+      "source_hash": "d7519d8e",
+      "identity_hash": "cbd9c1db9bd18e7e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The Commission page describes the EDIP Industrial Reinforcement Actions call, the information session for civilian firms, eligible focus areas and the 16 February 2027 deadline."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://defence-industry-space.ec.europa.eu/info-session-civilian-companies-edip-industrial-reinforcement-actions-ira-2026-12-03_en",
+            "kind": "official_commission_call_page",
+            "note": "The Commission page describes the EDIP Industrial Reinforcement Actions call, the information session for civilian firms, eligible focus areas and the 16 February 2027 deadline.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Commission page describes the EDIP Industrial Reinforcement Actions call, the information session for civilian firms, eligible focus areas and the 16 February 2027 deadline."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A new Commission funding call and information session targets civilian firms' contribution to EU defence-industrial reinforcement."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EDIP call for civilian companies",
+      "reader_what": "The Commission opens an information session and call for civilian firms to support defence production.",
+      "reader_why": "It may expand EU defence capacity by drawing on civilian manufacturing.",
+      "reader_more": "The Commission's page announces an information session for civilian companies on the EDIP Industrial Reinforcement Actions call. The call focuses on platforms and end-products and is open until 16 February 2027. This is a live funding opportunity, not evidence that projects have already been selected or that capacity has been delivered.",
+      "deep_analysis": {
+        "work_kind": "Official funding-call announcement",
+        "research_question": "How is the EU opening its defence-industrial reinforcement funding to civilian companies and manufacturing capabilities?",
+        "main_finding": "The Commission has opened an EDIP call and information session for civilian firms, focused on platforms and end-products, with a February 2027 deadline.",
+        "method_or_basis": "The official Commission page sets out the call's focus, information session and application deadline.",
+        "qualification": "The page is an information-session and call notice; it does not show that any applicant has been selected or funded.",
+        "radar_relevance": "It is a concrete EU funding development aimed at expanding defence production capacity and mobilising civilian industrial capabilities.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "defence.production_capacity",
+          "secondary_objects": [
+            "defence.innovation_funding",
+            "industrial.competitiveness",
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "call_open",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The page is an information-session and call notice; it does not show that any applicant has been selected or funded.",
+          "text": "The Commission's EDIP Industrial Reinforcement Actions call invites civilian companies to participate in defence production projects focused on platforms and end-products.",
+          "confidence": "high",
+          "deadline": "2027-02-16"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+      "source_hash": "4dc0c1af",
+      "identity_hash": "54c5eb449bc3128a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The Commission announcement identifies the nine Member States, the more than €12.1 billion in expressions of interest and the indicative split between national capacity and Ukraine cooperation."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+            "kind": "official_commission_news",
+            "note": "The Commission announcement identifies the nine Member States, the more than €12.1 billion in expressions of interest and the indicative split between national capacity and Ukraine cooperation.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Commission announcement identifies the nine Member States, the more than €12.1 billion in expressions of interest and the indicative split between national capacity and Ukraine cooperation."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A concrete SAFE financing development records additional Member State demand for EU defence-industrial funding."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Nine states seek remaining SAFE loans",
+      "reader_what": "Nine Member States express interest in more than €12.1 billion of remaining SAFE loans.",
+      "reader_why": "It signals demand for EU-backed defence investment and cooperation with Ukraine.",
+      "reader_more": "The Commission reports expressions of interest from nine Member States for the remaining SAFE loan envelope. The indicative requests allocate most funding to national defence capabilities and a smaller share to cooperation with Ukraine. The amounts are not yet approved loan allocations.",
+      "deep_analysis": {
+        "work_kind": "Official Commission funding update",
+        "research_question": "Which Member States have expressed interest in the remaining SAFE loan envelope, and what capabilities do they intend to support?",
+        "main_finding": "Nine Member States submitted expressions of interest for more than €12.1 billion in remaining SAFE loans, but these are not final allocations.",
+        "method_or_basis": "The Commission announcement lists the participating states and the indicative split between national capabilities and cooperation with Ukraine.",
+        "qualification": "These are expressions of interest and indicative requests, not final loan allocations or signed financing agreements.",
+        "radar_relevance": "It is a current indicator of demand for EU defence financing and the expected direction of investment in European defence capacity.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "defence.production_capacity",
+          "secondary_objects": [
+            "defence.innovation_funding",
+            "partnership.like_minded_coordination",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "Nine EU Member States",
+            "class": "member_state"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "intention",
+          "status_date": "2026-12-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "These are expressions of interest and indicative requests, not final loan allocations or signed financing agreements.",
+          "text": "Nine Member States submitted expressions of interest for more than €12.1 billion in remaining SAFE loans to support defence capabilities and cooperation with Ukraine.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://defence-industry-space.ec.europa.eu/launch-tour-commissioner-kubilius-visited-sweden-and-italy-november-2026-12-01_en",
+      "source_hash": "14f76f61",
+      "identity_hash": "3e4c00322acfcf69",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Commission headline and 1 December 2026 publication date were matched to the official page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Commission page provides the full account of the visits, industrial discussions and intended policy follow-up."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://defence-industry-space.ec.europa.eu/launch-tour-commissioner-kubilius-visited-sweden-and-italy-november-2026-12-01_en?prefLang=lv",
+            "kind": "official_commission_visit_report",
+            "note": "The Commission report details meetings with Swedish and Italian governments and space firms, site visits and the contribution to a future European access-to-space action plan.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Commission report details meetings with Swedish and Italian governments and space firms, site visits and the contribution to a future European access-to-space action plan."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A high-level Commission engagement connects national governments and space industry around independent European access to space."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Commissioner visits Swedish and Italian space industry",
+      "reader_what": "The Commissioner meets governments and space firms to discuss launch capability, secure connectivity and resilience.",
+      "reader_why": "Space access and satellite systems are strategic infrastructure for Europe.",
+      "reader_more": "The Commission reports that Commissioner Andrius Kubilius visited Sweden and Italy in November, meeting governments and space-industry representatives and visiting key facilities. Discussions covered launch capabilities, secure connectivity, Earth observation, dual-use technologies and supply chains. The visits feed into work on a future European access-to-space action plan, but no plan or funding decision is adopted in this report.",
+      "deep_analysis": {
+        "work_kind": "Official Commission policy-engagement report",
+        "research_question": "What strategic space capabilities and industrial issues did the Commissioner's visits to Sweden and Italy address?",
+        "main_finding": "The visits focused on European launch capabilities, secure connectivity, Earth observation, dual-use technologies and supply-chain resilience.",
+        "method_or_basis": "The Commission report documents meetings with governments and industry and links the tour to work on a future access-to-space action plan.",
+        "qualification": "This is a policy engagement and input to a future action plan, not an adopted plan, funding commitment or launch-capacity decision.",
+        "radar_relevance": "It is a current policy-engagement signal on European space autonomy, industrial capability and secure connectivity.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "secondary_objects": [
+            "digital.sovereignty",
+            "critical_infrastructure.resilience",
+            "materials.critical_raw"
+          ],
+          "actor": {
+            "name": "Andrius Kubilius, European Commissioner for Defence and Space",
+            "class": "eu_body"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a policy engagement and input to a future action plan, not an adopted plan, funding commitment or launch-capacity decision.",
+          "text": "Commissioner Kubilius' visits to Sweden and Italy brought governments and space firms together on launch capability, secure connectivity and supply-chain resilience.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.iref.2026.106174",
+      "source_hash": "45274583",
+      "identity_hash": "ed9fcda7075abac4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied article link and DOI landing page did not expose a usable full-text version."
+          },
+          {
+            "step": "doi",
+            "outcome": "found",
+            "note": "The assigned DOI and journal metadata are surfaced with the exact title and author group in indexing results."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact title appears in bibliographic search results, but no substantive article text was available."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "The title, author group and 2026 publication window are consistent across the journal-indexing records."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "found",
+            "note": "Publisher metadata confirms the article's identity, but the article body is not accessible; a related SSRN preprint has a different title and was not substituted."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "found",
+            "note": "Broader searches found related preprint material but not a full text matching the published article title and DOI."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The record is identifiable and in-scope by title, but no matching substantive article text was recovered; no claims are drafted."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The journal record and title are identifiable, but the published article's full text and findings were not recovered; do not ingest claims from a related preprint."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1007/s40518-026-00303-1",
+      "source_hash": "e1c5e6ab",
+      "identity_hash": "360231ce1a274d80",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The Springer article page provides the review's substantive purpose, recent findings and discussion of the changing vulnerability mechanisms in the European gas system."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://link.springer.com/article/10.1007/s40518-026-00303-1",
+            "kind": "publisher_article_page",
+            "note": "The Springer article page provides the review's substantive purpose, recent findings and discussion of the changing vulnerability mechanisms in the European gas system.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Springer article page provides the review's substantive purpose, recent findings and discussion of the changing vulnerability mechanisms in the European gas system."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "STRATEGIC_EVIDENCE",
+        "reason": "Substantive review directly analyses how the logic of European gas security of supply is changing."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Security of supply in the European gas system",
+      "reader_what": "The review examines how Europe's gas vulnerabilities have changed as supply routes and markets reconfigure.",
+      "reader_why": "It broadens energy security beyond physical availability to price and logistics exposure.",
+      "reader_more": "The review finds that reduced dependence on specific suppliers and greater flexibility have created new vulnerabilities linked to global market prices, logistics and competition for flexible supply. It argues that security of supply must be assessed through resilience, external-shock exposure, market design, governance and decarbonisation, not only physical availability.",
+      "deep_analysis": {
+        "work_kind": "Review article / energy-security analysis",
+        "research_question": "Do existing security-of-supply rules capture the new vulnerabilities created by an interconnected and reconfigured European gas system?",
+        "main_finding": "The review argues that exposure increasingly operates through prices, logistics and competition for flexible supply, alongside physical availability.",
+        "method_or_basis": "The author reviews European gas-market developments and regulatory responses, using the 2006 and 2009 crises and subsequent market changes to trace evolving vulnerabilities.",
+        "qualification": "The article is a review and policy analysis, not a quantitative forecast; its conclusions concern changing exposure mechanisms rather than a single supplier-risk score.",
+        "radar_relevance": "It informs the Radar's energy-security assessment by showing how diversification can reduce one dependency while creating new market and logistical exposures.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "energy.gas_supply",
+          "secondary_objects": [
+            "energy.lng_imports",
+            "dependency.import_concentration",
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "Marzia Sesini",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-02",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The article is a review and policy analysis, not a quantitative forecast; its conclusions concern changing exposure mechanisms rather than a single supplier-risk score.",
+          "text": "The review argues that European gas vulnerability has shifted from physical supplier concentration toward price exposure, logistics and competition for flexible supply.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1002/jwmg.70311",
+      "source_hash": "dbf8a0aa",
+      "identity_hash": "d786ef1c6397c174",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The repository PDF is a wildlife-management study on compliance with lead-shot restrictions and their ecological enforcement, not a strategic supply or economic-security analysis."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://content.openalex.org/works/W7215099202.pdf",
+            "kind": "repository_full_text_pdf",
+            "note": "The repository PDF is a wildlife-management study on compliance with lead-shot restrictions and their ecological enforcement, not a strategic supply or economic-security analysis.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The repository PDF is a wildlife-management study on compliance with lead-shot restrictions and their ecological enforcement, not a strategic supply or economic-security analysis."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "NOT_EU_SECURITY_SCOPE",
+        "reason": "The work concerns environmental compliance with lead-shot restrictions and does not address strategic economic-security dependencies or EU industrial capability."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1086/745137",
+      "source_hash": "235d48d5",
+      "identity_hash": "454e821cdcdb9510",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "none_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "mismatch",
+            "note": "The supplied OpenAlex PDF is ECB Working Paper No. 2932 from April 2024, not a verified 2026 journal publication."
+          },
+          {
+            "step": "doi",
+            "outcome": "mismatch",
+            "note": "Exact searches for DOI 10.1086/745137 did not verify that it identifies the supplied 2024 ECB working paper."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "mismatch",
+            "note": "The title matches a 2024 ECB Working Paper by Amador, Garcia, Mehl and Schmitz, but not the claimed DOI-linked 2026 record."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "mismatch",
+            "note": "The supplied PDF's title and authors match a 2024 ECB work, while the scanner assigns a 2026 date and different DOI identity."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "mismatch",
+            "note": "The recovered ECB repository copy is a 2024 working paper; no publisher page matching the claimed 2026 DOI record was located."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "mismatch",
+            "note": "Broader searches confirm the older ECB working paper but do not establish that it is the same work as the assigned DOI."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The title appears in a 2024 ECB working paper, but the assigned 2026 DOI and source identity do not match; the record is not safe to ingest."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "",
+        "reason_code": "SOURCE_MISMATCH",
+        "reason": "The supplied PDF is an ECB Working Paper from 2024, while the assigned record claims a 2026 journal item with DOI 10.1086/745137; the DOI/title identity could not be reconciled."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://data.consilium.europa.eu/doc/document/ST-15754-2026-INIT/en/pdf",
+      "source_hash": "5e62dfeb",
+      "identity_hash": "8c0f3db446472c4f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The Council-hosted PDF records the European Parliament's first-reading position on the proposed critical-medicines regulation and the legislative sequence."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://data.consilium.europa.eu/doc/document/ST-15754-2026-INIT/en/pdf",
+            "kind": "official_council_document",
+            "note": "The Council-hosted PDF records the European Parliament's first-reading position on the proposed critical-medicines regulation and the legislative sequence.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Council-hosted PDF records the European Parliament's first-reading position on the proposed critical-medicines regulation and the legislative sequence."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A formal legislative milestone advances the EU framework for the availability and security of supply of critical medicines."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Critical Medicines Act: Outcome of the European Parliament's First Reading",
+          "source": "Council of the European Union",
+          "type": "Council legislative information note"
+        },
+        "unset": [],
+        "reason": "The Council PDF's subject line and heading identify the legislative file and the first-reading stage; the scanner captured body text instead of the title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Critical Medicines Act: Parliament's first reading",
+      "reader_what": "Parliament adopts its first-reading position on the draft critical-medicines regulation.",
+      "reader_why": "It advances a policy framework for reducing shortages and strengthening medicine supply.",
+      "reader_more": "The Council note records the European Parliament's first-reading position on the proposal for a regulation on critical medicinal products. The position is a legislative milestone, but the Council still has to complete its part of the adoption process; it should not be described as a regulation already in force.",
+      "deep_analysis": {
+        "work_kind": "Official legislative milestone",
+        "research_question": "What legislative step has the European Parliament taken on the proposed regulation for critical medicinal products?",
+        "main_finding": "Parliament adopted its first-reading position on the draft regulation, but this is not the same as the regulation entering into force.",
+        "method_or_basis": "The Council document records the Parliament's position and the subsequent steps required for adoption of the legislative act.",
+        "qualification": "This is the Parliament's first-reading position on a draft regulation, not proof that the regulation has entered into force.",
+        "radar_relevance": "It is a concrete EU legislative development aimed at improving the resilience and availability of critical medicines.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "medicines.critical_supply",
+          "secondary_objects": [
+            "supply_chain.diversification",
+            "econsec.supply_resilience",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "European Parliament",
+            "class": "eu_body"
+          },
+          "mechanism": "adopts",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-11-25",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is the Parliament's first-reading position on a draft regulation, not proof that the regulation has entered into force.",
+          "text": "The European Parliament adopted its first-reading position on the proposed regulation to strengthen the availability and security of supply of critical medicinal products.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://data.consilium.europa.eu/doc/document/ST-16260-2026-INIT/en/pdf",
+      "source_hash": "26994431",
+      "identity_hash": "3ff83416d42a2efd",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The two-page Council I/A note asks Coreper to confirm agreement and invite Council approval of the Parliament's first-reading position; it states that adoption remains pending."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://data.consilium.europa.eu/doc/document/ST-16260-2026-INIT/en/pdf",
+            "kind": "official_council_document",
+            "note": "The two-page Council I/A note asks Coreper to confirm agreement and invite Council approval of the Parliament's first-reading position; it states that adoption remains pending.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The two-page Council I/A note asks Coreper to confirm agreement and invite Council approval of the Parliament's first-reading position; it states that adoption remains pending."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A Council adoption file moves the critical-medicines regulation toward final approval but remains a procedural proposal."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Critical Medicines Act: Draft Regulation – Adoption of the Legislative Act",
+          "source": "Council of the European Union",
+          "type": "Council I/A note for adoption"
+        },
+        "unset": [],
+        "reason": "The Council I/A note's subject and heading identify the legislative file and procedural stage; the scanner extracted an opening sentence as the title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Critical Medicines Act: Council adoption file",
+      "reader_what": "The Council note seeks approval of the draft regulation after Parliament's first-reading position.",
+      "reader_why": "It marks a late legislative step in strengthening critical-medicine supply.",
+      "reader_more": "The I/A note asks Coreper to confirm agreement and invite the Council to approve the European Parliament's first-reading position. The document is explicitly an adoption file, but the text says the legislative act will be adopted only after the Council approves and the required signatures are completed. It is therefore a pending step, not a completed adoption.",
+      "deep_analysis": {
+        "work_kind": "Official Council legislative note",
+        "research_question": "What action is the Council being asked to take to complete the critical-medicines regulation?",
+        "main_finding": "The note asks for confirmation and Council approval; it does not itself prove that the regulation has been adopted.",
+        "method_or_basis": "The official Council document sets out the procedural sequence and the condition for adoption of the legislative act.",
+        "qualification": "The note is a proposal to approve the legislative act; it does not establish that the Council has already adopted or that the regulation is in force.",
+        "radar_relevance": "It tracks the final legislative stage of an EU measure intended to improve critical-medicine availability and supply security.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "medicines.critical_supply",
+          "secondary_objects": [
+            "supply_chain.diversification",
+            "econsec.supply_resilience",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "in_negotiation",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The note is a proposal to approve the legislative act; it does not establish that the Council has already adopted or that the regulation is in force.",
+          "text": "The Council I/A note asks Coreper to confirm agreement and invite Council approval of the critical-medicines regulation following Parliament's first-reading position.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+      "source_hash": "7b841d2a",
+      "identity_hash": "eb13af7c41820c91",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The Commission's DG ECFIN publication provides the full ThinkBite analysis, adoption statistics and discussion of Europe's dependence on foreign AI production and cloud providers."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+            "kind": "official_commission_publication",
+            "note": "The Commission's DG ECFIN publication provides the full ThinkBite analysis, adoption statistics and discussion of Europe's dependence on foreign AI production and cloud providers.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Commission's DG ECFIN publication provides the full ThinkBite analysis, adoption statistics and discussion of Europe's dependence on foreign AI production and cloud providers."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "STRATEGIC_EVIDENCE",
+        "reason": "Official Commission analysis links rising AI adoption with Europe's weaker position in AI production and cloud infrastructure."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "AI adoption and production in Europe",
+      "reader_what": "The Commission finds adoption is rising, but Europe still lags in AI production and depends on foreign providers.",
+      "reader_why": "AI supply-chain dependence affects industrial competitiveness and digital sovereignty.",
+      "reader_more": "The DG ECFIN ThinkBite reports that AI use among EU firms rose from 8% in 2023 to around 20% in 2025. It contrasts that adoption progress with Europe's weak production position and reliance on US cloud and AI providers. The note is concise, but it provides a useful official diagnosis of the gap between adoption and domestic capability.",
+      "deep_analysis": {
+        "work_kind": "Official Commission analytical note",
+        "research_question": "Is Europe's growing adoption of AI matched by domestic capacity to produce AI systems and provide the infrastructure they require?",
+        "main_finding": "The Commission finds rising firm adoption but persistent dependence on foreign cloud and AI production capacity.",
+        "method_or_basis": "The note combines firm-adoption statistics with market-structure information on cloud providers and AI production.",
+        "qualification": "The note is a short analytical publication; the adoption and cloud figures describe the period and definitions stated in the source, not a full industrial-capability audit.",
+        "radar_relevance": "It provides official evidence on the gap between AI use and the domestic capabilities needed for digital economic security.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [
+            "ai.adoption",
+            "compute.capacity",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "European Commission DG ECFIN",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "evidence",
+          "qualification": "The note is a short analytical publication; the adoption and cloud figures describe the period and definitions stated in the source, not a full industrial-capability audit.",
+          "text": "ECFIN finds EU firm AI adoption rose from 8% in 2023 to about 20% in 2025, while production and cloud-service provision remain highly dependent on US firms.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://defence-industry-space.ec.europa.eu/france-receives-first-eur23-billion-payment-under-safe-defence-instrument-2026-12-04_en",
+      "source_hash": "9e2afc7a",
+      "identity_hash": "d793b2ea88aac9f9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The Commission announcement confirms France's first €2.3 billion SAFE pre-financing payment and describes the eligible joint procurement and capability priorities."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://defence-industry-space.ec.europa.eu/france-receives-first-eur23-billion-payment-under-safe-defence-instrument-2026-12-04_en",
+            "kind": "official_commission_news",
+            "note": "The Commission announcement confirms France's first €2.3 billion SAFE pre-financing payment and describes the eligible joint procurement and capability priorities.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Commission announcement confirms France's first €2.3 billion SAFE pre-financing payment and describes the eligible joint procurement and capability priorities."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A concrete payment under SAFE moves EU-backed defence financing from approval into implementation in France."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "France receives first SAFE payment",
+      "reader_what": "France receives €2.3 billion in pre-financing under the EU SAFE defence instrument.",
+      "reader_why": "It moves defence-industrial financing into implementation and joint procurement.",
+      "reader_more": "The Commission reports that France has received its first €2.3 billion pre-financing payment under SAFE. The instrument supports joint procurement and defence capabilities, including ammunition, missiles, air defence and ground systems. The payment is an implementation milestone, but it does not mean all planned equipment has already been procured or delivered.",
+      "deep_analysis": {
+        "work_kind": "Official Commission funding update",
+        "research_question": "Has SAFE financing begun to reach Member States, and what capabilities is the French payment intended to support?",
+        "main_finding": "France received its first €2.3 billion SAFE pre-financing payment to support joint procurement and defence capabilities.",
+        "method_or_basis": "The Commission announcement confirms the payment and outlines the procurement and capability priorities associated with the instrument.",
+        "qualification": "The payment is pre-financing under a loan instrument; it is not evidence that all planned procurement has already been completed or delivered.",
+        "radar_relevance": "It is a concrete sign that EU defence-industrial financing is moving from approval into national implementation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "defence.production_capacity",
+          "secondary_objects": [
+            "defence.innovation_funding",
+            "industry.manufacturing_capacity",
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "European Commission / SAFE instrument",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "France"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The payment is pre-financing under a loan instrument; it is not evidence that all planned procurement has already been completed or delivered.",
+          "text": "France received its first €2.3 billion pre-financing payment under SAFE to support joint procurement and strengthen defence capabilities.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.ispionline.it/en/publication/from-pragmatism-to-influence-turkiyes-africa-policy-and-the-libyan-pivot-254147",
+      "source_hash": "265835ab",
+      "identity_hash": "bff2841df02ef3c4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The ISPI article analyses Türkiye's Africa policy and the Libyan pivot, with the EU and Italy as secondary actors rather than the main subject."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.ispionline.it/en/publication/from-pragmatism-to-influence-turkiyes-africa-policy-and-the-libyan-pivot-254147",
+            "kind": "publisher_full_text",
+            "note": "The ISPI article analyses Türkiye's Africa policy and the Libyan pivot, with the EU and Italy as secondary actors rather than the main subject.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The ISPI article analyses Türkiye's Africa policy and the Libyan pivot, with the EU and Italy as secondary actors rather than the main subject."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "NOT_EU_SECURITY_SCOPE",
+        "reason": "The article is primarily about Türkiye's foreign-policy influence in Africa and Libya; it does not provide substantive evidence on EU economic-security policy or strategic dependencies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+      "source_hash": "a200298a",
+      "identity_hash": "fcef40acd2610955",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The Commission announcement reports the €1.8 billion disbursement to Ukraine and specifies support for drones, ammunition, air defence and related systems."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+            "kind": "official_commission_news",
+            "note": "The Commission announcement reports the €1.8 billion disbursement to Ukraine and specifies support for drones, ammunition, air defence and related systems.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Commission announcement reports the €1.8 billion disbursement to Ukraine and specifies support for drones, ammunition, air defence and related systems."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A new EU disbursement supports Ukraine's defence needs and links financial support to European defence-industrial capacity."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU disburses support for Ukraine's defence",
+      "reader_what": "The Commission transfers nearly €1.8 billion to Ukraine for drones, ammunition and air defence.",
+      "reader_why": "It connects EU financial support with defence production and security cooperation.",
+      "reader_more": "The Commission reports a disbursement of nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems. The wider loan instrument also includes support for Ukraine's defence-industrial capacity and budget needs. The disbursement is a funding event, not proof that all equipment has already been produced or delivered.",
+      "deep_analysis": {
+        "work_kind": "Official Commission disbursement announcement",
+        "research_question": "What new EU funding has been disbursed to support Ukraine's defence capabilities and industrial capacity?",
+        "main_finding": "The Commission disbursed nearly €1.8 billion for drones, ammunition and air and anti-missile defence systems.",
+        "method_or_basis": "The official announcement describes the disbursement and the intended use of the funds under the Ukraine Support Loan.",
+        "qualification": "The disbursement is financial support to Ukraine and does not by itself establish the amount of European industrial production or procurement already completed.",
+        "radar_relevance": "It is a current EU security-financing development with implications for defence production and cooperation with Ukraine.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "defence.production_capacity",
+          "secondary_objects": [
+            "defence.innovation_funding",
+            "partnership.like_minded_coordination",
+            "industry.manufacturing_capacity"
+          ],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "transfers",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "associated_country",
+            "countries": [
+              "Ukraine"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The disbursement is financial support to Ukraine and does not by itself establish the amount of European industrial production or procurement already completed.",
+          "text": "The Commission disbursed nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUFYUWszbXVhbzMxMDk4TzNpQ09ERVROeGIyVDR1TndiYS1nRE5YUDJuUndGZHcwRGR4bjU5THlLSFNkMEVMQ1c4enNmOXJTbmhORzE1YzhEdFp3blMwLWUzZDJnT3V1elZKX1EzdVZmblRjYUp1a3lfVmE5clRjS0NfeWZfUkJMVVptQjd3SkdkS3VDUzNhNlBDRVE4SzQtNWZHLTdtYm9TUDhyXzY2dkxWc2E?oc=5",
+      "source_hash": "36181e58",
+      "identity_hash": "f9cc49ba43fe9776",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Bloomberg Law headline and publication date were recovered through the publisher's article page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Bloomberg Law's article page provides the matching report and its substantive account of the planned Dutch letter."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://news.bloomberglaw.com/international-trade/dutch-lawmakers-urge-us-to-stop-bill-curbing-asml-china-exports",
+            "kind": "publisher_news_article",
+            "note": "Bloomberg Law's article reports the planned Dutch parliamentary letter to US lawmakers and the concerns about extraterritorial chip-equipment export controls.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bloomberg Law's article reports the planned Dutch parliamentary letter to US lawmakers and the concerns about extraterritorial chip-equipment export controls."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A planned Dutch parliamentary intervention challenges proposed US extraterritorial controls affecting semiconductor equipment suppliers."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Dutch lawmakers challenge US chip bill",
+      "reader_what": "Dutch lawmakers plan to urge the US Congress to stop the MATCH Act.",
+      "reader_why": "The proposal could affect ASML and European suppliers caught by US controls.",
+      "reader_more": "Bloomberg Law reports that Dutch lawmakers intend to write to US legislators opposing the MATCH Act. The concern is that the bill could extend US export-control requirements to allied suppliers, including companies such as ASML. The bill is proposed legislation and the letter is planned, not a completed diplomatic outcome.",
+      "deep_analysis": {
+        "work_kind": "News report on planned parliamentary action",
+        "research_question": "How are Dutch lawmakers responding to proposed US export-control legislation affecting semiconductor equipment suppliers?",
+        "main_finding": "Dutch lawmakers plan to urge Congress to stop the MATCH Act because of its potential effects on ASML and allied suppliers.",
+        "method_or_basis": "The report describes the planned letter, the bill's extraterritorial reach and the concerns raised by Dutch lawmakers.",
+        "qualification": "The letter is planned rather than already delivered, and the MATCH Act is proposed US legislation rather than an enacted control regime.",
+        "radar_relevance": "It captures a current transatlantic dispute over semiconductor export controls and the reach of US rules into European supply chains.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "export_control.third_country_regime",
+          "secondary_objects": [
+            "chips.international_cooperation",
+            "export_control.regulation",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "Dutch Parliament",
+            "class": "member_state"
+          },
+          "mechanism": "opposes",
+          "direction": "becomes_contested",
+          "status": "intention",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Netherlands"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The letter is planned rather than already delivered, and the MATCH Act is proposed US legislation rather than an enacted control regime.",
+          "text": "Dutch lawmakers plan to urge the US Congress to stop the MATCH Act, warning that its extraterritorial export controls could harm ASML and allied suppliers.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNLTQ2S0FHbG42S3YyTHN3NU1xcnJ5VnhfSW9tQkViajlzaEwxU0FheDNlQ29CeEt3cU1EbGlWSTdJNzliQ3A4VTZDWEx4cjJVTGd0OXVETGV0SzZ4ZTAyNDRjeHBETFlhUmhTcl9reVJNcVZyZ0VoVE5ScTI4d250ZGpodGY?oc=5",
+      "source_hash": "f254cdda",
+      "identity_hash": "7af96a15b09b31b8",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News wrapper did not expose the full Financial Times article."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "The news article has no DOI and no DOI-based report identity was available."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Financial Times headline and publication date were confirmed in search results."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "The headline, Financial Times outlet and 3 December 2026 date are consistent across search records."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "found",
+            "note": "The Financial Times article page is identifiable but paywalled; searches did not locate the underlying ACEA/BCG report in full."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "found",
+            "note": "Broader searches found secondary references to the industry-commissioned analysis but not the full report or methodology."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The article is identifiable and relevant to proposed EU local-content rules, but the underlying study and full article are inaccessible; defer claims."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The Financial Times article's identity and headline are confirmed, but the paywalled article and the underlying ACEA/BCG analysis were not recovered in full."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSjVZMm11aHVFRUwwYzIwcXVhYkJ2QTMtSUVuYzlqVmFrRjhvQ2ZVUTEwSEJRUDhmVnktblhMNzFSVVZNZC01bXQxR25NZXpkanR4ZU1QSGRFV0d0Q2JVTHlCdE1aQ2syOXhUeEhoNENLSGQ1WFZmR3lJQlFfOXgxLWpRdGhWcEUxc1hCWEdKQi1ZQ01FeDFWT194UUxaSmxSOFFqQllUdkM0RnE4bkxON3QxaTZSaG0zYkVlODFaYnlVRkg1MERlai1MdFhGTkxYYVJLMzk2QklLOFJDZmM4VER3Z2JZM1lwYmpabkVrbDNUVmZxendrRWtJRDRqQ19FLVduOVdGV1ZUTVE?oc=5",
+      "source_hash": "52de1a3a",
+      "identity_hash": "b3aee52580b021c7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact media-advisory title and 3–4 December meeting dates were matched to the official Council page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Council page confirms the agenda topics and that this is a meeting advisory, not an outcome document."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.consilium.europa.eu/sv/press/press-releases/2026/12/02/media-advisory-competitiveness-council-internal-market-and-industry-research-and-space-of-3-and-4-december-2026/",
+            "kind": "official_council_media_advisory",
+            "note": "The Council media advisory provides the 3–4 December agenda, including public sessions on refinery resilience, critical raw materials, ETS conditions, PFAS/REACH and Digital Product Passport origin information.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Council media advisory provides the 3–4 December agenda, including public sessions on refinery resilience, critical raw materials, ETS conditions, PFAS/REACH and Digital Product Passport origin information."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "The Council agenda brings several current industrial, energy and raw-material policy questions into a public ministerial meeting."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Competitiveness Council strategic agenda",
+      "reader_what": "The Council schedules public discussions on refineries, critical raw materials, ETS, PFAS and product-origin rules.",
+      "reader_why": "It marks a concentrated policy debate on industrial resilience and competitiveness.",
+      "reader_more": "The 3–4 December Competitiveness Council agenda included public exchanges on a long-term vision for refinery resilience, availability of scrap and permanent magnets, enabling conditions in the EU ETS, stronger REACH enforcement for PFAS, and origin information in Digital Product Passports. This is a meeting advisory, so it records planned discussions rather than adopted decisions or final policy outcomes.",
+      "deep_analysis": {
+        "work_kind": "Official Council meeting advisory",
+        "research_question": "Which industrial and economic-security topics were scheduled for public discussion at the December 2026 Competitiveness Council?",
+        "main_finding": "The agenda scheduled discussions on refinery resilience, critical raw materials, ETS conditions, PFAS enforcement and product-origin rules.",
+        "method_or_basis": "The Council's official advisory lists the public-session topics and meeting dates; it does not report decisions.",
+        "qualification": "This is an agenda advisory only; it records planned public discussions, not adopted positions, decisions or final legislative outcomes.",
+        "radar_relevance": "It is a current policy-calendar signal connecting industrial resilience, raw materials, energy and product regulation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "secondary_objects": [
+            "materials.critical_raw",
+            "econsec.energy_transition",
+            "econsec.supply_resilience"
+          ],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "coordinates",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is an agenda advisory only; it records planned public discussions, not adopted positions, decisions or final legislative outcomes.",
+          "text": "The Competitiveness Council agenda scheduled public discussions on refinery resilience, critical raw materials, ETS conditions, PFAS enforcement and Digital Product Passport origin information.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3MzbUxMXzRqQVltM3gwMUg3c2JuOEhXU1V6djBCTHFuNHZaQ3dNMDBlb01vR2dLZVhmQmpXZnM5OFJmUGt2ZTVWalpoRlBCMnVQc0JIdzl5WER1SFRQWTFBMHdKNkFMWFR3SnNadHJTMmRGdkhDUlN1enJrNkhoYzNmMXZFWTZaU1VWRGtrbmFVMnlIUzBoUFBxemE3UTJfdXczNXIyS2lhRk1RLWltRXNsaXc?oc=5",
+      "source_hash": "5282ff4e",
+      "identity_hash": "8454cafe1eb8228e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News wrapper did not expose the full Bloomberg article."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "The Bloomberg news report has no DOI."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Bloomberg headline and 2 December 2026 publication date were confirmed."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "The article title, Bloomberg outlet and publication date are consistent in search results."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "found",
+            "note": "The Bloomberg page is identifiable but the full article is not accessible; no matching EDP primary investment release was found."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "found",
+            "note": "Broader searches confirmed the subject concerns EDP's European growth and grid constraints, but did not recover the substantive report."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The item may be relevant to grid investment, but the full report and a primary company source were not recovered; defer."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The Bloomberg article is identifiable, but the paywalled report and any primary EDP investment announcement were not recovered; no investment claims are drafted."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3EwcllLcVdmcG9lcVVkVXVHQ0ZaZm1KR1VoMERjV0FELW5IVW5EMUZvZGZ5ZTV5V2pyMmVhakJTRGlJVFUzeFZhTkRmZmZ5UEJYRHRsWVVUODNudEhNZ0dzZGduZUlxNzF3dXhTRUZHaVJSWXFRR01QLWFYTUN1bkl6bXJMcG93UXJhU3dJVUFZcXU5ZFhBNnFBVUtwSVJ2Rl9fSVpHY0dZMGZyVEh0Wmdud3lSdUdUcjNjag?oc=5",
+      "source_hash": "d55b687d",
+      "identity_hash": "05367dffb756c4a6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Reuters headline and publication date were matched to the article page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Reuters article provides the reported subject and confirms that the issue is the Scotch tariff classification in India talks."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
+            "kind": "news_article_full_text",
+            "note": "The Reuters article reports an EU–India trade-talk dispute over the treatment of Scotch whisky tariffs, a consumer-goods market-access issue.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Reuters article reports an EU–India trade-talk dispute over the treatment of Scotch whisky tariffs, a consumer-goods market-access issue."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "NO_DIRECT_SECURITY_MECHANISM",
+        "reason": "The article concerns a tariff dispute over Scotch whisky in EU–India trade talks, without a strategic supply, coercion or critical-industry mechanism."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR2pYS2tHRUJ3R3NlVGVMVkRfcFZfV0JRV2FiSGpRS0FEcF91ekh2QWdxRUR3TmgxRTFNZ0ZhYzBmUnBTQmRWd2FuM2tHMFphc3lvVlhWTEVuTXNvS09NNlFLSXhCbHo3Z2ppb0wzaDIyUzl2NEVMRU1jLTdTZE5PMjZIZ2IydG1zUlBhOTFZaktMeUluTDVoZmpMVjdYQW1aRndqZ25DR3R1TEJtaFpPdHc4d2pSdWJNek9oTXR0cGxsdw?oc=5",
+      "source_hash": "e7450369",
+      "identity_hash": "a8ac1ff3e4463960",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Reuters headline and 1 December 2026 date match the article page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Reuters article provides the full report of France's position on the proposed car-scheme eligibility."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/",
+            "kind": "news_article_full_text",
+            "note": "The Reuters report covers the French industry's ministerial position on whether the proposed Made in Europe car scheme should extend to Japan and South Korea.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Reuters report covers the French industry's ministerial position on whether the proposed Made in Europe car scheme should extend to Japan and South Korea."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A Member State position shapes the scope of proposed EU local-content preferences for the automotive industry."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "France's position on Made in Europe cars",
+      "reader_what": "France opposes extending the proposed car scheme to Japanese and South Korean manufacturers.",
+      "reader_why": "The debate affects the design of EU industrial preferences and trade relationships.",
+      "reader_more": "Reuters reports that France opposes extending the proposed Made in Europe car scheme to Japanese and South Korean manufacturers. The position forms part of the negotiation over how the EU should define eligible partners and protect its automotive industry. It is a negotiating position, not a final adopted rule.",
+      "deep_analysis": {
+        "work_kind": "News report on Member State negotiating position",
+        "research_question": "Which countries does France want excluded from the proposed Made in Europe automotive scheme?",
+        "main_finding": "France opposes extending the proposed scheme to Japanese and South Korean manufacturers.",
+        "method_or_basis": "The Reuters article reports the French ministerial position and its implications for the proposed EU automotive preference rules.",
+        "qualification": "This is a French negotiating position on a proposed scheme, not an adopted final eligibility rule.",
+        "radar_relevance": "It is a current industrial-policy debate about local-content preferences, the automotive value chain and the EU's trade relationships.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industry.european_preference",
+          "secondary_objects": [
+            "industrial.ev_capacity",
+            "trade.agreement",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "French Government",
+            "class": "member_state"
+          },
+          "mechanism": "opposes",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "France"
+            ]
+          },
+          "kind": "action",
+          "qualification": "This is a French negotiating position on a proposed scheme, not an adopted final eligibility rule.",
+          "text": "France opposes extending the proposed Made in Europe car scheme to Japanese and South Korean manufacturers.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEtYTS1IS25Jb1Bqc0xvVjVkTDNTazcwbGt0dGJBMWUzaDJSWWhpbk9EbzRoYlU1Q0U4Mk1rX1BHMWJYbUZoem1YQ2tXQkpndW1DWmtydC1VclY2Sm9fMXFnaTk4RUNqaktKTXBtUnhpc0lFWGFZOWF6QWdwYTZicnNQRHo?oc=5",
+      "source_hash": "7c33654c",
+      "identity_hash": "05f945dd6dc88a33",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Financial Times headline and 30 November 2026 date were matched to the blueprint handover."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The European Commission provides the complete human-centric Industrial AI blueprint as an official PDF."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "found",
+            "note": "The Commission's audiovisual transcript and independent coverage confirm the blueprint's handover and advisory status."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://commission.europa.eu/document/download/7a11c4a5-aaa7-43e5-a857-f38b14b0f3df_en?filename=Europe%E2%80%99s-Industrial-AI-Opportunity-Part-A-A-Human-Centric-Blueprint.pdf",
+            "kind": "official_commission_blueprint_pdf",
+            "note": "The Commission-hosted blueprint PDF is the primary document handed to the Commission President and contains the ten game-changing initiatives, compute ambitions and industrial-AI recommendations.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Commission-hosted blueprint PDF is the primary document handed to the Commission President and contains the ten game-changing initiatives, compute ambitions and industrial-AI recommendations."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A new official blueprint proposes concrete industrial-AI actions and capability targets for European compute, chips and industrial adoption."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Europe's industrial AI blueprint",
+      "reader_what": "The EU Special Envoy presents ten recommendations to strengthen Europe's industrial AI capabilities.",
+      "reader_why": "Compute, chips and industrial adoption are central to future competitiveness.",
+      "reader_more": "The Special Envoy's blueprint proposes ten initiatives across industrial AI, including a goal of raising Europe's share of global AI compute from under 5% to 15% by 2030. It also recommends open architectures, a governance layer for AI models, stronger semiconductor capability and wider industrial-data sharing. These are recommendations for the Commission and industry, not adopted EU targets.",
+      "deep_analysis": {
+        "work_kind": "Official strategic blueprint / recommendations",
+        "research_question": "What capability-building actions does the Commission's Special Envoy recommend to strengthen Europe's industrial AI position?",
+        "main_finding": "The blueprint proposes ten initiatives, including a 15% share of global AI compute by 2030, stronger chips and wider industrial-AI adoption.",
+        "method_or_basis": "The official Commission PDF sets out the ten initiatives and the Special Envoy's proposed targets and implementation ideas.",
+        "qualification": "The blueprint contains recommendations from the Special Envoy and is not an adopted Commission strategy or binding EU target.",
+        "radar_relevance": "It is a current strategic-policy proposal on AI compute, semiconductors, data and industrial adoption.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "compute.capacity",
+          "secondary_objects": [
+            "ai.adoption",
+            "chips.fab",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "Jim Hagemann Snabe, Special Envoy for Industrial AI",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-11-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The blueprint contains recommendations from the Special Envoy and is not an adopted Commission strategy or binding EU target.",
+          "text": "The Special Envoy's blueprint proposes ten initiatives, including raising Europe's share of global AI compute from under 5% to 15% by 2030.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC0350",
+      "source_hash": "709506ae",
+      "identity_hash": "a4d5637975db80c3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The official impact-assessment summary concerns ecodesign and energy-labelling requirements for space heaters and combination heaters, not strategic energy supply or critical dependencies."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "http://publications.europa.eu/resource/cellar/79f0ec76-eca4-11f1-b745-01aa75ed71a1.0001.03/DOC_1",
+            "kind": "official_commission_staff_working_document",
+            "note": "The official impact-assessment summary concerns ecodesign and energy-labelling requirements for space heaters and combination heaters, not strategic energy supply or critical dependencies.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official impact-assessment summary concerns ecodesign and energy-labelling requirements for space heaters and combination heaters, not strategic energy supply or critical dependencies."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "NO_DIRECT_SECURITY_MECHANISM",
+        "reason": "The impact assessment focuses on product energy-efficiency standards and consumer energy use, without a direct strategic supply or economic-security analysis."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnlXaFhKWlJmZGh4QU5NYWEyNExtWm9rb3VRZTY2eU1KVlU0VGJnSHFMdUoyb2pDQ0k4Q25Ja0J0eUZTQjEyTTFWT01zVklkTVZzRGtWX2JRb29GQmk0NkhXSHEwb281Ym9iRlp0WWlXaGhsQmwyU05Ddzg1STllVFJOM25pb2VhVUNMbndaeUo5QXZnRkpLd3VxdjdJYXRLR3pxb0xDR3JJeWhuVW5fT09ndW4xU2RmdXYwdGptRQ?oc=5",
+      "source_hash": "4291d794",
+      "identity_hash": "9bf8fc3c5c1c7eee",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "none_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News wrapper did not expose the Table Media item or its full text."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "No DOI or registered scholarly identifier is associated with this newsletter-style news item."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "not_found",
+            "note": "Exact-title searches for Europe's de-risking dilemma did not locate a matching Table Media article page."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "not_found",
+            "note": "Searches combining the title, Table Media and the 3 December 2026 date did not verify a byline or standalone work."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "not_found",
+            "note": "No accessible Table Media publisher page or archived newsletter containing the assigned item was located."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "Broader searches returned unrelated commentary on de-risking but no source matching the assigned record."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The item may be a relevant newsletter headline, but no matching publisher page or substantive text was recovered after the full search ladder."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "",
+        "reason_code": "SOURCE_MISMATCH",
+        "reason": "The assigned Table Media item appears to be a newsletter or bundled briefing, but its exact article identity and substantive text could not be recovered."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiswFBVV95cUxPaGEteXdqVXMwb1lodnNUR0poYUZHSGV0ZFMwOWQyNmVLTFlhdjY1dE5RY0dHeGozN3hSb3hzR3BtSjM4NllQM1p4Tlhab1pNbThSU1BJSU5fWVY1NHZiTnBfbmVTaUZ5NG9TcWpuWU1UWDI2aGYxZ29VZXBsbUxtWlI5aTR5a2RwcVBkbloySHpJOGd3N2szYWk4dGFIRDZLekJ3YUxXVGc1RllVNjRUV2VlRQ?oc=5",
+      "source_hash": "0f03e637",
+      "identity_hash": "610c3ce3f5ac3770",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Reuters headline and 3 December 2026 date were matched to the syndicated article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Euronext page carries the full Reuters report and identifies the central-bank coordination plan."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://live.euronext.com/en/financial-news/spain-portugal-eye-quantum-proof-encryption-protect-payments",
+            "kind": "news_article_reprint",
+            "note": "The Euronext-hosted Reuters article provides the report on Spain and Portugal's central-bank coordination on post-quantum protection for payments.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Euronext-hosted Reuters article provides the report on Spain and Portugal's central-bank coordination on post-quantum protection for payments."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A cross-border central-bank coordination initiative addresses quantum-era risks to payment infrastructure."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Spain and Portugal plan quantum-safe payments",
+      "reader_what": "The two central banks coordinate on post-quantum protection for payment systems.",
+      "reader_why": "Payments are critical infrastructure, and cryptographic transition needs advance planning.",
+      "reader_more": "Reuters reports that Spain and Portugal's central banks are coordinating on post-quantum cryptography for the Iberian financial sector. The report follows warnings that advances in quantum computing could undermine current cryptographic protections. It describes a plan and coordination effort, not a deployed quantum-safe payment system.",
+      "deep_analysis": {
+        "work_kind": "News report on cross-border financial-infrastructure planning",
+        "research_question": "How are Spain and Portugal preparing their payment infrastructure for potential quantum threats to current cryptography?",
+        "main_finding": "The central banks are coordinating on post-quantum cryptography, but the report does not say the new system is already deployed.",
+        "method_or_basis": "The Reuters report describes the warning and the cross-border coordination between the two central banks.",
+        "qualification": "This is a warning and coordination plan; the article does not say that a post-quantum payment system has already been deployed.",
+        "radar_relevance": "It is a current resilience development for financial infrastructure and quantum-safe digital systems.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "finance.payment_infrastructure",
+          "secondary_objects": [
+            "quantum.communication_infrastructure",
+            "critical_infrastructure.resilience",
+            "cybersecurity.sme_resilience"
+          ],
+          "actor": {
+            "name": "Banco de España and Banco de Portugal",
+            "class": "member_state"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "intention",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Spain",
+              "Portugal"
+            ]
+          },
+          "kind": "action",
+          "qualification": "This is a warning and coordination plan; the article does not say that a post-quantum payment system has already been deployed.",
+          "text": "Spain and Portugal's central banks are coordinating on post-quantum cryptography to protect Iberian payment systems from future quantum threats.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://borderlex.net/2026/12/03/france-demands-strict-made-in-europe-rules-but-eu-capitals-divided/",
+      "source_hash": "5ebecafe",
+      "identity_hash": "21d3277a5ac31dd0",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Borderlex article URL did not load a usable article body."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "The Borderlex news article has no DOI."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact headline appears in Borderlex-linked social/news references for 3 December 2026."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "The title, Borderlex outlet and publication date are consistent in the accessible references, but the byline was not verified."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "The Borderlex publisher page remained inaccessible and no official EU document confirmed the article's specific account of Member State divisions."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "found",
+            "note": "Broader searches confirm a live debate on Made in Europe rules but do not recover the article's substantive details."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The policy topic is in-scope, but the article's specific account and evidence cannot be checked without the text; defer."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The Borderlex headline and date are identifiable, but the article page was inaccessible and no substantive full text or independent confirmation was recovered."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XG06406",
+      "source_hash": "613a31f3",
+      "identity_hash": "068c7dc5a1494a30",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "none_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "mismatch",
+            "note": "The supplied Publications Office celler URL did not expose a document matching the scanner's claimed CELEX and date."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "The Official Journal notice has no DOI; this identifier route is not applicable to the assigned notice."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "mismatch",
+            "note": "Exact-title searches returned earlier 2026 notices with different Official Journal numbers and dates, not the assigned December record."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "mismatch",
+            "note": "The title is reused across notices, but the retrieved versions are dated July 2026 and do not match the assigned 2 December 2026 item."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "mismatch",
+            "note": "EUR-Lex did not verify the claimed CELEX 52026XG06406; accessible notices have different identifiers and dates."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "mismatch",
+            "note": "Broader EUR-Lex searches show this is a recurring data-subject notice, but no exact record matching the assigned identifier and date was found."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "mismatch",
+            "note": "The scanner's CELEX validation route did not resolve to the claimed notice; nearby records are earlier versions of the same generic notice."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The supplied identifier and date do not match the accessible EUR-Lex versions of this recurring notice; no matching record was recovered."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "",
+        "reason_code": "SOURCE_MISMATCH",
+        "reason": "The scanner's CELEX/source URL could not be matched to the claimed 2 December 2026 notice; exact-title searches returned other, differently dated versions of a recurring data-protection notice."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYmFWNjNhajJQSHI0d2lJMUx0SW5PQjduc1dFX0N6bkswd0txdl8zdy1sZzc2MVNlelBWZk90QXJoNkRuaTI3VGJtNGpWN1R2eGNwbEVjelhtbmN1X3B2anRMNG53RUdRVUl2aWZ3Ylh2eTR3SkVlZDdkXy1hN3pLelVhcl9kRi1ISWYzVDFvQUtmeWhpNklnaWVGNnVYUzNScEV6Ry01QldYTk5FdVBxZm9tRU5HVVZjeFRoYUxBSmI?oc=5",
+      "source_hash": "415900ed",
+      "identity_hash": "e954f9277fc4d078",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact EUobserver headline and publication date were matched to the publisher page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The EUobserver page identifies the item as commentary and provides its full argument."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://euobserver.com/252930/how-europe-got-derailed-by-china-as-beijing-takes-global-lead-on-technology-and-clean-energy/",
+            "kind": "publisher_opinion_article",
+            "note": "The EUobserver article is an opinion/commentary on Europe's response to China's technology and clean-energy lead, not a new policy decision or completed evidence-led study.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The EUobserver article is an opinion/commentary on Europe's response to China's technology and clean-energy lead, not a new policy decision or completed evidence-led study."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "OPINION_NOT_EVIDENCE_PRODUCT",
+        "reason": "The item is a commentary/opinion article rather than an evidence-led study, official strategy or substantive policy decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmZvZTFtNkw4SXNxVmlDMjNjaGJVS1dLSnU2NnBlWVZDWVZPVXNsbUQwV0lMODJhajdGR1dfUVJnYVF6b1JtSWlXTkpZYnIwSjJZb0xBMlRTcGw5Vy1tTjB2RTdFX291TjFxdW5MLTFKejlKZGNXWWUyQmVaTjhTM3FLUk5rQVY2M2VaRlZ0YjF1UUtNWW95WWgyZmxSMVlkTkE?oc=5",
+      "source_hash": "dd2bfed0",
+      "identity_hash": "e815fe733fc4685a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Reuters headline and 30 November 2026 date were matched to the article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Reuters article provides the report of the EU position and the stated concerns about US export-control reach."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
+            "kind": "news_article_full_text",
+            "note": "The Reuters article reports EU support for the Dutch position against the proposed US MATCH Act and describes concerns about extraterritorial controls.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Reuters article reports EU support for the Dutch position against the proposed US MATCH Act and describes concerns about extraterritorial controls."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A public EU position challenges proposed US export controls with potential effects on European semiconductor suppliers."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU backs Dutch opposition to US chip bill",
+      "reader_what": "The EU urges Washington not to impose the proposed MATCH Act export controls.",
+      "reader_why": "The bill could affect European suppliers and transatlantic technology cooperation.",
+      "reader_more": "Reuters reports that the EU has joined the Netherlands in urging the United States not to impose the MATCH Act. The concern is that unilateral US controls could reach allied suppliers and disrupt companies operating across the transatlantic semiconductor value chain. The bill remains proposed legislation, and the EU position is diplomatic opposition rather than a concluded agreement.",
+      "deep_analysis": {
+        "work_kind": "News report on EU diplomatic position",
+        "research_question": "How is the EU responding to proposed US export-control legislation that could affect European semiconductor suppliers?",
+        "main_finding": "The EU joined the Netherlands in urging the United States not to impose the proposed MATCH Act controls.",
+        "method_or_basis": "The Reuters article reports the EU position and the concerns about extraterritorial effects on allied suppliers.",
+        "qualification": "The report concerns a proposed US bill and diplomatic opposition, not an enacted US law or a settled transatlantic agreement.",
+        "radar_relevance": "It is a current transatlantic dispute over export controls, semiconductor supply chains and the reach of third-country regulation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "export_control.third_country_regime",
+          "secondary_objects": [
+            "chips.international_cooperation",
+            "export_control.regulation",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "opposes",
+          "direction": "becomes_contested",
+          "status": "intention",
+          "status_date": "2026-11-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The report concerns a proposed US bill and diplomatic opposition, not an enacted US law or a settled transatlantic agreement.",
+          "text": "The EU joins the Netherlands in urging the United States not to impose the proposed MATCH Act's extraterritorial semiconductor export controls.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMingFBVV95cUxQT0FaTnc5LUtWMmVua2Z0MmEyNlhkVGNrNEhIby1RdmlmUjExYURIdEg2NXg5SkFobXdHeXhWZENYUHl0VXFRM0hFdG5LdGV2VUVzdUcxTzNxbEMzaG4wRGJta1ZrcmFuMjFfYTdINlpxbDdmOGktbndnei1PTndVREFvb0VwdmdpbGdrTFo2NlZsS0lUSW5YV2FOenltQQ?oc=5",
+      "source_hash": "3ab66a6f",
+      "identity_hash": "6c05c6de665f679a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact weekly-roundup title and publication date were matched to the EUobserver page."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The publisher page confirms the item is a weekly roundup of unrelated news topics."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://euobserver.com/252263/this-week-spanish-election-result-us-tariffs-and-lagardes-farewell/",
+            "kind": "publisher_news_roundup",
+            "note": "The EUobserver page is a weekly news agenda/round-up covering several unrelated items rather than a standalone economic-security work.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The EUobserver page is a weekly news agenda/round-up covering several unrelated items rather than a standalone economic-security work."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "NON_SUBSTANTIVE_RECORD",
+        "reason": "This is a weekly news roundup covering unrelated items, not a standalone evidence product or a distinct economic-security development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0JuUkRtaG52MGZ1WlA3Smx3T003U3hPaDJkbVk4VGE2Tl9Ic2JmN0FRVTdTSEM5cVVoSUZBSk1QdzVGT1FSdzFiRlNzUnB1bXNMa3gxTUUwR2l4X0t3RzlkMnV3NnhFeGxUbTBqQmlLbFViTF9MTENmZVhFVjNFQnJjYUlkNG5Cb3hXRC04U01KOGlXR1JRNGpEUVYwd1JFakdiRlIxRlA0N3hPbDFWWGZSMkI?oc=5",
+      "source_hash": "633252df",
+      "identity_hash": "53131ee1175a57a9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Politico headline and 4 December 2026 date were matched to the reprinted article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The full article text is available through a news reprint that attributes the report to Politico."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://breakingnewseu.com/article/97c3b837-b3e7-4f0c-8c14-324c746103a8",
+            "kind": "news_article_reprint",
+            "note": "The reprint carries the Politico report on Dutch Prime Minister Rob Jetten's criticism of the proposed US chip export-control bill.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The reprint carries the Politico report on Dutch Prime Minister Rob Jetten's criticism of the proposed US chip export-control bill."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "A public statement from the Dutch Prime Minister escalates opposition to proposed US extraterritorial chip controls."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Dutch PM criticises US chip export bill",
+      "reader_what": "The Dutch Prime Minister calls the proposed US bill exceptionally unwise.",
+      "reader_why": "The proposal could constrain European chipmaking-equipment suppliers and transatlantic trade.",
+      "reader_more": "Politico reports that Dutch Prime Minister Rob Jetten criticised the proposed MATCH Act, describing it as exceptionally unwise. The concern is the bill's potential reach over allied semiconductor-equipment suppliers, including ASML. The bill is proposed legislation, and the statement is a political position rather than a change in export-control law.",
+      "deep_analysis": {
+        "work_kind": "News report on government position",
+        "research_question": "What position has the Dutch Prime Minister taken on the proposed US MATCH Act and its effects on European suppliers?",
+        "main_finding": "Jetten called the proposed bill exceptionally unwise and warned of risks to allied semiconductor suppliers.",
+        "method_or_basis": "The article reports the Prime Minister's statement and the implications for ASML and transatlantic semiconductor trade.",
+        "qualification": "The article reports political opposition to proposed US legislation; the MATCH Act is not an enacted export-control regime.",
+        "radar_relevance": "It captures a current political response to extraterritorial export controls affecting European strategic technology firms.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "export_control.third_country_regime",
+          "secondary_objects": [
+            "chips.international_cooperation",
+            "export_control.regulation",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "Dutch Prime Minister Rob Jetten",
+            "class": "member_state"
+          },
+          "mechanism": "opposes",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Netherlands"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The article reports political opposition to proposed US legislation; the MATCH Act is not an enacted export-control regime.",
+          "text": "Dutch Prime Minister Rob Jetten called the proposed US MATCH Act exceptionally unwise, citing risks to allied semiconductor suppliers such as ASML.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMizgFBVV95cUxOMnUtYUsxS3RUMzl3eFNvcUhyVUh5T0hxbG1YVTRGN0o0d3lkaE9vellSN1BlWXNJazJhTW96b3lVWUE5aHZaaXg0Slg2M3M2MzB0TjFNc3BWSnZqWGRZNXRlTWhySmFveUlkSzBCd0RpVERLbS12d0YzUVhwRXg2clBpX1E5bUVtRGNJTGVIWUYxd3o2TFJ2YTZRSFU2U0R5LU82ZE1zUXlJN1phZXNnclBTeXdtdEFhZHltMkVpbmtETEM4aVkzSGx5MFBxdw?oc=5",
+      "source_hash": "b2287edd",
+      "identity_hash": "b37b4f99c126d509",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The exact Reuters headline and article body were recovered from the Reuters result."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Reuters article provides the full report; its publication/update date is 2 December 2026, correcting the scanner's 25 November date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.reuters.com/sustainability/boards-policy-regulation/eu-commission-clears-french-sustainable-wine-pricing-deal-2026-11-25/",
+            "kind": "news_article_full_text",
+            "note": "The Reuters article reports Jetten's 2 December remarks on the proposed US MATCH Act and the Netherlands' response to possible extraterritorial export controls.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Reuters published the report on 25 November and updated it on 2 December; the scanner's publication date is correct, while the reported remarks occurred on 2 December."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "CURRENT_POLICY_EVENT",
+        "reason": "Reuters reports an earlier Dutch government response to the same proposed US export-control measure, with a corrected publication date."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Dutch response to US chip controls",
+      "reader_what": "The Dutch Prime Minister criticises proposed US restrictions on chipmaking exports to China.",
+      "reader_why": "The proposal raises questions about allied supply chains and extraterritorial control.",
+      "reader_more": "Reuters reports Jetten's criticism of the proposed MATCH Act and the Netherlands' concern about unilateral US restrictions affecting allied semiconductor suppliers. The source page dates the article to 2 December 2026, not the scanner's 25 November date. This is a political response to proposed legislation, not a change in law.",
+      "deep_analysis": {
+        "work_kind": "Reuters news report",
+        "research_question": "How did the Dutch Prime Minister respond to the proposed US MATCH Act and its potential effect on allied chipmaking suppliers?",
+        "main_finding": "Jetten called the proposed restrictions extremely unwise and opposed unilateral controls affecting allied suppliers.",
+        "method_or_basis": "The Reuters report describes the Prime Minister's remarks and the Dutch position on the proposed legislation.",
+        "qualification": "The article concerns proposed US legislation and a political response; it does not describe an enacted law or a completed bilateral agreement.",
+        "radar_relevance": "It records a current response to extraterritorial export-control proposals affecting European semiconductor supply chains.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "export_control.third_country_regime",
+          "secondary_objects": [
+            "chips.international_cooperation",
+            "export_control.regulation",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "Dutch Prime Minister Rob Jetten",
+            "class": "member_state"
+          },
+          "mechanism": "opposes",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2026-12-02",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Netherlands"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The article concerns proposed US legislation and a political response; it does not describe an enacted law or a completed bilateral agreement.",
+          "text": "Jetten called the proposed US restrictions on chipmaking exports to China extremely unwise and warned against unilateral controls on allied suppliers.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:43de7de3c783602b",
+      "source_hash": "e2187ec9",
+      "identity_hash": "008d3b1f53a380ec",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The repository PDF contains the Intereconomics Forum article, its discussion of the EU–Mercosur Interim Trade Agreement and its argument on market access and critical raw materials."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://content.openalex.org/works/W7167225318.pdf",
+            "kind": "repository_full_text_pdf",
+            "note": "The repository PDF contains the Intereconomics Forum article, its discussion of the EU–Mercosur Interim Trade Agreement and its argument on market access and critical raw materials.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The repository PDF contains the Intereconomics Forum article, its discussion of the EU–Mercosur Interim Trade Agreement and its argument on market access and critical raw materials."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "HISTORICAL_CONTEXT",
+        "reason": "Historical analysis of a major EU geoeconomic partnership and its potential contribution to trade diversification and critical-raw-material access."
+      },
+      "metadata_correction": {
+        "fields": {
+          "type": "Intereconomics Forum article / industry-policy advocacy"
+        },
+        "unset": [],
+        "reason": "The source identifies the item as a Forum article written from a BusinessEurope perspective."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU-Mercosur partnership and competitiveness",
+      "reader_what": "The article explains how the interim agreement could improve EU market access and access to critical raw materials.",
+      "reader_why": "It is a major partnership option for trade diversification and strategic inputs.",
+      "reader_more": "The Intereconomics Forum article argues that the EU–Mercosur Interim Trade Agreement can support European competitiveness through tariff reductions, market access and more reliable access to critical raw materials. The agreement entered provisional application on 1 May 2026. The article is authored from an industry-association perspective, so projected benefits should not be treated as an independent impact evaluation.",
+      "deep_analysis": {
+        "work_kind": "Historical policy-advocacy article",
+        "research_question": "How could the EU–Mercosur Interim Trade Agreement support European competitiveness and diversify access to strategic inputs?",
+        "main_finding": "The article argues that the agreement can improve market access and access to critical raw materials; provisional application began on 1 May 2026.",
+        "method_or_basis": "The author reviews the agreement's trade provisions and strategic rationale from a European business perspective.",
+        "qualification": "The article is authored from an industry-association perspective and argues for the agreement; expected benefits are projections, not realised impact estimates.",
+        "radar_relevance": "It provides historical context on EU geoeconomic partnerships, trade diversification and access to critical raw materials.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [
+            "trade.market_access",
+            "partnership.critical_minerals",
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "European Union and Mercosur",
+            "class": "european_system"
+          },
+          "mechanism": "partners",
+          "direction": "expands",
+          "status": "in_force",
+          "status_date": "2026-05-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The article is authored from an industry-association perspective and argues for the agreement; expected benefits are projections, not realised impact estimates.",
+          "text": "The EU–Mercosur Interim Trade Agreement entered provisional application on 1 May 2026, creating a framework for tariff reductions and improved access to critical raw materials.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:015c2d2bb2bbc5af",
+      "source_hash": "837f0eeb",
+      "identity_hash": "c6dc93452b1849c2",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied wrapper or landing URL did not expose the assigned work in a usable form."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "The publisher page confirms the exact title Firewalls under EU Sanctions Law: Lessons from the EuroChem Case."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "CELIS's official publication page confirms the author, publication date and legal analysis."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://celis.institute/publications/non-paper-no-01-2026-firewalls-under-eu-sanctions-law-lessons-from-the-eurochem-case/",
+            "kind": "publisher_non_paper_page",
+            "note": "The CELIS publication page identifies the non-paper, author and legal question and provides a substantive summary of the EuroChem firewall analysis.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The CELIS publication page identifies the non-paper, author and legal question and provides a substantive summary of the EuroChem firewall analysis."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "HISTORICAL_CONTEXT",
+        "reason": "Practitioner legal analysis provides a concrete case study of how EU sanctions controls interact with continued operations of non-listed entities."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Firewalls under EU Sanctions Law: Lessons from the EuroChem Case",
+          "authors": "Martin Seyfarth",
+          "source": "CELIS Institute",
+          "date": "2026-02-18",
+          "type": "Non-Paper / practitioner legal analysis"
+        },
+        "unset": [],
+        "reason": "The CELIS publication page provides the complete title, author, source, date and series type."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Firewalls under EU sanctions law",
+      "reader_what": "The paper examines governance firewalls under EU sanctions law through the EuroChem case.",
+      "reader_why": "It shows how sanctions compliance can affect lawful operations and ownership structures.",
+      "reader_more": "The CELIS non-paper analyses the use of corporate and governance firewalls in the context of EU sanctions law, using the EuroChem case. It considers how a listed person's control or benefit can be prevented while a non-listed EU entity continues lawful operations. The work is a practitioner legal analysis, not a binding court judgment or Commission interpretation.",
+      "deep_analysis": {
+        "work_kind": "Practitioner legal analysis / non-paper",
+        "research_question": "How can governance firewalls address ownership and control risks under EU sanctions while allowing lawful operations to continue?",
+        "main_finding": "The paper uses the EuroChem case to examine whether governance firewalls can prevent a listed person's control or benefit without stopping lawful activity by a non-listed entity.",
+        "method_or_basis": "The author analyses EU sanctions-law concepts and the EuroChem case from a practitioner perspective.",
+        "qualification": "This is a practitioner-authored legal analysis, not a CJEU judgment or binding Commission guidance; conclusions depend on facts and competent-authority interpretation.",
+        "radar_relevance": "It provides historical context on sanctions implementation, ownership/control tests and the operational consequences of restrictive measures.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "sanctions.secondary_exposure",
+          "secondary_objects": [
+            "sanctions.circumvention",
+            "critical_infrastructure.resilience",
+            "econsec.toolbox_coordination"
+          ],
+          "actor": {
+            "name": "Martin Seyfarth",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-02-18",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "This is a practitioner-authored legal analysis, not a CJEU judgment or binding Commission guidance; conclusions depend on facts and competent-authority interpretation.",
+          "text": "The legal paper uses the EuroChem case to examine whether governance firewalls can prevent a listed person's control or benefit while preserving lawful operations of a non-listed EU entity.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:fe635f79fce7475a",
+      "source_hash": "ad32b5f5",
+      "identity_hash": "a74980e354a6fe69",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The JRC repository provides the strategic research agenda for biodiversity, but its focus is biodiversity science and ecosystem research rather than economic-security dependencies."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149165",
+            "kind": "official_jrc_report",
+            "note": "The JRC repository provides the strategic research agenda for biodiversity, but its focus is biodiversity science and ecosystem research rather than economic-security dependencies.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The JRC repository provides the strategic research agenda for biodiversity, but its focus is biodiversity science and ecosystem research rather than economic-security dependencies."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "NO_DIRECT_SECURITY_MECHANISM",
+        "reason": "The report is an official biodiversity research agenda but does not analyse strategic economic-security exposure, critical supply chains or EU industrial capability."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:0f4e7c675ce9dc7c",
+      "source_hash": "f25eef0e",
+      "identity_hash": "1c4149211b98fef0",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The CELIS page identifies the same Non-Paper No 02/2026 PDF retained as Worker A record A5, with matching title, editors and publication date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://celis.institute/publications/non-paper-no-02-2026-protect-promote-partner-economic-security-when-the-conversation-gets-harder/",
+            "kind": "publisher_non_paper_page",
+            "note": "The CELIS page identifies the same Non-Paper No 02/2026 PDF retained as Worker A record A5, with matching title, editors and publication date.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The CELIS page identifies the same Non-Paper No 02/2026 PDF retained as Worker A record A5, with matching title, editors and publication date."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "DUPLICATE_WORK",
+        "reason": "This is the same CELIS Non-Paper No 02/2026 already retained as Worker A record A5; it is dropped here to avoid double-counting across packages."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Non-Paper No 02/2026: Protect, Promote, Partner: Economic Security When the Conversation Gets Harder",
+          "authors": "Edited by Murtaza Mustansir, Steffen Hindelang, Roland M. Stein and Bálint Kovács",
+          "source": "CELIS Institute",
+          "date": "2026-11-27",
+          "type": "Non-Paper / forum synthesis"
+        },
+        "unset": [],
+        "reason": "The publisher page provides the full title, editors and publication date; the record is an exact cross-package duplicate."
+      },
+      "duplicate": {
+        "status": "review",
+        "duplicate_of": "",
+        "reason": "Exact same CELIS non-paper and PDF as Worker A record A5; retained in Worker A."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:0322c06c4b8fc995",
+      "source_hash": "db4e1a53",
+      "identity_hash": "c4127faf95b241e3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The assigned source resolved to the matching work; The EPC page is an expert preview/round-up of the March 2026 European Council summit, containing commentary on energy, competitiveness and security rather than an evidence-led study or adopted strategy."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "url": "https://www.epc.eu/publication/eu-leaders-summit-roundup-epc-experts-highlight-energy-shocks-competitiveness-and-security/",
+            "kind": "publisher_policy_roundup",
+            "note": "The EPC page is an expert preview/round-up of the March 2026 European Council summit, containing commentary on energy, competitiveness and security rather than an evidence-led study or adopted strategy.",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The EPC page is an expert preview/round-up of the March 2026 European Council summit, containing commentary on energy, competitiveness and security rather than an evidence-led study or adopted strategy."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "",
+        "reason_code": "OPINION_NOT_EVIDENCE_PRODUCT",
+        "reason": "The item is an expert commentary roundup ahead of a summit, not a completed evidence-led study or official strategic decision."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    }
+  ]
+}
