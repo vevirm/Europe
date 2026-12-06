@@ -7,27 +7,27 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **3656** (Main **1602** + Historical **2054**)
-- Automatic queue still needing V2 verification: **61** (Main **22** + Historical **39**)
-- Currently assigned to workers: **61** (Main **22** + Historical **39**)
+- Automatic queue still needing V2 verification: **83** (Main **44** + Historical **39**)
+- Currently assigned to workers: **47** (Main **38** + Historical **9**)
 - Bounded access-recovery retries still eligible: **31**
 - Dropped after three failed recovery passes (archived): **213**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **0**
+- Automatic queue pending and not yet assigned: **36**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261205T131728Z-d8c78ee84afd`
-- Assigned unresolved records: **36**
-  1. `historical:id:97b12f2245e07cbd` — EU Foreign Subsidies Regulation in Its Third Year | CELIS
-  2. `historical:id:5a319fd680bc9bac` — Foreign Investment in EU Defence: Screening and Autonomy
-  3. `historical:id:0d5a85fcd3a8b362` — FDI Screening, FSR and EU Strategic Technologies | CELIS
-  4. `historical:id:1069f799196fc1d7` — EU Economic Security and the Transatlantic Shift | CELIS
-  5. `historical:id:e88d9b703e4d51b9` — Sovereign Wealth Funds, Pension Funds and FDI Screening
-  6. `historical:id:6fd93abedddc8abd` — Investment Screening in EU Candidate Countries | CELIS
-  7. `historical:id:0fb85dc648516671` — Investment Screening in Defence: Security and Openness
-  8. `historical:id:af5c7c33ac2a7766` — Export Controls and Outbound Investment Screening | CELIS
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261206T081932Z-5ef0b485283c`
+- Assigned unresolved records: **22**
+  1. `link:https://doi.org/10.1093/cjres/rsag046` — The strategic autonomy paradox: reshored dependence and uneven regional recoupling in Europe’s battery industry
+  2. `link:https://doi.org/10.1002/waf2.70103` — The Architecture of a Post‐American Security Order in Europe: NATO's Existential Crisis and the Case for Strategic Autonomy
+  3. `link:https://doi.org/10.1093/isagsq/ksag157` — The Quantum Race Imaginary: A Comparative Study of the EU, the US, and Australia
+  4. `link:https://doi.org/10.1080/00396338.2026.2751332` — Greece and Israel’s Pragmatic Strategic Partnership
+  5. `link:https://doi.org/10.1111/jcms.70209` — Securitisation of EU–China Relations? China's Interpretation of the EU's Post‐Ukraine Security Turn and Its Policy Implications
+  6. `link:https://doi.org/10.1002/aepp.70145` — The EU –Mercosur Free Trade Agreement: Productivity, Structural Change, and Deforestation in Brazil
+  7. `link:https://doi.org/10.2196/103202` — Cybersecurity-Related Standards for Connected Medical Devices in the European Union: Systematic Review
+  8. `link:https://doi.org/10.1371/journal.pone.0363321` — CO2 emission responses to Russian gas supply curtailments in four major European economies: A descriptive comparison
+  - … plus 14 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261205T131742Z-967f081c14c4`
