@@ -1,0 +1,950 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261207T083224Z-3a028a92e1a6",
+  "results": [
+    {
+      "record_key": "historical:id:83e7094366642e32",
+      "source_hash": "5ce6c750",
+      "identity_hash": "9847847a754652d9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS Institute URL did not return the article body through the browser route; its slug identifies the GCR Belgium screening chapter."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is assigned to this GCR Insight country chapter; the publisher identifies it through its Foreign Direct Investment Regulation Hub entry."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "GCR's article page matches the exact title 'Belgium: two years of the new FDI screening regime' and dates it 23 October 2025."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "GCR identifies Vincent Reijns as author and 23 October 2025 as publication date; Lexology reproduces the full article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The GCR publisher page identifies the item as a selected-contributor Insight article; Lexology provides a full-text republication of the same article."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "The official FPS Economy 2024–2025 annual report independently confirms 100 notifications, 89 unconditional approvals, one conditional approval, two withdrawals, eight pending and no refusals."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://globalcompetitionreview.com/hub/foreign-direct-investment-regulation-hub-archived/fifth-edition/article/belgium-two-years-of-the-new-fdi-screening-regime",
+            "title": "Belgium: two years of the new FDI screening regime",
+            "evidence_used": false
+          },
+          {
+            "kind": "full_text_republication",
+            "url": "https://www.lexology.com/library/detail.aspx?g=1c225346-7b25-47a2-a949-760868bee401",
+            "title": "Belgium: two years of the new FDI screening regime",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_annual_report",
+            "url": "https://economie.fgov.be/en/file/7472142/download?token=bfY39dVt",
+            "title": "Screening of Foreign Direct Investment - Annual Report 2024-2025",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_publication_record",
+            "url": "https://economie.fgov.be/en/publication/screening-foreign-direct-0",
+            "title": "Screening of Foreign Direct Investment - Annual Report 2024-2025",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "GCR identifies Vincent Reijns and dates the Insight article to 23 October 2025; Lexology carries the full text, and the FPS Economy's annual report corroborates the key second-year statistics."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The full practitioner chapter directly analyses Belgium's operational FDI screening regime and is grounded in the Interfederal Screening Committee's first two annual reports."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Belgium: two years of the new FDI screening regime",
+          "authors": "Vincent Reijns",
+          "source": "Global Competition Review",
+          "date": "2025-10-23",
+          "type": "GCR Insight article (practitioner-authored country chapter)"
+        },
+        "unset": [],
+        "reason": "GCR's article page identifies the exact title, author, original publisher and 23 October 2025 publication date; CELIS is a republishing archive, not the original source."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "Belgium's FDI screening after two years",
+      "reader_what": "A practitioner chapter analyses Belgium's 2023 screening regime and its first two years of implementation.",
+      "reader_why": "It shows how screening translates economic-security risks into national investment review.",
+      "reader_more": "The regime has operated since 1 July 2023. Notifications rose from 68 in the first year to 100 in 2024–25; 89 second-year cases were approved unconditionally, one with mitigating measures, two were withdrawn and eight remained pending. The chapter also details the authority's ability to review non-notified deals and impose remedies. Individual decisions are not public.",
+      "deep_analysis": {
+        "work_kind": "Practitioner-authored country chapter in GCR’s Foreign Direct Investment Regulation Hub",
+        "research_question": "How has Belgium's FDI screening regime operated during its first two years, and what does early practice show about review scope, process, remedies and enforcement?",
+        "main_finding": "Belgium's FDI screening regime is operational and growing: notifications increased from 68 in year one to 100 in year two; in 2024–25, 89 were authorised unconditionally, one with mitigating measures, two were withdrawn and eight remained pending, with no refusals.",
+        "method_or_basis": "The chapter analyses the Belgian FDI Act and the Interfederal Screening Committee's first two annual reports; the official 2024–25 report corroborates the second-year case outcomes.",
+        "qualification": "The chapter is practitioner-authored and individual decisions remain unpublished; the annual reports provide process statistics but limited visibility into substantive screening outcomes.",
+        "radar_relevance": "It shows how national FDI screening translates security concerns about strategic dependencies, supply-chain resilience, critical infrastructure and technology leakage into review criteria and remedies.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Interfederal Screening Committee (Belgium)",
+            "class": "member_state"
+          },
+          "mechanism": "screens",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2025-06-30",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Belgium"
+            ]
+          },
+          "kind": "evidence",
+          "text": "Belgium's FDI-screening mechanism received 100 notifications in 2024–25, up from 68 in 2023–24; no investment was refused, and one was authorised with mitigating measures.",
+          "qualification": "The chapter is practitioner-authored and individual decisions remain unpublished; the annual reports provide process statistics but limited visibility into substantive screening outcomes.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:3cb518406d952852",
+      "source_hash": "798c70e8",
+      "identity_hash": "345c201855687d84",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL could not be opened; the page title and source slug point to the original GCR news item."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is associated with this GCR news report; the item is identified through its publisher title and publication date."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "GCR's official News listing matches the exact headline and reports a 12 June 2024 publication date."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The GCR listing confirms the article title and date, although it does not expose a byline in the public listing."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The GCR News and foreign-direct-investment topic listings carry the item and summarize the Commission official's database statement."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "The Commission's 24 January 2024 COM(2024) 23 proposal provides the primary legislative basis for the secure shared database."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_news_listing",
+            "url": "https://globalcompetitionreview.com/news?page=46&sort=6",
+            "title": "EU FDI screening database would speed up national reviews, official says",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_legislative_proposal",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024PC0023",
+            "title": "COM(2024) 23 final - Proposal for a Regulation on the screening of foreign investments in the Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "GCR's publisher listing confirms the 12 June 2024 story and its summary; COM(2024) 23 confirms the proposed secure database, but the article's predicted speed gains are not measured."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The GCR item reports a concrete EU FDI-screening tool proposal, and the Commission's legislative proposal independently confirms the secure database provision."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "EU FDI screening database would speed up national reviews, official says",
+          "source": "Global Competition Review",
+          "date": "2024-06-12",
+          "type": "specialist news article"
+        },
+        "unset": [],
+        "reason": "GCR's own News listing gives the original publisher, exact title and 12 June 2024 date; CELIS is a republishing archive, not the original source."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "EU FDI screening database proposal",
+      "reader_what": "GCR reports a Commission plan for a shared database to support national FDI reviews.",
+      "reader_why": "Shared case information could reduce capacity gaps among smaller national screening authorities.",
+      "reader_more": "The Commission's 2024 proposal envisaged a secure database to support cooperation on foreign investment screening. GCR reported that the head of the Commission's screening unit expected it to help smaller Member States process cases more quickly. That was a forecast about a proposed tool, not an observed improvement in processing speed.",
+      "deep_analysis": {
+        "work_kind": "Specialist news article reporting a Commission official's view on a proposed shared FDI-screening database",
+        "research_question": "How could shared EU-level information infrastructure support national FDI screening?",
+        "main_finding": "GCR reports that the Commission's investment-screening unit head expected a cross-border database to help smaller Member States process cases faster; COM(2024) 23 proposed a secure database for FDI-screening cooperation and national outcomes.",
+        "method_or_basis": "The GCR publisher listing verifies the article's title, date and official's reported view; the Commission's 2024 proposal supplies the substantive primary detail on the planned database.",
+        "qualification": "The article reports an expected administrative benefit; the Commission proposal confirms a database was proposed, but neither source demonstrates that it actually sped up reviews.",
+        "radar_relevance": "It captures a proposed information-sharing tool intended to strengthen EU-wide investment-screening cooperation and support national authorities with less capacity.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2024-01-24",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "The Commission's 24 January 2024 proposal envisaged a secure database to support EU cooperation on FDI screening and the sharing of national review outcomes.",
+          "qualification": "The article reports an expected administrative benefit; the Commission proposal confirms a database was proposed, but neither source demonstrates that it actually sped up reviews.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:252dd5e932ab753a",
+      "source_hash": "4e6c1a50",
+      "identity_hash": "2b0a02aaa6ad3ac5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL could not be opened; the GCR article identity was recovered through the publisher listings."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is assigned to this GCR news report; its bibliographic identity is established through the publisher news archive."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "GCR’s European Parliament organisation listing matches the exact headline and gives the publication date as 24 January 2024."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The GCR listing confirms the title and 24 January 2024 date; no byline is exposed in the public listing."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "GCR’s publisher listings identify the item as news; the Commission’s COM(2024) 23 and COM(2024) 24 documents provide the underlying primary texts."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "The Commission’s 24 January 2024 economic-security package and its official factsheets independently confirm the FDI proposal and outbound-investment White Paper."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_news_listing",
+            "url": "https://globalcompetitionreview.com/organisations/european-parliament?page=4",
+            "title": "EU unveils proposed reforms to FDI screening regime",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_legislative_proposal",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024PC0023",
+            "title": "COM(2024) 23 final - Proposal for a Regulation on the screening of foreign investments in the Union",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_white_paper",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024DC0024",
+            "title": "COM(2024) 24 final - White Paper on Outbound Investments",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_commission_factsheet",
+            "url": "https://ec.europa.eu/commission/presscorner/api/files/attachment/877348/Factsheet%20Economic%20Security%20-%20outbound%20investment.pdf.pdf",
+            "title": "Monitoring and risk assessment of outbound investments",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "GCR's publisher listing confirms the 24 January 2024 story; COM(2024) 23 and COM(2024) 24 independently establish the proposed inbound FDI-screening revision and outbound-investment review process."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The GCR report covers a concrete EU economic-security package, and the Commission's primary proposal and White Paper substantiate its two investment-screening strands."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "EU unveils proposed reforms to FDI screening regime",
+          "source": "Global Competition Review",
+          "date": "2024-01-24",
+          "type": "specialist news article"
+        },
+        "unset": [],
+        "reason": "GCR's official publisher listing gives the original title and 24 January 2024 publication date; CELIS is the republishing archive."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "EU proposes a stronger investment-security toolkit",
+      "reader_what": "The Commission paired a revised FDI-screening proposal with a White Paper on selected outbound investments.",
+      "reader_why": "It marks the EU's early move to address inward investment risks and technology leakage abroad.",
+      "reader_more": "On 24 January 2024, the Commission proposed a revised EU framework for inbound foreign-investment screening and published a White Paper on outbound investment. The White Paper began a stepwise fact-finding and risk-assessment process for selected sensitive technologies; it was not itself a binding outbound-investment control regime. The two policy tracks should be tracked separately.",
+      "deep_analysis": {
+        "work_kind": "Specialist news article on the European Commission’s 24 January 2024 economic-security package",
+        "research_question": "What did the Commission’s 24 January 2024 package propose for inward and outbound investment screening?",
+        "main_finding": "The Commission’s 24 January 2024 package paired a proposal to require national FDI-screening mechanisms with a White Paper launching a stepwise review of selected outbound investments.",
+        "method_or_basis": "GCR’s specialist news listing reports the package; the Commission’s COM(2024) 23 proposal and COM(2024) 24 White Paper provide the primary documents.",
+        "qualification": "The GCR item reports proposals and a White Paper; it should not be read as evidence that an EU outbound-investment control regime was already in force.",
+        "radar_relevance": "It documents the EU’s early expansion of its investment-security toolkit from screening foreign capital entering the Union to assessing technology-leakage risks from EU outbound investment.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2024-01-24",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "On 24 January 2024, the Commission proposed a revised FDI-screening regulation that would require all Member States to maintain a national screening mechanism.",
+          "qualification": "The GCR item reports proposals and a White Paper; it should not be read as evidence that an EU outbound-investment control regime was already in force.",
+          "confidence": "high"
+        },
+        {
+          "object": "outbound_investment.screening",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2024-01-24",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "The Commission’s White Paper launched a stepwise monitoring and risk-assessment process for selected EU outbound investments in sensitive technologies.",
+          "qualification": "The White Paper invited consultation and proposed a monitoring and risk-assessment process; it did not itself impose binding outbound-investment controls.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:72b669ea25c812b4",
+      "source_hash": "fae1e553",
+      "identity_hash": "e471c521d0f26cb9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL did not expose the GCR article body; the original publisher article was recovered separately."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "The GCR news article has no DOI; its identity is established by the original publisher page and byline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "GCR’s article page matches the exact title and gives 11 December 2023 as the publication date."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The GCR publisher page names Charles McConnell and dates the article 11 December 2023."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The GCR article page confirms the publisher and lead; the ECA’s Special Report 27/2023 is available in full from the audit institution."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "The ECA report and its 6 December 2023 press release independently confirm the audit findings described in the GCR story."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://globalcompetitionreview.com/gcr-fic/article/eu-must-address-fdi-screening-weaknesses-blocs-top-auditor-says",
+            "title": "EU must address FDI screening weaknesses, bloc’s top auditor says",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_performance_audit",
+            "url": "https://www.eca.europa.eu/ECAHTML/SR-2023-27/en/body.html",
+            "title": "Special Report 27/2023: Screening foreign direct investments in the EU",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_audit_press_release",
+            "url": "https://www.eca.europa.eu/en/news/NEWS-SR-2023-27",
+            "title": "Foreign direct investment screening in the EU: time to address weaknesses",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "GCR identifies Charles McConnell's 11 December 2023 report; the ECA's Special Report 27/2023 independently confirms the blind spots, uneven national coverage and low-risk case burden described in the story."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The GCR report is a specialist account of a completed European Court of Auditors performance audit, whose full report substantiates the findings."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "EU must address FDI screening weaknesses, bloc’s top auditor says",
+          "authors": "Charles McConnell",
+          "source": "Global Competition Review",
+          "date": "2023-12-11",
+          "type": "specialist news article"
+        },
+        "unset": [],
+        "reason": "GCR's article page names Charles McConnell and gives the original publication date of 11 December 2023; CELIS's later archive date is not the article's original date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "Auditors identify gaps in EU FDI screening",
+      "reader_what": "GCR reports the European Court of Auditors’ 2023 assessment of the EU screening framework.",
+      "reader_why": "It shows how uneven national rules can leave gaps in EU-wide protection of strategic assets.",
+      "reader_more": "The ECA's Special Report 27/2023 found that six Member States still lacked screening mechanisms and that national definitions and sector coverage diverged. The cooperation mechanism improved information-sharing but was burdened by low-risk or ineligible cases. GCR's item is a specialist news summary; the audit itself is the primary evidence.",
+      "deep_analysis": {
+        "work_kind": "Specialist news article reporting the European Court of Auditors’ performance audit of EU FDI screening",
+        "research_question": "What weaknesses did the European Court of Auditors identify in the EU’s FDI-screening framework?",
+        "main_finding": "The ECA found the framework improved information-sharing but left major gaps: six Member States lacked screening mechanisms, national scopes diverged, and low-risk or ineligible cases burdened the cooperation mechanism.",
+        "method_or_basis": "GCR’s article reports the ECA’s Special Report 27/2023; the primary audit examines the EU regulation, national screening coverage and the operation of the cooperation mechanism.",
+        "qualification": "This is GCR news coverage of the ECA’s audit, not the audit report itself; the ECA report is the primary evidence and its findings should not be treated as an adopted reform.",
+        "radar_relevance": "It documents early gaps in the EU’s investment-security architecture, including uneven national coverage and limitations in cross-border risk coordination.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Court of Auditors",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2023-12-06",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "text": "The ECA found that uneven national screening coverage and inconsistent scope left blind spots in the EU FDI-screening framework, while low-risk or ineligible notifications burdened the cooperation mechanism.",
+          "qualification": "This is GCR news coverage of the ECA’s audit, not the audit report itself; the ECA report is the primary evidence and its findings should not be treated as an adopted reform.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:fd83da8c2ebf0854",
+      "source_hash": "dfb8fcc5",
+      "identity_hash": "d3fd9784a33e023d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL could not be opened, so it did not provide the Law.com article body."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is assigned to this Law.com legal update; the record is a practitioner article rather than a scholarly DOI item."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "Uria Menéndez's first-party publications index lists the exact title 'A key development in M&A: Spanish FDI screening'."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "The same Uria index identifies David López Velázquez, Law.com and 15 April 2021, confirming the bibliographic identity."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "blocked",
+            "note": "Law.com’s article page remained inaccessible; the author’s firm confirms publication metadata but does not reproduce the article text."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "Broader searches located Spanish FDI regime legislation and OECD analysis, but no matching full text or independent copy of the Law.com article; those sources cannot replace it."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "author_firm_publication_listing",
+            "url": "https://www.uria.com/es/publicaciones?area=101&page=8",
+            "title": "A key development in M&A: Spanish FDI screening",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_spanish_fdi_law_context",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21187",
+            "title": "Law 19/2003 on the legal regime of capital movements and foreign economic transactions",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Uria Menéndez's first-party publications index confirms the Law.com title, author David López Velázquez and 15 April 2021 date. The Law.com article body was not recovered, and separate Spanish FDI-law materials cannot substitute for its analysis."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Uria Menéndez's first-party publication record confirms the Law.com item, author and 15 April 2021 date, but the Law.com article text remained inaccessible after recovery attempts; separate Spanish FDI-law materials cannot replace the claimed article."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:cc6907d9a775500f",
+      "source_hash": "164338cf",
+      "identity_hash": "234f314f0ac90295",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "title_only",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL returned an access error and no article body could be retrieved."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is supplied for this Advanced Television news item, and no DOI record surfaced in publisher searches."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "not_found",
+            "note": "Exact-title searches for 'Report: 5G set for 2021 investment boom' did not return a matching Advanced Television article."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "not_found",
+            "note": "Searches for the title with the supplied 1 April 2021 date did not identify an author or a matching article record."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "not_found",
+            "note": "Advanced Television’s April 2021 archive and publisher-domain searches did not locate the claimed report."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "Broader searches found unrelated 5G investment forecasts, but none matched the exact title and date; they cannot verify this work."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The claimed Advanced Television report could not be independently located after exact-title, date, archive and publisher searches; related 5G forecasts are not the same work."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "A",
+        "reason_code": "IDENTITY_NOT_VERIFIED",
+        "reason": "The supplied CELIS archive page is inaccessible and no exact-title or matching Advanced Television record was found after the full recovery search."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:b5407abbf447371f",
+      "source_hash": "a8992d3e",
+      "identity_hash": "57b3b8efcf9f54b1",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "title_only",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL did not expose the Politico article or its original destination."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is assigned to this Politico news article; its identity would need to be established through the publisher archive."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "not_found",
+            "note": "Exact-title searches for 'France: New plant won’t change Huawei 5G phase-out' did not locate a matching Politico article."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "not_found",
+            "note": "Searches pairing the Politico title with the supplied 2021 date did not identify an author or a matching archive entry."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "not_found",
+            "note": "Politico’s public archive search did not surface the claimed article, and the supplied archive page remained inaccessible."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "Broader searches found MLex and other reporting on French Huawei 5G restrictions and the plant, but none verified this exact Politico item."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The Politico item could not be independently located; related MLex and other reporting confirms the underlying French Huawei 5G policy context but not this exact article."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "A",
+        "reason_code": "IDENTITY_NOT_VERIFIED",
+        "reason": "The supplied CELIS archive page is inaccessible and the exact Politico headline could not be found; related reporting does not verify the claimed work."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:9f4d7ac5ea0babd5",
+      "source_hash": "818134d8",
+      "identity_hash": "13d23a81e4772b88",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS URL could not be opened, so the GCR article text could not be read from the archive copy."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is assigned to this 2020 GCR news report; it is indexed as a publisher news article."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "GCR’s official foreign-direct-investment topic page lists the exact headline and describes practitioners’ warning about a likely review logjam."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "GCR’s topic listing dates the article 2 December 2020; a public byline was not exposed in the listing."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "matched",
+            "note": "The GCR publisher topic page confirms the article’s title, date and synopsis, but the full article body remains inaccessible."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "not_found",
+            "note": "The EU FDI Screening Regulation and ECA’s 2023 audit clarify the policy context, but neither supplies the full article’s practitioner arguments."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_topic_listing",
+            "url": "https://globalcompetitionreview.com/topic/foreign-direct-investment?page=36",
+            "title": "FDI screening mechanism will lead to “bedlam”, EU lawyers say",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_eu_regulation",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0452",
+            "title": "Regulation (EU) 2019/452 establishing a framework for the screening of foreign direct investments into the Union",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_performance_audit",
+            "url": "https://www.eca.europa.eu/ECAHTML/SR-2023-27/en/body.html",
+            "title": "Special Report 27/2023: Screening foreign direct investments in the EU",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "GCR’s official topic page confirms the 2 December 2020 article and its synopsis. The full text remained inaccessible; the regulation and later ECA audit clarify the context but cannot establish the article’s complete argument."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The GCR item is identifiable and directly relevant, but only its publisher synopsis was recoverable; the practitioners’ full arguments cannot be assessed without the article text."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:7f8ec3233587e102",
+      "source_hash": "76a47a63",
+      "identity_hash": "2c8c51d9d6502d1b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied DOI URL did not expose the chapter full text through the browser route."
+          },
+          {
+            "step": "doi",
+            "outcome": "blocked",
+            "note": "The DOI root resolves to Edward Elgar’s book, but the exact chapter DOI page did not expose the chapter body in the public view."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "Edward Elgar’s book contents and the author’s Academia profile list the exact EU–Japan cooperation chapter title."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "The publisher identifies the 2019 book and chapter 9; a 2022 Journal of Common Market Studies article cites Piotr Pięta’s chapter at pages 281–302."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "matched",
+            "note": "Edward Elgar’s publisher catalogue confirms the host book, publication date and chapter sequence, but the chapter text is access-restricted."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "matched",
+            "note": "A peer-reviewed 2022 JCMS article cites the exact 2019 chapter and page range, confirming bibliographic identity but not the chapter’s full content."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_book_record",
+            "url": "https://www.e-elgar.com/shop/gbp/states-international-organizations-and-strategic-partnerships-9781788972277.html",
+            "title": "States, International Organizations and Strategic Partnerships",
+            "evidence_used": false
+          },
+          {
+            "kind": "author_profile_listing",
+            "url": "https://independent.academia.edu/PiotrPi%C4%99ta",
+            "title": "Piotr Pięta - Academia.edu profile and publications",
+            "evidence_used": false
+          },
+          {
+            "kind": "secondary_citation_record",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1111/jcms.13325",
+            "title": "Journal of Common Market Studies article citing Pięta’s 2019 chapter",
+            "evidence_used": false
+          },
+          {
+            "kind": "publisher_adjacent_chapter_record",
+            "url": "https://doi.org/10.4337/9781788972284.00021",
+            "title": "A marriage of convenience? The EU–India reluctant strategic partnership (adjacent chapter in the same book)",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "Edward Elgar’s publisher catalogue and Piotr Pięta’s author profile confirm the chapter’s title and authorship; a 2022 JCMS article cites it at pages 281–302. Full chapter text was not recovered, and the supplied “International Organization” source label appears inconsistent with the publisher record, so the item remains deferred."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The chapter’s identity is confirmed, but its full text is unavailable; the abstract and secondary citations do not establish whether the chapter substantively addresses EU economic security."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    }
+  ]
+}
