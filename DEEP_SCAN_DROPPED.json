@@ -2,7 +2,7 @@
   "profile": "radar-deep-scan-dropped-index-v1",
   "rule": "After 3 recorded failed research passes, close as dropped; no hands-on queue. Package issuance alone is not a research pass.",
   "note": "The full retrieval notes and available recovery history remain in deep_scan_work_state.json. Some legacy records have fewer retained history entries than the recorded attempt counter; no missing attempts are invented.",
-  "count": 213,
+  "count": 214,
   "records": [
     {
       "record_key": "historical:id:02d0446b10283c5c",
@@ -488,6 +488,21 @@
       ],
       "closed_at": "2026-10-24T14:20:03Z",
       "reason": "Publication identity is corroborated, but the complete underlying work remains inaccessible or available evidence is insufficient for an authoritative admission decision."
+    },
+    {
+      "record_key": "historical:id:9f4d7ac5ea0babd5",
+      "title": "FDI screening mechanism will lead to “bedlam”, EU lawyers say – Global Competition Review - CELIS Institute",
+      "source": "CELIS Institute",
+      "url": "https://celis.institute/fdi-screening-mechanism-will-lead-to-bedlam-eu-lawyers-say-global-competition-review/",
+      "recovery_attempts_recorded": 3,
+      "recovery_history_entries_retained": 3,
+      "history_package_ids": [
+        "worker-b-20261125T101332Z-a461ae946e15",
+        "worker-b-20261130T121316Z-3f0bc1228059",
+        "worker-b-20261207T083224Z-3a028a92e1a6"
+      ],
+      "closed_at": "2026-12-07T10:13:11Z",
+      "reason": "The GCR item is identifiable and directly relevant, but only its publisher synopsis was recoverable; the practitioners’ full arguments cannot be assessed without the article text."
     },
     {
       "record_key": "historical:id:a85e2b6c36923f45",

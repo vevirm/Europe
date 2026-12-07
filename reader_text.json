@@ -1,7 +1,7 @@
 {
   "version": 3,
   "profile": "deep-reader-v2-authoritative",
-  "generated_at": "2026-12-06T08:44:20Z",
+  "generated_at": "2026-12-07T10:13:11Z",
   "records": {
     "link:https://ecipe.org/publications/from-periphery-to-power/#_ftnref1": {
       "profile": "deep-reader-v2-authoritative",
@@ -288110,8 +288110,3067 @@
         }
       ],
       "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1093/oxrep/grag017": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "b4748cfd",
+      "identity_hash": "16500f88cbbd650b",
+      "reader_title": "A network map of critical-mineral dependencies",
+      "reader_what": "The study measures mineral criticality through trade scale, supplier and buyer concentration, and production-network position.",
+      "reader_why": "It shows how EU decarbonisation depends on vulnerable global mineral chains, especially China-centred processing.",
+      "reader_more": "Fetzer and Lambert construct a network index using bilateral trade data and product input-output links. Their counterfactuals remove China, the United States or the European Union as exporters or importers to distinguish supply-side from demand-side exposure. They identify China as a pivotal supplier of refined materials used in batteries, magnets and other climate technologies, with the EU among dependent buyers.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical trade-network study",
+        "research_question": "How can criticality be measured across global production networks, and how do major economic hubs contribute to product-level dependencies?",
+        "main_finding": "A network index combining trade share, exporter and importer concentration, and input-output centrality aligns with official critical-mineral lists; counterfactuals identify China as a pivotal supplier of refined climate-critical materials and the EU as an exposed buyer.",
+        "method_or_basis": "The authors combine CEPII BACI bilateral trade data at HS6 level, an AIPNET directed product-input network and harmonised official critical-mineral lists. They validate NIC against those lists and run static counterfactuals that set China, US or EU exports or imports to zero.",
+        "qualification": "NIC measures systemic exposure in tradeable production networks, not physical scarcity or welfare; the China/US/EU removal scenarios are static stress tests rather than equilibrium forecasts.",
+        "radar_relevance": "Directly addresses critical-mineral supply dependencies and EU exposure in strategic green-technology value chains, with a transparent diagnostic linking exposure channels to policy instruments.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened the supplied DOI https://doi.org/10.1093/oxrep/grag017; the DOI URL itself was not accessible through the browser route."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Resolved the DOI through Oxford Academic search results; DOI, title, authors Fetzer and Lambert, journal, volume 42 issue 1 and pages 193–211 matched."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Oxford Academic article record and its substantive abstract and introduction."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Searched the title with Thiemo Fetzer, Peter John Lambert and 2026; the Oxford publisher record matched the supplied metadata."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the Oxford Academic article page and the published-version PDF recovered through OpenAlex; the PDF identifies the LSE Research Online published version, DOI and CC BY 4.0 licence."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "matched",
+            "note": "Checked the Oxford Review of Economic Policy volume 42 issue 1 contents; the article appears at pages 193–211 under the same title and authors."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://academic.oup.com/oxrep/article/42/1/193/8750860",
+            "title": "Critical minerals and industrial policy: a network-based approach to supply chain risk",
+            "evidence_used": true
+          },
+          {
+            "kind": "published_version_pdf",
+            "url": "https://content.openalex.org/works/W7172398885.pdf",
+            "title": "Published-version PDF of Critical minerals and industrial policy: a network-based approach to supply chain risk",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The DOI, Oxford Academic record and published-version PDF agree on title, authors, journal and pagination. The PDF supplies substantive methods, validation and counterfactual findings; it explicitly limits NIC to systemic exposure rather than scarcity or welfare."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article builds a trade-network measure of critical-mineral exposure and directly models the EU as a major demand and supply hub, identifying strategic dependencies and policy levers."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate is the same DOI or publication."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:01Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "dependency.import_concentration",
+          "secondary_objects": [
+            "materials.critical_raw"
+          ],
+          "actor": {
+            "name": "Thiemo Fetzer and Peter John Lambert",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-08-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "NIC measures systemic exposure in tradeable production networks, not physical scarcity or welfare; the China/US/EU removal scenarios are static stress tests rather than equilibrium forecasts.",
+          "text": "Fetzer and Lambert measure EU exposure to critical-mineral trade networks and distinguish buyer-side from supplier-side dependence through hub-removal counterfactuals.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.1093/oxrep/grag017",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:16500f88cbbd650b:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://www.atlanticcouncil.org/expert/alexander-alden/": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "2011f241",
+      "identity_hash": "a2c086a0ae58a771",
+      "reader_title": "Alexander Alden expert profile",
+      "reader_what": "The URL is a staff biography listing affiliations, career history and previous commentary.",
+      "reader_more": "The Atlantic Council page identifies Alexander Alden as a nonresident senior fellow and senior counselor at Palantir Technologies. It is not a standalone research publication or evidence product.",
+      "deep_analysis": {
+        "work_kind": "Institutional expert profile",
+        "research_question": "",
+        "main_finding": "The URL contains a biography and career profile, not a research work titled National Security.",
+        "method_or_basis": "Direct inspection of the Atlantic Council first-party expert profile page.",
+        "qualification": "The profile links to prior commentary, but those separate works are not the object identified by this record.",
+        "radar_relevance": "No substantive evidence product or current economic-security development is present at the supplied URL; a biography alone cannot qualify for Strand A.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened https://www.atlanticcouncil.org/expert/alexander-alden/; the page is an Atlantic Council expert biography for Alexander Alden, listing his roles, career and prior commentary rather than a research paper titled National Security."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "Searched the page label National Security with Alexander Alden; the URL resolves to the same staff profile and no standalone work with that title was identified."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the Atlantic Council first-party profile page; it identifies Alden as a nonresident senior fellow and senior counselor and lists previous roles and selected commentary."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_profile_page",
+            "url": "https://www.atlanticcouncil.org/expert/alexander-alden/",
+            "title": "Alexander Alden — Atlantic Council expert profile",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The supplied first-party page was inspected directly. It is an expert profile, not a substantive evidence product on European economic security; linked commentary mentioned on the page is not the work identified by the record."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "NOT_SUBSTANTIVE_WORK",
+        "reason": "The supplied URL is a biographical expert profile, not a substantive research paper, report or current development relevant to the Radar."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:01Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.2478/ie-2026-0041": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "efaabf2d",
+      "identity_hash": "a366931b82a9692d",
+      "reader_title": "Decarbonisation as an energy-security strategy",
+      "reader_what": "Kemfert argues that reducing fossil-fuel demand strengthens European strategic autonomy and energy resilience.",
+      "reader_why": "Lower import dependence reduces exposure to geopolitical coercion, price shocks and disrupted transport routes.",
+      "reader_more": "The article argues that replacing one fossil-fuel supplier with another does not remove Europe’s structural exposure to global oil and gas markets. It presents electrification, renewables, storage, efficiency and stronger grids as ways to reduce that exposure. Emergency support should be targeted and temporary rather than creating new long-lived fossil-fuel dependence.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed policy forum article",
+        "research_question": "How should the EU reconcile short-term energy security with long-term decarbonisation under geopolitical disruption?",
+        "main_finding": "The author argues that fossil-fuel import dependence is itself a strategic vulnerability and that decarbonisation can reduce exposure to geopolitical coercion, price volatility and infrastructure disruption.",
+        "method_or_basis": "A policy argument drawing on cited IEA and Eurostat evidence and the European experience of reducing Russian fossil-fuel imports; it discusses transmission through global oil and LNG markets, prices, transport and industrial supply chains.",
+        "qualification": "This is a short forum/policy argument rather than an original causal study; its recommendations are normative, and the geopolitical risk channels are discussed using cited IEA and Eurostat material.",
+        "radar_relevance": "Directly connects European energy import dependence to geopolitical exposure and the strategic role of decarbonisation, satisfying the geoeconomic relationship route for Strand A.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened DOI https://doi.org/10.2478/ie-2026-0041; it redirected to the matching Intereconomics article record with title, author, issue and publication dates."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI on the publisher record matches 10.2478/ie-2026-0041 and the supplied title and author Claudia Kemfert."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Intereconomics publisher page and DIW/Leuphana publication records."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Intereconomics page and DIW record match Claudia Kemfert, 2026, volume 61 issue 4, pages 218–223."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "journal_article_full_text",
+            "url": "https://www.intereconomics.eu/contents/year/2026/number/4/article/why-strategic-autonomy-and-decarbonisation-must-reinforce-each-other.html",
+            "title": "Why Strategic Autonomy and Decarbonisation Must Reinforce Each Other — Intereconomics",
+            "evidence_used": true
+          },
+          {
+            "kind": "institutional_publication_record",
+            "url": "https://www.diw.de/de/diw_01.c.1025783.de/publikationen/externe_referierte_aufsaetze/2026_0004/why_strategic_autonomy_and_decarbonisation_must_reinforce_each_other.html",
+            "title": "DIW Berlin publication record for Claudia Kemfert article",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The DOI, Intereconomics issue page and DIW publication record agree on author, title, journal and pages. The publisher page provides the article text and its explicit argument about EU fossil-fuel import exposure and decarbonisation."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article directly analyses Europe’s exposure to imported fossil fuels and geopolitical price and supply shocks, and explains how decarbonisation can reduce that strategic vulnerability."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:01Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [
+            "energy.gas_supply"
+          ],
+          "actor": {
+            "name": "Claudia Kemfert",
+            "class": "university_group"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-07-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "This is a short forum/policy argument rather than an original causal study; its recommendations are normative, and the geopolitical risk channels are discussed using cited IEA and Eurostat material.",
+          "text": "Claudia Kemfert advocates accelerating European decarbonisation to reduce exposure to imported fossil-fuel price and supply shocks.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.2478/ie-2026-0041",
+          "merit": 83,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:a366931b82a9692d:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1093/icc/dtag060": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "094602e9",
+      "identity_hash": "5a5a98ecbf300d20",
+      "reader_title": "German automakers respond to Chinese EV entrants",
+      "reader_what": "Interviews show how Chinese EV competition shapes German firms’ strategies and preferences over the pace of electrification.",
+      "reader_why": "The study links industrial competitiveness to battery supply chains and China’s position in processing and refining.",
+      "reader_more": "The authors analyse 24 interviews with German automotive-industry representatives and experts, alongside secondary sources. Interviewees describe Chinese entrants as both a competitive challenge and a source of pressure to reorient strategy. They also point to China’s strength in batteries and materials processing, while stressing that interview evidence does not establish future market outcomes or policy changes.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed qualitative empirical study",
+        "research_question": "How does the German automotive industry perceive and respond to Chinese electric-vehicle entrants in Europe, and how do those responses affect Germany’s e-mobility transition?",
+        "main_finding": "German automotive actors describe Chinese EV entry as a mixed challenge: Chinese firms benefit from rapid innovation and battery-chain strengths, while German incumbents cite home-market advantages and supplier capabilities; these perceptions shape business strategies and policy preferences, including some calls to slow the transition.",
+        "method_or_basis": "The study uses 24 semi-structured interviews with industry representatives and experts conducted April–June 2024, together with secondary data, and analyses perceptions, business strategies and policy preferences.",
+        "qualification": "The evidence is based on 24 interviews and secondary sources, and captures stakeholder perceptions and policy preferences rather than demonstrated policy changes or future market outcomes.",
+        "radar_relevance": "The work provides evidence on German industrial competitiveness and the strategic importance of Chinese battery and materials value chains in Europe’s e-mobility transition.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened DOI https://doi.org/10.1093/icc/dtag060; it redirected to the matching Oxford Academic article page."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Oxford Academic confirms DOI 10.1093/icc/dtag060, authors Qi Song, Karoline S. Rogge and Adrian Ely, and publication date 30 November 2026."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Oxford Academic article and the same title in the journal record."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Oxford publisher page matches the author list, Industrial and Corporate Change and 2026 publication date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the Oxford Academic article text, including its 24-interview methodology, findings on battery and supplier networks, German incumbent responses and policy preferences."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://academic.oup.com/icc/advance-article/doi/10.1093/icc/dtag060/9137648",
+            "title": "Time to accelerate or slow down: how the German automotive industry copes with the entry of Chinese electric vehicles into the European market",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The DOI and Oxford Academic full text match the authors and publication details. The article reports 24 semi-structured interviews conducted April–June 2024 plus secondary sources; the findings are stakeholder perceptions and responses, not a causal estimate of market effects."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The peer-reviewed study examines the German industry’s response to Chinese EV entry and identifies China-centred battery and materials advantages as a strategic supply-chain and industrial-capability issue."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:02Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "industrial.competitiveness",
+          "secondary_objects": [
+            "materials.processing_capacity"
+          ],
+          "actor": {
+            "name": "German automotive industry interviewees",
+            "class": "company"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-11-30",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Germany"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The evidence is based on 24 interviews and secondary sources, and captures stakeholder perceptions and policy preferences rather than demonstrated policy changes or future market outcomes.",
+          "text": "German automotive interviewees assess Chinese EV entry as both a competitive challenge and a pressure to reorient strategies, citing China’s battery-chain advantages.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.1093/icc/dtag060",
+          "merit": 68,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:5a5a98ecbf300d20:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://ecipe.org/wp-content/uploads/2026/12/ECI_OccasionalPaper_11-2026_LY02.pdf": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "02bb8f2a",
+      "identity_hash": "8193552f76649e13",
+      "reader_title": "ECIPE report on CS3D and CSRD compliance costs",
+      "reader_what": "The report estimates how EU sustainability rules affect firms beyond their formal legal scope.",
+      "reader_more": "The report argues that obligations can spread through supplier contracts and commercial relationships, including to SMEs outside direct legal scope. It estimates additional administrative costs and discusses possible effects on trade, innovation, courts and competitiveness. Those issues are not developed as a study of strategic economic-security dependencies or the EU economic-security policy toolbox.",
+      "deep_analysis": {
+        "work_kind": "Institutional policy report",
+        "research_question": "How do the CS3D and CSRD affect European firms and supply chains beyond the companies formally covered by the directives?",
+        "main_finding": "The report argues that Omnibus I narrows direct legal coverage but that due-diligence and reporting obligations can still propagate through supply chains, imposing indirect compliance costs on SMEs and other firms.",
+        "method_or_basis": "ECIPE sectoral exposure analysis and cost scenarios, drawing on EU trade and firm data, reported supplier relationships, pre-CS3D evidence and discussion of administrative and judicial resource requirements.",
+        "qualification": "The report is an ECIPE policy analysis; its projected cost and competitiveness effects are scenario-based estimates and arguments, not observed causal outcomes. Its central subject is regulatory burden rather than economic security.",
+        "radar_relevance": "Although it discusses EU trade flows and supply-chain reach, it does not substantively analyse strategic dependencies, coercion, security of supply or the EU economic-security policy toolbox; general competitiveness effects alone are insufficient for Strand A.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Read the supplied ECIPE PDF https://ecipe.org/wp-content/uploads/2026/12/ECI_OccasionalPaper_11-2026_LY02.pdf; its cover identifies Occasional Paper 11/2026 and the exact title."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the ECIPE publication page with the same title and December 2026 issue information."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The PDF cover identifies Andrea Dugo, Fredrik Erixon, Laura Fransen and Vanika Sharma; the ECIPE page confirms December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the ECIPE publisher summary and PDF executive summary and introduction, including the report’s treatment of CS3D, CSRD, Omnibus I, SMEs, trade and compliance-cost scenarios."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_report_pdf",
+            "url": "https://ecipe.org/wp-content/uploads/2026/12/ECI_OccasionalPaper_11-2026_LY02.pdf",
+            "title": "The Competitiveness Cost of Compliance and the Economic Reach of CS3D and CSRD",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_landing_page",
+            "url": "https://ecipe.org/publications/the-competitiveness-cost-of-cs3d-and-csrd/",
+            "title": "The Competitiveness Cost of Compliance and the Economic Reach of CS3D and CSRD — ECIPE",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The ECIPE PDF and publisher page agree on the title, authors and December 2026 publication. The report analyses the economic reach and compliance costs of CS3D/CSRD; it does not centre on strategic dependencies, coercion, security of supply or the EU economic-security toolbox."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUTSIDE_ECONOMIC_SECURITY_SCOPE",
+        "reason": "The report is a substantive analysis of sustainability-reporting and due-diligence compliance costs, but it does not centrally address economic security, strategic dependencies or the EU economic-security toolbox."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:02Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1093/isagsq/ksag158": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "802d66f6",
+      "identity_hash": "3e2557bb147c1e77",
+      "reader_title": "The EU rethinks its digital rulebook",
+      "reader_what": "The study traces how EU policymakers reframed the AI Act from a rights-based global standard to a competitiveness burden.",
+      "reader_why": "It shows how digital sovereignty and regulatory influence are being renegotiated under pressure to compete in AI.",
+      "reader_more": "Teichmann analyses 150 documents from 2019 to July 2026, including official EU texts, speeches and contestation documents. He argues that EU policymakers shifted from a rights-based narrative of regulatory leadership toward a competitiveness-and-sovereignty narrative that presented parts of the same rulebook as an obstacle. The Digital Omnibus carried that shift into law, but the article describes the change as partial and contested.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed qualitative policy and international-relations study",
+        "research_question": "How did EU policymakers narrate the shift from the AI Act as a source of regulatory power to a rulebook requiring simplification, and how did that narrative shift shape the Digital Omnibus?",
+        "main_finding": "The article argues that EU policymakers gradually shifted from a rights-based master narrative of digital regulatory power to a competitiveness-and-sovereignty narrative that portrayed the same acquis as a burden; the Digital Omnibus translated that shift into binding changes, but only partially and amid institutional contestation.",
+        "method_or_basis": "Qualitative narrative analysis of a purposive corpus of 150 documents produced from July 2019 to July 2026: 95 official EU documents and 55 contestation/context texts, including legislation, speeches, institutional communications, industry and civil-society texts.",
+        "qualification": "The study is a qualitative narrative analysis of EU and contestation documents through July 2026, not an outcome evaluation of the Digital Omnibus or a measurement of AI-sector capacity.",
+        "radar_relevance": "The work treats the AI Act and Digital Omnibus as strategic EU digital-governance instruments and analyses the relationship between regulatory influence, competitiveness and digital sovereignty; its relevance is policy/narrative rather than direct evidence on AI supply-chain capacity.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Resolved the supplied DOI to the Oxford Academic Global Studies Quarterly article page; title, author, journal, issue and DOI match."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Oxford Academic confirms DOI 10.1093/isagsq/ksag158 and Fabian M. Teichmann as author."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Oxford Academic full-text article and the Global Studies Quarterly issue listing."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher record identifies Fabian M. Teichmann, Global Studies Quarterly volume 6 issue 4, October 2026, published 4 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the Oxford Academic open-access article, including the abstract, methodology, narrative analysis and conclusion; the paper identifies a 150-document corpus (95 official EU texts and 55 contestation/context documents)."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://academic.oup.com/isagsq/article/6/4/ksag158/9190684",
+            "title": "From the Brussels Effect to Simplification: Narrative Practices and the Remaking of the European Union’s Digital Rulebook",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Oxford Academic full text and issue listing match the DOI, author, title and publication date. The article is a qualitative narrative analysis of official and contestation texts, not a quantitative assessment of AI capability or supply-chain outcomes."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article examines the EU’s AI regulatory rulebook as a strategic digital-sovereignty and competitiveness instrument, including the Digital Omnibus changes and the contested shift in the EU’s global technology-governance posture."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:02Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [
+            "ai.governance"
+          ],
+          "actor": {
+            "name": "EU policymakers",
+            "class": "eu_body"
+          },
+          "mechanism": "shapes",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The study is a qualitative narrative analysis of EU and contestation documents through July 2026, not an outcome evaluation of the Digital Omnibus or a measurement of AI-sector capacity.",
+          "text": "Teichmann finds that EU policymakers shifted from framing the AI Act as a rights-based source of global regulatory influence to presenting the digital rulebook as a competitiveness and sovereignty burden.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.1093/isagsq/ksag158",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:3e2557bb147c1e77:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.2139/ssrn.7675918": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "835d6840",
+      "identity_hash": "dfd71ff2554da384",
+      "reader_title": "Duplicate record of the arXiv defence-readiness preprint",
+      "reader_what": "The retrieved paper measures European NATO allies’ economic-industrial capacity to sustain defence capability under geoeconomic stress.",
+      "reader_more": "The full text is the same preprint identified by arXiv:2610.33785v1. It develops a four-part readiness measure and tests five geoeconomic stress scenarios across 28 European NATO allies. This record is dropped only because the same work is already represented by the canonical arXiv DOI record.",
+      "deep_analysis": {
+        "work_kind": "Preprint; duplicate of canonical arXiv record",
+        "research_question": "How do geoeconomic and industrial conditions shape European NATO allies’ ability to mobilise, replenish and sustain military capability?",
+        "main_finding": "The paper develops a four-component measure of economic-industrial defence readiness and finds that calibrated geoeconomic shocks reduce effective capacity across all scenarios, with the largest average reduction under combined stress.",
+        "method_or_basis": "Country-level measurement of 28 European NATO allies using 25 indicators grouped into macroeconomic capacity, sectoral resilience, defence-industrial capability, and logistics/sustainment; stress-tested against five scenarios.",
+        "qualification": "This is an arXiv preprint and not an official position of the European Commission, NATO or the Latvian National Armed Forces. The scenarios are structured stress tests, not causal forecasts or estimates of battlefield outcomes.",
+        "radar_relevance": "The underlying work is substantively relevant to European defence-industrial capacity and geoeconomic supply-chain stress, but this record duplicates the canonical arXiv DOI record.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened https://doi.org/10.2139/ssrn.7675918 and the corresponding SSRN abstract URL; neither destination was accessible through the browser route."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "Searched DOI 10.2139/ssrn.7675918; no independent SSRN result appeared, but the scanner-supplied OpenAlex cached PDF identifies the exact title and author and contains arXiv:2610.33785v1."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the arXiv record for Geoeconomic Stress and European Defence Readiness by d’Artis Kancs."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The arXiv record and cached PDF match the exact title, author d’Artis Kancs and 24 October 2026 submission date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the official arXiv abstract page and the full-text PDF; the PDF is the same work under arXiv:2610.33785v1 and its title/author/abstract match the supplied record."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "matched",
+            "note": "The supplied possible-duplicate record has the identical normalized title and the arXiv DOI 10.48550/arXiv.2610.33785; the retrieved PDF itself bears that arXiv identifier."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "arxiv_full_text",
+            "url": "https://arxiv.org/abs/2610.33785",
+            "title": "Geoeconomic Stress and European Defence Readiness — arXiv:2610.33785",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The underlying work is verified as the arXiv preprint by d’Artis Kancs. The retrieved PDF carries arXiv:2610.33785v1 and matches the supplied title, author and abstract; it is the same work as the supplied canonical duplicate candidate, so this SSRN-keyed record is dropped as a duplicate."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "DUPLICATE_SAME_WORK",
+        "reason": "The supplied identity resolves to the same d’Artis Kancs preprint already represented by the exact-title arXiv DOI record; retain the canonical arXiv record, not this duplicate key."
+      },
+      "duplicate": {
+        "status": "duplicate",
+        "duplicate_of": "link:https://doi.org/10.48550/arxiv.2610.33785",
+        "reason": "The official arXiv record and the retrieved PDF share the exact normalized title, author and arXiv version identifier with the supplied canonical duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:02Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.rineng.2026.114505": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "022d3abf",
+      "identity_hash": "3bc857164d2216b7",
+      "reader_title": "Low-carbon construction rankings and recovery credits",
+      "reader_what": "The study tests how uncertain recycling credits and German waste-trade exposure affect construction-product carbon rankings.",
+      "reader_more": "The authors analyse 1,677 products across eight construction-product families using environmental product declarations and German extra-EU waste-trade statistics. They find that some low-carbon rankings depend on the realisation of end-of-life recovery credits. The study is an environmental life-cycle assessment, not an analysis of strategic supply security or coercive trade dependence.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed environmental life-cycle assessment and optimisation study",
+        "research_question": "How robust are low-carbon construction-product rankings when Module D recovery credits are only partly realised and recovered-material trade is exposed to disruption?",
+        "main_finding": "The study finds that some low-carbon product rankings depend on uncertain Module D credits; a trade-aware optimisation reduces credit-realisation risk, while the proposed optimiser does not significantly outperform simpler search methods.",
+        "method_or_basis": "The authors harmonise 1,677 Environmental Product Declarations across eight ÖKOBAUDAT categories, link them to German extra-EU27 waste-trade statistics for 2016–2025, define recovery-credit risk metrics and compare multi-objective optimisation methods against an exact Pareto benchmark.",
+        "qualification": "The analysis is a construction-sector life-cycle assessment using Germany’s waste trade as a model input. The reported extra-EU waste exports represent 0.9–1.3% of domestic waste treatment; the paper does not establish a strategic national dependency or security-of-supply exposure.",
+        "radar_relevance": "It does not meet Strand A: the central object is the robustness of environmental product rankings, not strategic materials, critical infrastructure, trade coercion or a European economic-security policy instrument.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened the supplied DOI https://doi.org/10.1016/j.rineng.2026.114505; the DOI destination was not accessible through the browser route."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "The scanner-supplied OpenAlex cached publisher pre-proof PDF contains DOI 10.1016/j.rineng.2026.114505 and matching PII S2590-1230(26)05512-X."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The cached publisher pre-proof PDF gives the exact title and full author list on its cover and first text page."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The PDF identifies Mahnaz Rezaei, Marjan Ilbeigi, Hamed Ali Alkindi and Mohammadreza Ilbeigi; it records receipt 16 September 2026, revision and acceptance 30 November 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the matching Elsevier journal pre-proof PDF recovered through OpenAlex, including its abstract, method, results and limitations."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_preproof_pdf",
+            "url": "https://content.openalex.org/works/W7242492167.pdf",
+            "title": "Robustness of low-carbon construction product rankings to Module D credit realisation and waste-trade exposure",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher pre-proof PDF itself carries the DOI, PII, journal title, full author list and substantive text. It analyses German waste-trade statistics as one input to low-carbon construction-product life-cycle rankings."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUTSIDE_ECONOMIC_SECURITY_SCOPE",
+        "reason": "The paper is a construction-product life-cycle assessment and optimisation study; its waste-trade variable is a narrow environmental accounting input, not a strategic dependency or economic-security mechanism."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:02Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.sftr.2026.102229": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "f5633315",
+      "identity_hash": "c3484ab58fa9e93a",
+      "reader_title": "A sustainability score for civil-infrastructure procurement",
+      "reader_what": "The paper combines life-cycle assessment and costing into a sustainability indicator for comparing infrastructure tenders.",
+      "reader_more": "The framework combines environmental, circularity, social, risk and economic indicators and tests them on the A67 motorway expansion in Spain. It is designed to improve value-based public procurement and make sustainability comparisons more reproducible. Its treatment of resilience is an infrastructure-sustainability dimension, not an assessment of strategic economic-security threats.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed methodological study with a public-procurement case study",
+        "research_question": "How can multidimensional sustainability indicators be integrated into transparent and reproducible evaluation of civil-infrastructure tenders?",
+        "main_finding": "The paper proposes a sustainability parameter based on normalised environmental, circularity, social, risk and economic indicators and demonstrates its use in an A67 motorway expansion procurement case.",
+        "method_or_basis": "The authors disaggregate work items into labour, machinery and material components, apply life-cycle assessment and costing, normalise and aggregate indicators through logarithmic radial charts and the shoelace formula, and compare conventional with sustainability-enhanced alternatives.",
+        "qualification": "The case study concerns a Spanish motorway procurement and the paper evaluates sustainability and life-cycle performance; it does not assess strategic infrastructure ownership, supply dependencies or geopolitical exposure.",
+        "radar_relevance": "The work does not meet Strand A. EU policy references and an infrastructure-resilience indicator do not make a generic sustainability-procurement method a substantive economic-security study.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened the supplied DOI https://doi.org/10.1016/j.sftr.2026.102229; the DOI destination was not accessible through the browser route."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "The OpenAlex cached full-text PDF prints DOI 10.1016/j.sftr.2026.102229 and the exact article title on its first page."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search found the Scilit publication record and the title is also printed on the matching full-text PDF."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The PDF identifies María Antonia Pérez Hernando, David Garcia-Sanchez and Lorcan Conolly; the journal record lists Sustainable Futures volume 12 and 2 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the full-text Elsevier article PDF recovered through OpenAlex, including the abstract, method and A67 motorway procurement case study."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "published_article_pdf",
+            "url": "https://content.openalex.org/works/W7241997526.pdf",
+            "title": "A sustainability-driven civil infrastructure procurement framework",
+            "evidence_used": true
+          },
+          {
+            "kind": "bibliographic_publication_record",
+            "url": "https://www.scilit.com/publications/b01207ade0603fe472eb002226def7e8",
+            "title": "A sustainability-driven civil infrastructure procurement framework — publication metadata",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The full-text PDF gives the title, author list, DOI, journal and publication date. The article proposes and tests a sustainability-indicator framework using an A67 motorway procurement case; it is not an economic-security risk assessment."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUTSIDE_ECONOMIC_SECURITY_SCOPE",
+        "reason": "The article develops a general sustainability and life-cycle procurement scoring method for civil infrastructure; it does not examine strategic infrastructure dependencies, ownership, security of supply or the EU economic-security toolbox."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:02Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://borderlex.net/2026/12/04/eu-uk-to-ease-switch-to-stricter-electric-car-origin-rules/": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "efd86f55",
+      "identity_hash": "a14555611feefc12",
+      "reader_title": "EU–UK proposal to ease EV battery origin compliance",
+      "reader_what": "The Commission proposed temporary accounting segregation for EV batteries and cathode materials through 31 December 2028.",
+      "reader_why": "It reduces near-term tariff and market-access risk for EU–UK EV trade while preserving local-content incentives.",
+      "reader_more": "The proposal would let exporters prove origin using annual volumes of qualifying batteries and cathode active materials, rather than physically segregating every unit. The stricter EU–UK Trade and Cooperation Agreement origin rules would still begin on 1 January 2027. The proposed flexibility would run only until 31 December 2028, and the Partnership Council still needs to adopt the envisaged decision.",
+      "deep_analysis": {
+        "work_kind": "Current trade-policy and rules-of-origin development",
+        "research_question": "How will the EU and UK manage the transition to stricter rules of origin for electric vehicles and batteries under their Trade and Cooperation Agreement?",
+        "main_finding": "The European Commission proposed that the EU–UK Partnership Council temporarily allow accounting segregation for batteries used in electrified vehicles and cathode active materials used in battery cells, with the flexibility ending on 31 December 2028; the stricter rules still start on 1 January 2027.",
+        "method_or_basis": "The development is evidenced by the Commission’s COM(2026) 659 final proposal and Council document ST-16490/26, which explain the proposed changes to Articles 50 and 56 of the EU–UK Trade and Cooperation Agreement and the underlying battery-capacity constraints.",
+        "qualification": "The Borderlex article page was blocked, but its publisher account reproduced the headline and summary and the Commission’s COM(2026) 659 proposal confirms the underlying development. This is a proposal for the EU position in the EU–UK Partnership Council, not an adopted Partnership Council decision; the stricter origin regime still starts on 1 January 2027, with the proposed flexibility ending on 31 December 2028.",
+        "radar_relevance": "The proposal concerns EU–UK market access for electric vehicles and batteries, local-content incentives, and the ability of the European battery ecosystem to meet stricter origin requirements without disrupting trade.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened the supplied Borderlex article URL; the site blocked access through the browser route."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "This Borderlex news article has no DOI; the supplied identity is its article URL and publication date."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "matched",
+            "note": "Searched the exact headline; Borderlex’s official account feed reproduced the same headline and a summary stating that the EU and UK would seek an agreement before year-end to avoid an EV/battery origin-rules cliff edge."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "Searched the headline with Borderlex and 4 December 2026; the publisher-account post matches the article date and describes the same EU–UK EV rules-of-origin development."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read European Commission proposal COM(2026) 659 final, dated 3 December 2026, and Council document ST-16490/2026; they set out the proposed temporary accounting-segregation flexibility for EV batteries and cathode active materials."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A bounded search of Council and Commission document records located the matching 2026/0381 (NLE) proposal and its explanatory memorandum, confirming the policy development and its not-yet-adopted status."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_eu_proposal",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-16490-2026-INIT/EN/pdf",
+            "title": "COM(2026) 659 final — EU position on accounting segregation for EV batteries and origin documents",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_account_post",
+            "url": "https://www.bluenews.app/bsky/borderlex.net",
+            "title": "Borderlex account feed reproducing the article headline and summary on EU–UK electric-vehicle origin rules",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The article page itself was blocked, but the Borderlex account post matches its headline and the Commission/Council primary documents substantiate the same current development. COM(2026) 659 is a proposal for the EU position in the Partnership Council; it does not show that the Partnership Council has already adopted the measure."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "A new Commission proposal would temporarily ease proof-of-origin compliance for EU–UK EV and battery trade while retaining the stricter rules’ 2027 start, directly affecting battery supply chains and market access."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:03Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [
+            "industrial.ev_capacity",
+            "materials.processing_capacity"
+          ],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "becomes_conditional",
+          "status": "proposed",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The Borderlex article page was blocked, but its publisher account reproduced the headline and summary and the Commission’s COM(2026) 659 proposal confirms the underlying development. This is a proposal for the EU position in the EU–UK Partnership Council, not an adopted Partnership Council decision; the stricter origin regime still starts on 1 January 2027, with the proposed flexibility ending on 31 December 2028.",
+          "text": "The European Commission proposed that the EU–UK Partnership Council temporarily allow accounting segregation for EV batteries and cathode active materials through 31 December 2028 while the stricter origin rules still begin in 2027.",
+          "confidence": "high",
+          "record_key": "link:https://borderlex.net/2026/12/04/eu-uk-to-ease-switch-to-stricter-electric-car-origin-rules/",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:a14555611feefc12:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMi8wFBVV95cUxNektDb29Nd1NvOUlWSklBeGpKWnZZcnUxUGNveFVnRFJ5SkxpWEt4d3FISWVnTG5kVkJpU1U4REdIeXotSUdOWmJuVXBOWXpwZEFtc1dPY3JpQnk5LXdOcVRIOHBwRnBuSlhQTnNIZHZpWl8zRGs5TjlMaVRuSjZTV2tPdjlBYVMxSmpiM3BFVjhaWlUzNzNWOGk1a0lvOHB0Rk9HeDJ3bkFxRk11b21wcloxRk9NMXRDVzlrVmlraHZnMGx6SDBUMDdEblRfOVg3TGhjT05NRk1SQThCTjVFSEV5c1dXNS1tcUNPMno1eGhQYU0?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "ea7c988b",
+      "identity_hash": "4cd9e28c933dae6c",
+      "reader_title": "Le Monde column advocates using frozen Russian assets",
+      "reader_what": "Alain Frachon argues that the EU should take custody of frozen Russian assets to help finance long-term support for Ukraine.",
+      "reader_more": "The column proposes using the immobilised assets as collateral for a European loan or as an advance on future reparations, while leaving Russian ownership unchanged. It says the largest share is held by Euroclear in Belgium and that the EU would need to protect Belgium and Euroclear against retaliation. This is the author’s proposal, not an adopted EU measure.",
+      "deep_analysis": {
+        "work_kind": "Opinion column",
+        "research_question": "How could Europe secure long-term financial support for Ukraine beyond 2027?",
+        "main_finding": "The columnist argues that the EU should take custody of frozen Russian assets and use them as collateral for a loan to Kyiv or as an advance on future reparations, while keeping Russian ownership unchanged.",
+        "method_or_basis": "Opinion argument by Le Monde columnist Alain Frachon, drawing on the frozen-asset total, the concentration of assets at Euroclear, the EU budget debate and the possible need for guarantees against Russian retaliation.",
+        "qualification": "The proposal is the columnist’s advocacy, not a formal EU or member-state proposal or an adopted measure. The article does not report a new decision on the legal treatment of the assets.",
+        "radar_relevance": "The topic is sanctions and frozen Russian assets, but the item does not report a substantive current policy development; it is therefore outside Strand C admission criteria.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Followed the Google News RSS record to the Le Monde article page; it identifies the exact headline, Alain Frachon, Column section and 4 December 2026 publication date."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "The Le Monde opinion column has no DOI; the supplied identity is a Google News RSS URL resolving to the publisher article."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Le Monde English article page with its author, publication date and substantive text."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Le Monde article page confirms Alain Frachon, 4 December 2026 and the column format."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the Le Monde publisher page, including the body sections describing the proposed transfer of custody of frozen Russian assets and the need for an EU guarantee to Belgium and Euroclear."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_column",
+            "url": "https://www.lemonde.fr/en/opinion/article/2026/12/04/to-support-ukraine-we-must-use-the-210-billion-in-russian-assets-frozen-through-eu-sanctions_6794812_23.html",
+            "title": "“To support Ukraine, we must use the €210 billion in Russian assets frozen through EU sanctions” — Le Monde",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher page confirms this is an opinion column by Alain Frachon. It advocates that the EU take custody of immobilised Russian central-bank assets as collateral or an advance on reparations; it does not report an EU decision or formal proposal."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "NOT_A_CURRENT_POLICY_EVENT",
+        "reason": "This is an opinion column advocating a possible use of immobilised Russian assets, not a new EU decision, formal proposal or other current policy development."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:03Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:213ac20e97c88f60": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "c2e9b056",
+      "identity_hash": "a0bf170c3e807bf7",
+      "reader_title": "China’s low-cost AI models and Europe’s dependency risk",
+      "reader_what": "MERICS describes how Chinese providers use low prices and open-weight models to gain global AI adoption.",
+      "reader_why": "Wider adoption could create European dependence on Chinese models and channel European research talent into their ecosystems.",
+      "reader_more": "Wendy Chang argues that Chinese AI firms are competing through efficient, lower-cost models and broad open-source distribution rather than only frontier performance. The article reports that Chinese models have gained strong positions on Hugging Face and in scientific research use. For Europe, the risk is that price and availability drive adoption before European alternatives can scale; the piece is commentary, not a systematic market-share study.",
+      "deep_analysis": {
+        "work_kind": "Think-tank expert commentary",
+        "research_question": "How are Chinese AI providers competing for global market share, and what could their low-cost distribution strategy mean for Europe?",
+        "main_finding": "Chinese providers are pursuing a wide-diffusion strategy based on efficient, inexpensive and open-weight models; MERICS warns that this could create rapid European dependence on Chinese models as AI use expands and European talent contributes to those systems.",
+        "method_or_basis": "A short expert commentary drawing on reported DeepSeek pricing, Hugging Face download trends, open-weight model rankings and external research-use indicators; it does not present original econometric analysis.",
+        "qualification": "This is a short MERICS commentary, not an independent market-share study; its model-rankings and usage figures are reported from external sources, and the dependency is a prospective risk rather than an observed EU-wide lock-in.",
+        "radar_relevance": "Directly addresses control and adoption of a critical technology, the possibility of European reliance on Chinese AI models and the strategic consequences of cost-driven diffusion.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied MERICS comment URL; title, date, author and complete commentary text matched the record."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The MERICS first-party page displays the exact title “China’s AI competition strategy: Wide dispersion, cheap tokens”."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The page identifies Wendy Chang as Senior Analyst and gives the publication date 3 June 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the full MERICS commentary and its cited links on DeepSeek pricing, Hugging Face model downloads, open-weight model rankings and Chinese AI use in research."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "think_tank_commentary",
+            "url": "https://merics.org/en/comment/chinas-ai-competition-strategy-wide-dispersion-cheap-tokens",
+            "title": "China’s AI competition strategy: Wide dispersion, cheap tokens — MERICS",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The MERICS first-party page confirms Wendy Chang, 3 June 2026 and the full argument. The piece is a short expert commentary and relies on linked external market indicators rather than presenting its own systematic market-share dataset."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The commentary identifies a direct strategic-technology dependency risk for Europe: low-cost, open-weight Chinese AI models are spreading rapidly and could become embedded in European AI development and research."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:04Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "dependency.import_concentration",
+          "secondary_objects": [
+            "ai.adoption",
+            "digital.sovereignty"
+          ],
+          "actor": {
+            "name": "Chinese AI model providers",
+            "class": "company"
+          },
+          "mechanism": "supplies",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2026-06-03",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "This is a short MERICS commentary, not an independent market-share study; its model-rankings and usage figures are reported from external sources, and the dependency is a prospective risk rather than an observed EU-wide lock-in.",
+          "text": "MERICS warns that low-cost, open-weight Chinese AI models are expanding globally and could create rapid European dependence as AI adoption spreads.",
+          "confidence": "medium",
+          "record_key": "historical:id:213ac20e97c88f60",
+          "merit": 74,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:a0bf170c3e807bf7:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:567d5dd147624c57": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "da88bded",
+      "identity_hash": "e8c11843f23ff40d",
+      "reader_title": "EU–Mercosur trade as strategic diversification",
+      "reader_what": "The article links the trade agreement to EU market diversification, supply-chain resilience and access to critical raw materials.",
+      "reader_why": "It frames Latin American partnerships as a hedge against China-centred dependencies and less reliable transatlantic trade.",
+      "reader_more": "The authors argue that the agreement is no longer only a tariff deal: it is a strategic response to China’s expanding role in Latin America and renewed US protectionism. Mercosur offers resources including lithium, niobium and copper, while the EU gains market access for industrial goods and services. The trade pillar has applied provisionally since 1 May 2026, although full ratification and legal questions remain.",
+      "deep_analysis": {
+        "work_kind": "Intereconomics Forum policy analysis",
+        "research_question": "Why did the EU–Mercosur agreement move from prolonged negotiation to provisional application, and what are its economic, geopolitical and institutional implications?",
+        "main_finding": "The authors argue that the agreement has become a strategic trade instrument for market diversification and supply-chain resilience in response to China’s growing presence in Latin America and renewed US protectionism; it provides EU market access while opening a framework for trade in critical raw materials.",
+        "method_or_basis": "A policy and trade analysis using Eurostat and IMF trade-flow data, Commission estimates of tariff and export effects, and a review of the agreement’s institutional path, provisional application and ratification challenges.",
+        "qualification": "This is a short Intereconomics Forum article rather than an independent impact evaluation. Its projected trade gains and strategic supply benefits are based on Commission estimates and the authors’ argument; the agreement’s provisional application and key procedural status are corroborated by official EU records.",
+        "radar_relevance": "The work directly connects an EU external trade partnership to strategic diversification, critical raw-material access, supply-chain resilience and the EU’s use of trade policy as an economic-security instrument.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Resolved DOI https://doi.org/10.2478/ie-2026-0029 to the Intereconomics publisher article page; title, authors, journal and issue matched."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Intereconomics publisher page and PDF confirm DOI 10.2478/ie-2026-0029."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Intereconomics full-text page and PDF for the same title."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher page confirms Mariana Fleischhauer Corrêa da Costa and Pietro Regazzoni, volume 61 issue 3 (2026), pages 149–153."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the complete Intereconomics article and checked the Commission and Council records confirming provisional application from 1 May 2026 and the trade agreement’s legal status."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "journal_article_full_text",
+            "url": "https://www.intereconomics.eu/contents/year/2026/number/3/article/eu-mercosur-trade-agreement-from-negotiations-to-application.html",
+            "title": "EU–Mercosur Trade Agreement: From Negotiations to Application — Intereconomics",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_commission_record",
+            "url": "https://commission.europa.eu/topics/trade/eu-mercosur-trade-agreement_en",
+            "title": "The EU–Mercosur trade agreement — European Commission",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_council_record",
+            "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2025033",
+            "title": "Interim Agreement on Trade between the EU and Mercosur — Council of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Intereconomics publisher page and PDF match the DOI, authors, issue and full text. Official Commission and Council records confirm the 1 May 2026 provisional application and the agreement’s trade provisions, corroborating the article’s central status and strategic-trade framing."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article directly analyses the EU–Mercosur trade partnership as a strategic diversification and supply-chain instrument, linking market access to China’s growing role in Latin America and access to lithium, niobium and copper."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:04Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [
+            "supply_chain.diversification",
+            "materials.processing_capacity"
+          ],
+          "actor": {
+            "name": "European Union",
+            "class": "european_system"
+          },
+          "mechanism": "partners",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2026-05-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a short Intereconomics Forum article rather than an independent impact evaluation. Its projected trade gains and strategic supply benefits are based on Commission estimates and the authors’ argument; the agreement’s provisional application and key procedural status are corroborated by official EU records.",
+          "text": "The EU–Mercosur Interim Trade Agreement has applied provisionally since 1 May 2026, creating a preferential trade framework with Argentina, Brazil, Paraguay and Uruguay.",
+          "confidence": "high",
+          "record_key": "historical:id:567d5dd147624c57",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:e8c11843f23ff40d:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:fa9aa29d7f0741ef": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "ce23e42c",
+      "identity_hash": "0be293d54d866323",
+      "reader_title": "European nuclear-weapons debates and public opinion",
+      "reader_what": "The authors argue that proposals for a European nuclear force rest on weak security assumptions and limited public support.",
+      "reader_more": "The article traces recurring proposals for European nuclear weapons and assesses their security, strategic-autonomy and democratic implications. It draws on secondary literature, policymakers’ writings and two surveys of European public opinion. Its subject is nuclear deterrence policy, not the economic-security domains covered by this Radar.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed historical and survey-based security-policy study",
+        "research_question": "Why does the proposal for European nuclear weapons repeatedly resurface, and how strong is its case on security, strategic autonomy, futurity and democratic legitimacy?",
+        "main_finding": "The authors argue that the case for European nuclear weapons is flawed on security and democratic grounds and is sustained by recurring political narratives and organisational interests rather than broad public support.",
+        "method_or_basis": "Historical analysis of European nuclear-weapons proposals, secondary literature and policymakers’ writings, combined with two surveys of European public opinion conducted by one author’s research programme.",
+        "qualification": "The article is a nuclear-deterrence and democratic-governance study. References to spending and strategic autonomy do not turn its central object into economic security or defence-industrial capacity.",
+        "radar_relevance": "It does not meet Strand A: the core topic is nuclear deterrence and public legitimacy, not dependencies, security of supply, industrial capacity, trade/investment exposure, critical technology or the EU economic-security toolbox.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The DOI destination was not directly accessible, but the supplied OpenAlex cached PDF and Taylor & Francis publisher search record identify the same article."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The cached published-version PDF prints DOI 10.1080/09662839.2020.1855147 and the matching title, authors and journal."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Taylor & Francis full-text article record and the matching published PDF."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher record and PDF match Kjølv Egeland and Benoît Pelopidas, European Security 30(2), pages 237–258, published online 10 December 2020."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the full-text publisher record and the cached published-version PDF, including the historical review, survey evidence, argument on nuclear deterrence and conclusion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "published_version_pdf",
+            "url": "https://content.openalex.org/works/W3112312523.pdf",
+            "title": "European nuclear weapons? Zombie debates and nuclear realities",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_article_record",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/09662839.2020.1855147",
+            "title": "European nuclear weapons? Zombie debates and nuclear realities — European Security",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The published-version PDF and Taylor & Francis record agree on DOI, title, authors and journal details. The article analyses European nuclear deterrence, strategic autonomy and public opinion; it does not centrally examine economic-security dependencies or industrial capacity."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUTSIDE_ECONOMIC_SECURITY_SCOPE",
+        "reason": "The article is a substantive study of European nuclear deterrence, nuclear autonomy and democratic legitimacy, not economic security, strategic supply chains or industrial capacity."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:04Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:1634126ac412a29b": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "498890c3",
+      "identity_hash": "35cde831aa6b4e3f",
+      "reader_title": "CETA’s legal structure and investor-state dispute settlement",
+      "reader_what": "The article discusses CETA’s legal design, ISDS controversy and practical implementation in cross-border business.",
+      "reader_more": "Fileva uses a deductive legal approach to examine why CETA’s investor-state dispute settlement provisions attracted attention and how the agreement’s formal provisions may differ from business practice. The article is published in the Journal of Liberty and International Affairs, not the journal International Affairs. Its focus is legal interpretation rather than economic security.",
+      "deep_analysis": {
+        "work_kind": "Journal article; legal analysis",
+        "research_question": "Why did CETA’s investor-state dispute settlement mechanism attract attention, and what explains the gap between the agreement’s formal provisions and business implementation?",
+        "main_finding": "The article examines the legal and practical implications of CETA’s ISDS provisions and the possible discrepancy between the agreement’s text and its application in business practice.",
+        "method_or_basis": "A deductive legal analysis of CETA’s provisions, with emphasis on investor-state dispute settlement and the relationship between treaty text and business implementation.",
+        "qualification": "The publisher abstract and article page are available, but the work’s described focus is legal interpretation and business practice; no strategic supply-chain or economic-security mechanism is established.",
+        "radar_relevance": "It does not meet Strand A: CETA is a trade agreement, but this article does not analyse a strategic dependency, economic-security exposure or an EU economic-security policy instrument.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied DOI https://doi.org/10.47305/jlia2020145f; the Journal of Liberty and International Affairs article page displays the same DOI, title and author."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The publisher page confirms DOI 10.47305/JLIA2020145f and its 2020 issue citation."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the official Journal of Liberty and International Affairs article page and its PDF link."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher page identifies Marija Fileva, published 14 August 2020, in Journal of Liberty and International Affairs 6(2), pages 145–154."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the publisher abstract and article details; the abstract identifies the paper’s focus as CETA, investor-state dispute settlement and legal implementation in business practice."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://www.e-jlia.com/index.php/jlia/article/view/199",
+            "title": "The Sui Generis Nature of the Comprehensive Economic and Trade Agreement between Canada and the European Union — Journal of Liberty and International Affairs",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The first-party journal page establishes the correct publication, DOI, author, date and issue. It describes a legal analysis of CETA/ISDS and business practice, not a substantive European economic-security study."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUTSIDE_ECONOMIC_SECURITY_SCOPE",
+        "reason": "The article is a legal discussion of CETA and investor-state dispute settlement; it does not substantively analyse strategic dependencies, security of supply or the EU economic-security toolbox."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:04Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:275fdbfe8ecfd8f6": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "b687b48d",
+      "identity_hash": "6768126653353b6f",
+      "reader_title": "Aluminium supply chains under carbon pricing",
+      "reader_what": "The World Bank models the competitiveness of global aluminium value chains under carbon prices and electricity-mix scenarios.",
+      "reader_why": "It links EU carbon-pricing policy to the competitiveness of a critical solar-PV material.",
+      "reader_more": "The report models 90 bauxite–alumina–aluminium supply chains and includes the EU as one of nine smelting locations. It finds that carbon prices can sharply reduce value-addition opportunities, especially without decarbonisation beyond electricity, and that recycling and supplier diversification are important. Its EU relevance is real but partial: it does not estimate European import dependence or geopolitical coercion.",
+      "deep_analysis": {
+        "work_kind": "World Bank technical report and global supply-chain model",
+        "research_question": "How do carbon prices, electricity mixes and production costs affect the competitiveness and value addition of global aluminum supply chains serving solar PV?",
+        "main_finding": "The model finds that carbon prices compress value-addition opportunities in aluminum supply chains, particularly in fossil-fuel-intensive production locations; retaining competitive low-carbon supply requires decarbonisation across the whole chain, more recycling and supplier diversification.",
+        "method_or_basis": "An Excel-based model of CAPEX, OPEX, energy use, GHG emissions, shipping and carbon taxes across 90 bauxite–alumina–aluminum supply chains. It uses country-level industry data and IEA electricity scenarios, with the EU included as one of nine aluminum-smelting locations.",
+        "qualification": "The report is global in scope and does not estimate EU import dependence or geopolitical coercion. The EU is one of nine modelled aluminum-smelting locations and the EU ETS/CBAM are policy contexts; results use historical price assumptions and country-level averages.",
+        "radar_relevance": "The report is relevant to the competitiveness and diversification of a material essential to solar PV and other low-carbon technologies, and to EU carbon-pricing policy. Because the EU is one modelled location rather than the central subject, it should be reviewed before admission as a core European economic-security record.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied World Bank PDF and the official World Bank publication page; both identify the same report title and issuing organisation."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the World Bank first-party publication page and the full report PDF."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The report cover names Susana Moreira and Tim Laing; the PDF copyright and publication record identify 2023, not the scanner’s 2019 date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the full World Bank report, including executive summary, model scope, country table and methodological annex. The model includes EU smelting and the EU ETS/CBAM policy context."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_world_bank_report_page",
+            "url": "https://www.worldbank.org/en/topic/extractiveindustries/publication/competitiveness-of-global-aluminum-supply-chains-under-carbon-pricing-scenarios-for-solar-pv",
+            "title": "Competitiveness of Global Aluminum Supply Chains Under Carbon Pricing Scenarios for Solar PV — World Bank",
+            "evidence_used": true
+          },
+          {
+            "kind": "full_report_pdf",
+            "url": "https://documents1.worldbank.org/curated/en/099222003082311030/pdf/P174003047d5040dd0bc2d0f06ef259d98a.pdf",
+            "title": "Competitiveness of Global Aluminum Supply Chains Under Carbon Pricing Scenarios for Solar PV — full report",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The World Bank page and report PDF confirm the title, authors and 2023 publication year. The report models 90 supply chains and includes the EU among nine aluminum-smelting locations, using the EU ETS and CBAM as carbon-pricing context; it does not directly quantify EU import dependence."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_BORDERLINE_GLOBAL_SCOPE",
+        "reason": "The World Bank report provides a rigorous model of aluminum supply chains for a critical clean-energy input and explicitly includes EU smelting, EU ETS and CBAM, but its main scope is global rather than a direct assessment of European strategic dependency."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:05Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "supply_chain.diversification",
+          "secondary_objects": [
+            "materials.advanced",
+            "industrial.competitiveness"
+          ],
+          "actor": {
+            "name": "Susana Moreira and Tim Laing",
+            "class": "other"
+          },
+          "mechanism": "measures",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2023",
+          "status_date_precision": "year",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "evidence",
+          "qualification": "The report is global in scope and does not estimate EU import dependence or geopolitical coercion. The EU is one of nine modelled aluminum-smelting locations and the EU ETS/CBAM are policy contexts; results use historical price assumptions and country-level averages.",
+          "text": "Moreira and Laing model EU aluminum smelting within 90 global supply chains and find that carbon pricing can reduce value-addition unless producers decarbonise the full value chain.",
+          "confidence": "medium",
+          "record_key": "historical:id:275fdbfe8ecfd8f6",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:6768126653353b6f:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:4db634cbaebd5773": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "62f6fd45",
+      "identity_hash": "ac38417c0c01d57f",
+      "reader_title": "How EU financial sanctions affect cross-border capital flows",
+      "reader_what": "The study finds that sanctions reduce cross-border flows and EU-only sanctions may be partly evaded.",
+      "reader_why": "It provides empirical evidence on the effectiveness and circumvention risks of one of the EU’s core economic-security instruments.",
+      "reader_more": "The authors use highly disaggregated German balance-of-payments transactions from 2005–2014 and a differences-in-differences design. They find an immediate negative effect on direct flows between Germany and sanctioned countries, but also evidence that EU-only sanctions may be partly circumvented as flows with major trading partners of sanctioned countries rise. The results are historical and Germany-specific.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical economics article",
+        "research_question": "How do financial sanctions affect bilateral cross-border capital flows, and are EU-only sanctions circumvented through third countries?",
+        "main_finding": "Financial sanctions have a strong and immediate negative effect on direct cross-border capital flows in either direction. The authors also find evidence that sanctions imposed by the EU alone may be partly evaded as flows with major trading partners of sanctioned countries increase.",
+        "method_or_basis": "Highly disaggregated monthly German balance-of-payments transactions for 2005–2014, covering 20 sanctioned countries, analysed with a differences-in-differences approach and tests for diversion through non-sanctioned partners.",
+        "qualification": "The study uses German balance-of-payments microdata for 2005–2014 and is a historical, Germany-specific estimate; it is not a direct estimate of the impact of post-2022 EU sanctions on Russia.",
+        "radar_relevance": "Directly addresses the effectiveness and circumvention of EU financial sanctions, a core economic-security instrument and a key source of cross-border financial exposure.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI resolves in Oxford Academic search to the matching Economic Policy journal article and issue record."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Oxford Academic confirms DOI 10.1093/epolic/eix001, the exact title and all three authors."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Oxford Academic article record and the matching Bundesbank Discussion Paper full-text version."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Oxford Academic lists Economic Policy volume 32 issue 90, April 2017, pages 263–318, and publication date 22 April 2017."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the Oxford Academic article summary and the full Bundesbank Discussion Paper 12/2016 published working-paper text; the abstract, authors and main findings match the journal article."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_journal_record",
+            "url": "https://academic.oup.com/economicpolicy/article-abstract/32/90/263/3079023?login=false",
+            "title": "You’re banned! The effect of sanctions on German cross-border financial flows — Economic Policy",
+            "evidence_used": true
+          },
+          {
+            "kind": "full_text_working_paper",
+            "url": "https://content.openalex.org/works/W2404046541.pdf",
+            "title": "Bundesbank Discussion Paper 12/2016: You’re banned! The effect of sanctions on German cross-border financial flows",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Oxford Academic journal record confirms the published article and 22 April 2017 date; the retrieved Bundesbank discussion-paper PDF is the matching full-text version by the same authors. The paper’s German transaction data and EU-sanctions findings are substantive."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The study empirically evaluates EU financial sanctions, their effect on cross-border capital flows and possible circumvention through third countries, using detailed German balance-of-payments data."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "The supplied record is the journal publication; the Bundesbank discussion paper is its working-paper version, not a separate duplicate record in the supplied manifest."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:05Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "sanctions.circumvention",
+          "secondary_objects": [
+            "sanctions.package",
+            "econsec.financial_resilience"
+          ],
+          "actor": {
+            "name": "Tibor Besedeš, Stefan Goldbach and Volker Nitsch",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2017-04-22",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "Germany"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The study uses German balance-of-payments microdata for 2005–2014 and is a historical, Germany-specific estimate; it is not a direct estimate of the impact of post-2022 EU sanctions on Russia.",
+          "text": "Besedeš, Goldbach and Nitsch find that EU-only financial sanctions may be partly evaded as flows with major trading partners of sanctioned countries increase.",
+          "confidence": "high",
+          "record_key": "historical:id:4db634cbaebd5773",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:ac38417c0c01d57f:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://borderlex.net/2026/11/30/eu-countries-eye-next-china-sectors-before-hybrid-safeguard/": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "0c1ec88b",
+      "identity_hash": "a8aadf60676e02ba",
+      "reader_title": "EU capitals consider further China-import safeguards",
+      "reader_what": "Borderlex reports that member states were naming additional sectors for possible protection from Chinese imports ahead of the hybrid-vehicle safeguard.",
+      "reader_why": "It signals possible expansion of EU trade-defence activity beyond the automotive sector.",
+      "reader_more": "The Borderlex publisher account confirms that capitals were already naming further sectors to shield from Chinese imports on the eve of the hybrid safeguard. The accessible post does not disclose which sectors or the positions of individual governments. Treat this as a reported policy discussion, not a formal proposal or adopted safeguard.",
+      "deep_analysis": {
+        "work_kind": "Current trade-policy news report / early policy signal",
+        "research_question": "Which additional sectors might EU member states seek to protect from Chinese imports following the hybrid-vehicle safeguard?",
+        "main_finding": "Borderlex reports that EU capitals were already identifying further sectors for possible protection from Chinese imports immediately before the hybrid-vehicle safeguard took effect on 1 December 2026.",
+        "method_or_basis": "The accessible evidence is the publisher’s own social post repeating the article headline and summary; the article body is blocked, and no sector list or member-state detail could be independently retrieved.",
+        "qualification": "The Borderlex article page is blocked, but its publisher account post confirms that EU capitals were identifying further sectors for possible protection from Chinese imports ahead of the hybrid safeguard. The accessible post does not name the sectors or establish a formal decision; treat this as an early reported policy signal, not an adopted safeguard.",
+        "radar_relevance": "The report signals a possible widening of EU trade-defence action against Chinese imports, with potential implications for European industrial competition and the scope of future safeguards.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened the supplied Borderlex article URL; the site blocked access through the browser route."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "This Borderlex news article has no DOI; the supplied identity is its article URL and 30 November 2026 publication date."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact headline appears in the Borderlex publisher-account feed, which also reproduces the article’s one-sentence summary."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Borderlex account feed dates the post 30 November 2026 and attributes the report to Claire Lemaire."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Retrieved the Borderlex account post through a feed mirror; it states that capitals are already naming next sectors and that EU member states are lining up sectors to shield from Chinese imports before the hybrid safeguard takes effect."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "matched",
+            "note": "The European Commission’s hybrid-vehicle safeguard context is independently identifiable, but no other source supplies the article’s sector list; no sector names have therefore been inferred."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_account_post",
+            "url": "https://www.bluenews.app/bsky/borderlex.net",
+            "title": "Borderlex publisher-account post on EU capitals identifying further China-import safeguard sectors",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_safeguard_context",
+            "url": "https://www.bluenews.app/bsky/borderlex.net",
+            "title": "Borderlex publisher-account post on hybrid-vehicle quotas entering into force on 1 December 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher’s own account confirms the headline and high-level report summary. The underlying article page is blocked, so the sectors and member-state positions are not accessible; the retained claim is limited to the reported policy discussion and does not imply an adopted measure."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_POLICY_SIGNAL",
+        "reason": "The publisher reports an active member-state policy discussion about extending trade-defence protection against Chinese imports beyond hybrid vehicles; this is a concrete early signal of possible EU trade-policy expansion."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:06Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "trade_defence.safeguard",
+          "secondary_objects": [
+            "trade.overcapacity"
+          ],
+          "actor": {
+            "name": "EU member states",
+            "class": "member_state"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2026-11-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The Borderlex article page is blocked, but its publisher account post confirms that EU capitals were identifying further sectors for possible protection from Chinese imports ahead of the hybrid safeguard. The accessible post does not name the sectors or establish a formal decision; treat this as an early reported policy signal, not an adopted safeguard.",
+          "text": "Borderlex reported that EU capitals were identifying additional sectors for possible safeguards against Chinese imports ahead of the hybrid-vehicle safeguard taking effect on 1 December 2026.",
+          "confidence": "medium",
+          "record_key": "link:https://borderlex.net/2026/11/30/eu-countries-eye-next-china-sectors-before-hybrid-safeguard/",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:a8aadf60676e02ba:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1J2cWZuSlBORDh0TUp5YTc5em5zV2RxQTN1MGpVT0wxemR0NFlmclVkNVVXeTdXTENEVWFsMTU3eThUQVZNWmo0c3BhSzR6anhNN0FYVFhCdjFSeVdLbWV5U1Z0aVc3MTdKU2owT3dSOVR2Y0VPdzFia3huNWRQUDliZkc?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "e54a343b",
+      "identity_hash": "cacb2b5e7541ea2e",
+      "reader_title": "France challenges Japan and South Korea eligibility in Made in Europe rules",
+      "reader_what": "France opposes extending proposed EU car-scheme eligibility to Japanese and South Korean components.",
+      "reader_why": "The definition of “European” decides which carmakers and suppliers qualify for subsidies and public contracts.",
+      "reader_more": "French Industry Minister Sébastien Martin said France favours an EU-27 approach, potentially including some EEA countries that follow EU rules, but not Japan or South Korea. Ireland’s Council presidency had proposed broader eligibility for components, and EU industry ministers were due to discuss a common position. The file remains under negotiation; no final veto or eligibility rule had been adopted.",
+      "deep_analysis": {
+        "work_kind": "Current EU industrial-policy and trade-negotiation development",
+        "research_question": "Which non-EU countries should qualify as European partners under the proposed Made in Europe eligibility rules for cars, subsidies and public contracts?",
+        "main_finding": "France opposed extending the proposed scheme to Japanese and South Korean components, while Ireland’s Council presidency favoured broader eligibility; the dispute concerns the scope of local-content rules and the definition of Europe in strategic industrial policy.",
+        "method_or_basis": "Financial Times reporting, independently corroborated by Reuters, based on statements by French Industry Minister Sébastien Martin and the Irish Council presidency proposal ahead of the EU industry ministers’ meeting.",
+        "qualification": "The Made in Europe rules remain under negotiation. France’s statement is a negotiating position, not a final veto or adopted eligibility rule; the proposed local-content threshold and partner-country scope may still change.",
+        "radar_relevance": "The dispute determines whether key automotive and battery suppliers from Japan and South Korea can qualify for EU industrial support, shaping the balance between European localisation and cooperation with like-minded external partners.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS URL was not accessible through the browser route; its headline and Financial Times destination were recovered through search."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "This Financial Times news article has no DOI; the supplied identity is a Google News RSS link."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Financial Times article page and the same-day Reuters report on France’s opposition."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The Financial Times article and journalist records match the 1 December 2026 headline; Reuters identifies French Industry Minister Sébastien Martin and the same proposal."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The Financial Times article page confirms the headline but is paywalled; the full Reuters report and Euronext syndication reproduce the minister’s statement and the Irish presidency proposal."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Independent Reuters coverage confirms the French position, the possible EEA/Swiss/UK scope and the planned 3 December discussion by EU industry ministers."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f",
+            "title": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea — Financial Times",
+            "evidence_used": true
+          },
+          {
+            "kind": "independent_wire_report",
+            "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/",
+            "title": "France opposes extending Made in Europe car scheme to Japan, South Korea, says industry minister — Reuters",
+            "evidence_used": true
+          },
+          {
+            "kind": "wire_syndication",
+            "url": "https://live.euronext.com/en/financial-news/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry",
+            "title": "Reuters report syndicated by Euronext",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The FT page confirms the original article identity; Reuters independently confirms the minister’s position and the policy context. The dispute concerns the geographical eligibility of components for proposed subsidies and public contracts, and remains under negotiation."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "France publicly opposed including Japanese and South Korean components in the proposed EU Made in Europe car scheme, exposing a live dispute over local-content eligibility and strategic industrial partnerships."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:06Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "industry.european_preference",
+          "secondary_objects": [
+            "trade.agreement",
+            "industrial.ev_capacity"
+          ],
+          "actor": {
+            "name": "France",
+            "class": "member_state"
+          },
+          "mechanism": "opposes",
+          "direction": "becomes_contested",
+          "status": "in_negotiation",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "France"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The Made in Europe rules remain under negotiation. France’s statement is a negotiating position, not a final veto or adopted eligibility rule; the proposed local-content threshold and partner-country scope may still change.",
+          "text": "France opposed extending the proposed EU Made in Europe car scheme to components from Japan and South Korea while member states negotiated the eligibility rules.",
+          "confidence": "high",
+          "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1J2cWZuSlBORDh0TUp5YTc5em5zV2RxQTN1MGpVT0wxemR0NFlmclVkNVVXeTdXTENEVWFsMTU3eThUQVZNWmo0c3BhSzR6anhNN0FYVFhCdjFSeVdLbWV5U1Z0aVc3MTdKU2owT3dSOVR2Y0VPdzFia3huNWRQUDliZkc?oc=5",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:cacb2b5e7541ea2e:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNLTQ2S0FHbG42S3YyTHN3NU1xcnJ5VnhfSW9tQkViajlzaEwxU0FheDNlQ29CeEt3cU1EbGlWSTdJNzliQ3A4VTZDWEx4cjJVTGd0OXVETGV0SzZ4ZTAyNDRjeHBETFlhUmhTcl9reVJNcVZyZ0VoVE5ScTI4d250ZGpodGY?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "f254cdda",
+      "identity_hash": "7af96a15b09b31b8",
+      "reader_title": "Most current EU EVs may fail draft Made in Europe rules",
+      "reader_what": "A BCG analysis for ACEA estimates only about 30% of EU EVs and plug-in hybrids meet draft local-content rules.",
+      "reader_why": "It quantifies how proposed local-content conditions could reshape EV, battery and supplier access to public support.",
+      "reader_more": "The analysis was commissioned by ACEA and covers manufacturers representing about 40% of the EU market. The draft Industrial Accelerator Act would tie subsidies and public contracts to local content, including non-battery parts and battery components. Carmakers say the transition and sourcing timelines are too demanding; the rules remain under negotiation and the estimate is not an official EU forecast.",
+      "deep_analysis": {
+        "work_kind": "Current industry impact analysis reported by the Financial Times",
+        "research_question": "How many electric and plug-in hybrid vehicles currently sold in the EU would meet the draft Made in Europe localisation criteria?",
+        "main_finding": "A BCG analysis commissioned by ACEA estimates that only about 30% of current EU EVs and plug-in hybrids would meet the draft criteria, leaving roughly 70% outside proposed subsidies and public-contract eligibility under the modelled rules.",
+        "method_or_basis": "The FT reports a BCG assessment commissioned by ACEA using current supply chains and a sample of carmakers representing about 40% of the EU market; ACEA’s subsequent public statement addresses the same draft localisation requirements and battery supply constraints.",
+        "qualification": "The estimate comes from a BCG analysis commissioned by ACEA, an interested industry association, and covers manufacturers representing about 40% of the EU market. It applies draft rules and current supply chains, not an adopted final scheme; it is not an official EU forecast.",
+        "radar_relevance": "The estimate quantifies the industrial and supply-chain consequences of EU local-content rules for vehicles, batteries and upstream materials, and informs the ongoing debate over the pace and scope of European preference.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS URL was inaccessible through the browser route; the Financial Times article destination and headline were recovered through search."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "The Financial Times news article has no DOI; the supplied identity is a Google News RSS URL."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the Financial Times article and a detailed syndication summary of the BCG/ACEA analysis."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The FT article and journalist records match the 3 December 2026 headline and bylines Sarah White, Ian Johnston and Kana Inagaki."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The FT article page confirms the headline but is paywalled; the FT search record gives the BCG/ACEA result and the ACEA first-party 4 December statement confirms the underlying Industrial Accelerator Act localisation debate."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "A detailed article syndication record reports the 40%-market sample and draft-rule scenarios; ACEA’s official statement confirms the battery-chain capacity and implementation-timing concerns."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440",
+            "title": "Carmakers warn 70% of EVs sold in EU would not qualify for ‘Made in Europe’ subsidies — Financial Times",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_association_statement",
+            "url": "https://www.acea.auto/press-release/european-parliaments-made-in-europe-targets-must-reflect-industrial-reality/",
+            "title": "European Parliament’s Made in Europe targets must reflect industrial reality — ACEA and E-Mobility Europe",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The FT article and its syndication summary identify the BCG analysis commissioned by ACEA and report that about 30% of the sampled EVs/PHEVs meet the draft criteria. ACEA’s first-party statement confirms the ongoing localisation debate and warns that EU battery and cathode-material capacity still needs time to become reliable and cost-competitive."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "A new BCG analysis commissioned by ACEA estimates that about 70% of current EU EVs and plug-in hybrids would fail the draft Made in Europe criteria, adding a measurable industry-impact signal to live Industrial Accelerator Act negotiations."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:07Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "industry.european_preference",
+          "secondary_objects": [
+            "industrial.ev_capacity",
+            "materials.processing_capacity"
+          ],
+          "actor": {
+            "name": "ACEA",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "observation",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "evidence",
+          "qualification": "The estimate comes from a BCG analysis commissioned by ACEA, an interested industry association, and covers manufacturers representing about 40% of the EU market. It applies draft rules and current supply chains, not an adopted final scheme; it is not an official EU forecast.",
+          "text": "A BCG analysis commissioned by ACEA estimated that about 70% of EVs and plug-in hybrids currently sold in the EU would not meet the draft Made in Europe eligibility criteria.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMihAFBVV95cUxNLTQ2S0FHbG42S3YyTHN3NU1xcnJ5VnhfSW9tQkViajlzaEwxU0FheDNlQ29CeEt3cU1EbGlWSTdJNzliQ3A4VTZDWEx4cjJVTGd0OXVETGV0SzZ4ZTAyNDRjeHBETFlhUmhTcl9reVJNcVZyZ0VoVE5ScTI4d250ZGpodGY?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:7af96a15b09b31b8:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1080/15568318.2026.2771800": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "a8f83489",
+      "identity_hash": "d51ee6fc542549ba",
+      "reader_title": "Energy diversification and transport emissions in the EU",
+      "reader_what": "The study finds that greater energy diversification is associated with lower transport emissions across EU member states.",
+      "reader_more": "The article uses panel data for 25 EU countries from 1995 to 2022 and reports that energy diversification reduces transport emissions, while non-renewable energy consumption increases them. The work focuses on environmental performance and does not establish a strategic supply dependency or economic-security mechanism.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical environmental-economics article",
+        "research_question": "Does energy diversification reduce transport-sector emissions in EU member states?",
+        "main_finding": "The study reports that energy diversification is associated with lower transport emissions across 25 EU countries, while non-renewable energy consumption increases emissions.",
+        "method_or_basis": "Panel-data analysis of 25 EU member states over 1995–2022 using econometric estimators to examine energy diversification, non-renewable energy use and transport-sector emissions.",
+        "qualification": "The paper measures an environmental outcome, not exposure to external suppliers, coercion, security of supply or the strategic control of energy infrastructure.",
+        "radar_relevance": "It does not meet Strand A’s economic-security scope; an energy-diversification variable alone is insufficient when the substantive object is transport emissions rather than strategic energy resilience.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied DOI URL was not accessible through the browser route; the exact title and journal article metadata were recovered through the publisher search record and the scanner-supplied abstract."
+          },
+          {
+            "step": "doi",
+            "outcome": "matched",
+            "note": "The supplied DOI is associated with the publisher article record for the exact title and author list."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the matching Taylor & Francis article record and abstract."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher record matches the supplied title, authors, journal and December 2026 publication period."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the official publisher abstract, which describes a 25-EU-country panel study of energy diversification and transport emissions over 1995–2022."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "matched",
+            "note": "The publisher record and DOI metadata agree on the same title and journal; no evidence indicates a different work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_record_and_abstract",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/15567249.2026.2769840",
+            "title": "Does energy diversification reduce transport emissions? Evidence from EU member states",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The title and abstract are verified against the publisher record. The study examines the relationship between energy diversification and transport emissions in EU member states; its outcome is emissions performance, not strategic energy dependence, security of supply or geopolitical exposure."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUTSIDE_ECONOMIC_SECURITY_SCOPE",
+        "reason": "The article studies transport emissions and energy diversification as an environmental outcome; it does not analyse strategic dependencies, security of supply, coercion or an EU economic-security instrument."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:08Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://borderlex.net/2026/12/03/france-demands-strict-made-in-europe-rules-but-eu-capitals-divided/": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "5ebecafe",
+      "identity_hash": "21d3277a5ac31dd0",
+      "reader_title": "EU capitals split over who qualifies as Made in Europe",
+      "reader_what": "France wants a strict EU-27 definition, while Poland backs the Irish compromise and Dutch and Swedish capitals favour wider eligibility.",
+      "reader_why": "The dispute will shape which foreign suppliers can access European subsidies and public procurement.",
+      "reader_more": "Borderlex reports that France is pressing for a “real Made in Europe” limited to the EU-27. Poland supports the Irish presidency’s compromise, while Dutch and Swedish capitals favour a more open approach. The positions remain part of the Industrial Accelerator Act negotiations; no final rule has been adopted.",
+      "deep_analysis": {
+        "work_kind": "Current EU industrial-policy negotiation report",
+        "research_question": "How broadly should the EU define eligible partner countries under the proposed Made in Europe rules for subsidies and public procurement?",
+        "main_finding": "France is pressing for an EU-27 definition, Poland backs the Irish compromise, and Dutch and Swedish capitals favour a more open approach, revealing a live dispute over the external scope of European industrial preference.",
+        "method_or_basis": "Borderlex reporting as reproduced in the publisher’s own account summary, which identifies the positions of the member-state capitals; the full article text is blocked.",
+        "qualification": "The Borderlex article page is blocked, but the publisher account summary identifies the national positions. It is a negotiation snapshot, not an adopted eligibility rule; the accessible summary does not reproduce the full legal text or all capitals’ positions.",
+        "radar_relevance": "The debate determines whether non-EU suppliers can qualify for EU industrial support and procurement, directly shaping the balance between localisation, supply-chain resilience and cooperation with external partners.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened the supplied Borderlex article URL; the site blocked access through the browser route."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "This Borderlex news article has no DOI; the supplied identity is its article URL and 3 December 2026 date."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The Borderlex publisher-account feed reproduces the exact headline “France demands strict ‘Made in Europe’ rules, capitals split over who counts as European”."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher post attributes the article to Claire Lemaire and dates it 3 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Retrieved the Borderlex account post through a feed mirror; it reports France seeking an EU-27 definition, Poland backing the Irish compromise, and Dutch and Swedish capitals favouring a more open scope."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "matched",
+            "note": "The article is a distinct follow-up to earlier reporting on the same Industrial Accelerator Act negotiation; the publisher summary provides new national positions not contained in the earlier France/Japan/South Korea report."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://borderlex.net/2026/12/03/france-demands-strict-made-in-europe-rules-capitals-split-over-who-counts-as-european/",
+            "title": "France demands strict “Made in Europe” rules, capitals split over who counts as European — Borderlex",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_account_post",
+            "url": "https://www.bluenews.app/bsky/borderlex.net",
+            "title": "Borderlex publisher-account post summarising national positions on Made in Europe eligibility",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Borderlex publisher-account summary confirms the article identity and the positions of France, Poland, the Netherlands and Sweden. The article page itself is blocked; no final eligibility rule or adopted compromise is evidenced."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The report captures a live EU negotiation over the geographical scope of Made in Europe rules, with France, Poland, the Netherlands and Sweden taking materially different positions on strategic industrial eligibility."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "This is a distinct follow-up article with additional national positions, not the earlier Financial Times report on France’s objection to Japan and South Korea."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:08Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "industry.european_preference",
+          "secondary_objects": [
+            "trade.agreement",
+            "industrial.ev_capacity"
+          ],
+          "actor": {
+            "name": "EU member states",
+            "class": "member_state"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "in_negotiation",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The Borderlex article page is blocked, but the publisher account summary identifies the national positions. It is a negotiation snapshot, not an adopted eligibility rule; the accessible summary does not reproduce the full legal text or all capitals’ positions.",
+          "text": "France sought an EU-27 definition of Made in Europe, while Poland backed the Irish compromise and Dutch and Swedish capitals favoured a more open eligibility scope.",
+          "confidence": "medium",
+          "record_key": "link:https://borderlex.net/2026/12/03/france-demands-strict-made-in-europe-rules-but-eu-capitals-divided/",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:21d3277a5ac31dd0:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XG06406": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "613a31f3",
+      "identity_hash": "068c7dc5a1494a30",
+      "reader_title": "EU notice on personal-data processing under human-rights sanctions",
+      "reader_what": "The Council explains how it processes and retains personal data about people already subject to EU human-rights sanctions.",
+      "reader_more": "The notice is addressed to data subjects under Council Decision (CFSP) 2020/1999 and Regulation (EU) 2020/1998. It concerns data processing, retention and rights under EU data-protection law. It does not announce new sanctions or amend the substantive restrictive measures.",
+      "deep_analysis": {
+        "work_kind": "Official Journal administrative data-protection notice",
+        "research_question": "How does the Council inform persons listed under the EU Global Human Rights Sanctions Regime about personal-data processing and retention?",
+        "main_finding": "The notice explains the Council’s processing and retention of personal data for persons subject to an existing restrictive-measures regime and points to their rights under EU data-protection rules.",
+        "method_or_basis": "First-party Official Journal notice published on EUR-Lex, referring to existing Council Decision (CFSP) 2020/1999 and Regulation (EU) 2020/1998.",
+        "qualification": "The document is an administrative privacy notice. It does not add a listed person, create a new sanction, change an economic restriction or introduce a trade/technology measure.",
+        "radar_relevance": "It does not meet Strand C’s economic-security development criteria; the existence of a sanctions context alone does not make a data-protection notice a substantive economic-security event.",
+        "confidence": "high",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied EUR-Lex Official Journal notice and the corresponding PDF; the title, date and document number match."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The EUR-Lex page displays the exact notice title and publication date 2 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the official notice. It informs data subjects about processing and retention of personal data by the Council under the EU Global Human Rights Sanctions Regime; it does not impose a new restrictive measure or change the list of sanctioned persons."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_eur_lex_notice",
+            "url": "https://eur-lex.europa.eu/eli/C/2026/2664/oj/eng",
+            "title": "Notice to the persons subject to the restrictive measures provided for in Council Decision (CFSP) 2020/1999 and Council Regulation (EU) 2020/1998 concerning restrictive measures against serious human rights violations and abuses",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Official Journal notice concerns personal-data processing and retention by the Council under an existing human-rights sanctions regime. It is an administrative data-protection notice, not a new sanctions package, trade restriction or economic-security measure."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "NOT_A_CURRENT_POLICY_EVENT",
+        "reason": "The notice informs listed persons about Council personal-data processing under an existing sanctions regime; it does not change sanctions, trade conditions, market access or economic-security policy."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:08Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.iref.2026.106174": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "96930d97",
+      "identity_hash": "ed9fcda7075abac4",
+      "reader_title": "A new EU-27 index of geoeconomic fragmentation risk",
+      "reader_what": "The authors build a country-year index combining strategic vulnerability, trade-policy uncertainty, sanctions, tariffs, trade and FDI.",
+      "reader_why": "It provides a comparable EU-27 measure of exposure to trade, sanctions, tariffs and investment-network fragmentation.",
+      "reader_more": "The index covers all 27 EU member states from 2015 to 2024 and separates four blocks of risk. It rises during the US–China trade conflict, remains elevated after Russia’s invasion of Ukraine and rises again in 2024. The authors caution that validation is preliminary and their illustrative growth and firm-investment regressions are not robust causal estimates.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical economics article; composite risk-index construction",
+        "research_question": "How can geoeconomic fragmentation risk be measured as a multidimensional economic condition across EU member states and over time?",
+        "main_finding": "The authors construct the Composite Geoeconomic Fragmentation Risk Index (CGFRI) for the EU-27 over 2015–2024. It rises with the US–China trade conflict in 2018–2019, remains elevated during sanctions and countermeasures after Russia’s invasion of Ukraine, and rises again in 2024.",
+        "method_or_basis": "A transparent two-stage standardisation and equal-weighting procedure combines four blocks—strategic vulnerability, policy uncertainty, coercive restrictions, and realised trade/investment-network reconfiguration—using country-risk, trade-policy uncertainty, sanctions, tariffs, trade and bilateral FDI data. The index is decomposable by block and country.",
+        "qualification": "The CGFRI is a constructed composite index with equal weights and one proprietary component; convergent validity remains preliminary. Illustrative growth and investment regressions are not robust to year fixed effects or alternative inference procedures, so the index measures exposure rather than causal economic effects.",
+        "radar_relevance": "This is directly within European economic security: it provides an EU-27 measure of geoeconomic fragmentation exposure across sanctions, tariffs, trade and FDI, and is designed for further analysis of trade, investment and corporate decisions.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the Elsevier journal pre-proof PDF and the article’s publisher metadata."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The publisher PDF and Scilit metadata confirm DOI 10.1016/j.iref.2026.106174."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the matching International Review of Economics & Finance record and the full publisher pre-proof PDF."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher PDF confirms all four authors and acceptance on 2 December 2026; Scilit confirms online publication on 4 December 2026."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the full Elsevier journal pre-proof PDF, including the index construction, four risk blocks, EU-27 country-year results, validation and illustrative regressions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_preproof_full_text",
+            "url": "https://content.openalex.org/works/W7172260119.pdf",
+            "title": "Measuring Geoeconomic Fragmentation Risk: A Multidimensional Index for the European Union — publisher pre-proof PDF",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_doi_record",
+            "url": "https://doi.org/10.1016/j.iref.2026.106174",
+            "title": "Measuring Geoeconomic Fragmentation Risk: A Multidimensional Index for the European Union — International Review of Economics & Finance",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher pre-proof PDF confirms the exact title, DOI, authors, acceptance date and full text. Scilit confirms online publication on 4 December 2026. The paper explicitly scopes the index to the EU-27 and describes its limitations and validation status."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The paper develops and empirically assesses a transparent EU-27 index of geoeconomic fragmentation risk, combining strategic vulnerability, trade-policy uncertainty, sanctions, tariffs, trade and bilateral FDI."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:09Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "econsec.risk_assessment",
+          "secondary_objects": [
+            "sanctions.package",
+            "trade.tariffs_on_eu",
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "Mário Coutinho dos Santos, Jorge Humberto Mota, João M. Pinto and Victor Mendes",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "evidence",
+          "qualification": "The CGFRI is a constructed composite index with equal weights and one proprietary component; convergent validity remains preliminary. Illustrative growth and investment regressions are not robust to year fixed effects or alternative inference procedures, so the index measures exposure rather than causal economic effects.",
+          "text": "Santos and co-authors construct a country-year index of geoeconomic fragmentation risk for all 27 EU member states using strategic vulnerability, trade-policy uncertainty, sanctions, tariffs, trade and bilateral FDI data.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.1016/j.iref.2026.106174",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:ed9fcda7075abac4:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1086/745137": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "235d48d5",
+      "identity_hash": "454e821cdcdb9510",
+      "reader_title": "US-dollar pricing in European services trade",
+      "reader_what": "The ECB paper finds that the dollar dominates services invoicing, but less than in goods trade.",
+      "reader_why": "It documents how currency choice shapes the external invoicing of European services exporters and their exposure to dollar pricing.",
+      "reader_more": "The authors use granular currency-level data for Portuguese firms’ extra-EU services exports and check the result against macro data for Portugal and six other European countries. Larger firms and firms relying more on foreign-currency inputs are more likely to price exports in a foreign currency. The work is a 2024 ECB working paper, not a 2026 peer-reviewed article; its supplied DOI is incorrect.",
+      "deep_analysis": {
+        "work_kind": "European Central Bank working paper",
+        "research_question": "How do firms choose invoicing currencies in international services trade, and does the US dollar play a dominant vehicle-currency role?",
+        "main_finding": "The authors find that the US dollar is the dominant vehicle currency in services trade, but less prevalent than in goods trade. Firm-level Portuguese export data show that larger firms and firms relying more on foreign-currency inputs are less likely to invoice services in the domestic currency; macro data for six other European countries support the external validity of the pattern.",
+        "method_or_basis": "A granular dataset of extra-EU services exports by Portuguese firms, broken down by invoicing currency, complemented by macro-level data for Portugal and six other European countries.",
+        "qualification": "The identified work is a 2024 ECB working paper, not a 2026 peer-reviewed journal article; the supplied DOI 10.1086/745137 is not verified for it. The paper studies services-trade invoicing and USD vehicle-currency use, not a direct assessment of EU financial-system resilience or sanctions.",
+        "radar_relevance": "The paper provides evidence on the currency structure of European cross-border services trade and the persistence of US-dollar vehicle-currency use, a potential channel of external financial dependence. The record requires manual link correction and a human scope decision.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened https://doi.org/10.1086/745137; the DOI destination was inaccessible and no matching title or author record was returned."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "Searched exact DOI 10.1086/745137; no matching record for this title or these authors surfaced. The actual ECB paper uses DOI 10.2866/507515."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search returned the official ECB Working Paper Series record and CEPR Discussion Paper 19020 with the same title."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The ECB author profile and CEPR record identify João Amador, Joana Garcia, Arnaud Mehl and Martin Schmitz and date the work 23–25 April 2024."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the official ECB Working Paper 2932 full-text PDF and ECB author profile; both match the title, author list and substantive findings."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "matched",
+            "note": "CEPR DP19020, EconStor and RePEc identify the same 2024 working paper; no evidence was found that DOI 10.1086/745137 is the DOI for this work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_ecb_working_paper_pdf",
+            "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2932~3bbd264674.en.pdf",
+            "title": "Dominant currency pricing in international trade of services — ECB Working Paper 2932",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_ecb_author_record",
+            "url": "https://www.ecb.europa.eu/pub/research/authors/profiles/arnaud-mehl.et.html",
+            "title": "ECB author profile and Working Paper 2932 bibliographic record",
+            "evidence_used": true
+          },
+          {
+            "kind": "cepr_discussion_paper_record",
+            "url": "https://cepr.org/publications/dp19020",
+            "title": "CEPR Discussion Paper 19020: Dominant currency pricing in international trade of services",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "A real matching work exists as ECB Working Paper 2932 and CEPR DP19020, dated April 2024, with the same title and four authors. The supplied DOI 10.1086/745137 does not resolve to this work; the correct ECB working-paper DOI is 10.2866/507515. The supplied link cannot be edited in this result, so manual link correction is required."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_REVIEW_LINK_AND_TYPE_MISMATCH",
+        "reason": "The matching 2024 ECB working paper provides relevant evidence on US-dollar dependence in European services trade, but the supplied DOI, date and publication type are wrong; a human must correct the link before admission."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:09Z",
+      "deep_scan_package_id": "worker-a-20261207T083217Z-5745f35a7d9a",
+      "claims": [
+        {
+          "object": "econsec.financial_resilience",
+          "secondary_objects": [
+            "trade.market_access"
+          ],
+          "actor": {
+            "name": "João Amador, Joana Garcia, Arnaud Mehl and Martin Schmitz",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2024-04-23",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "Portugal"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The identified work is a 2024 ECB working paper, not a 2026 peer-reviewed journal article; the supplied DOI 10.1086/745137 is not verified for it. The paper studies services-trade invoicing and USD vehicle-currency use, not a direct assessment of EU financial-system resilience or sanctions.",
+          "text": "Amador and co-authors find that the US dollar remains the dominant vehicle currency in services trade, though its prevalence is lower than in goods trade, using Portuguese firm-level data and a six-country European macro check.",
+          "confidence": "high",
+          "record_key": "link:https://doi.org/10.1086/745137",
+          "merit": 100,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:454e821cdcdb9510:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:83e7094366642e32": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "5ce6c750",
+      "identity_hash": "9847847a754652d9",
+      "reader_title": "Belgium's FDI screening after two years",
+      "reader_what": "A practitioner chapter analyses Belgium's 2023 screening regime and its first two years of implementation.",
+      "reader_why": "It shows how screening translates economic-security risks into national investment review.",
+      "reader_more": "The regime has operated since 1 July 2023. Notifications rose from 68 in the first year to 100 in 2024–25; 89 second-year cases were approved unconditionally, one with mitigating measures, two were withdrawn and eight remained pending. The chapter also details the authority's ability to review non-notified deals and impose remedies. Individual decisions are not public.",
+      "deep_analysis": {
+        "work_kind": "Practitioner-authored country chapter in GCR’s Foreign Direct Investment Regulation Hub",
+        "research_question": "How has Belgium's FDI screening regime operated during its first two years, and what does early practice show about review scope, process, remedies and enforcement?",
+        "main_finding": "Belgium's FDI screening regime is operational and growing: notifications increased from 68 in year one to 100 in year two; in 2024–25, 89 were authorised unconditionally, one with mitigating measures, two were withdrawn and eight remained pending, with no refusals.",
+        "method_or_basis": "The chapter analyses the Belgian FDI Act and the Interfederal Screening Committee's first two annual reports; the official 2024–25 report corroborates the second-year case outcomes.",
+        "qualification": "The chapter is practitioner-authored and individual decisions remain unpublished; the annual reports provide process statistics but limited visibility into substantive screening outcomes.",
+        "radar_relevance": "It shows how national FDI screening translates security concerns about strategic dependencies, supply-chain resilience, critical infrastructure and technology leakage into review criteria and remedies.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS Institute URL did not return the article body through the browser route; its slug identifies the GCR Belgium screening chapter."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is assigned to this GCR Insight country chapter; the publisher identifies it through its Foreign Direct Investment Regulation Hub entry."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "GCR's article page matches the exact title 'Belgium: two years of the new FDI screening regime' and dates it 23 October 2025."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "GCR identifies Vincent Reijns as author and 23 October 2025 as publication date; Lexology reproduces the full article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The GCR publisher page identifies the item as a selected-contributor Insight article; Lexology provides a full-text republication of the same article."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "The official FPS Economy 2024–2025 annual report independently confirms 100 notifications, 89 unconditional approvals, one conditional approval, two withdrawals, eight pending and no refusals."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://globalcompetitionreview.com/hub/foreign-direct-investment-regulation-hub-archived/fifth-edition/article/belgium-two-years-of-the-new-fdi-screening-regime",
+            "title": "Belgium: two years of the new FDI screening regime",
+            "evidence_used": false
+          },
+          {
+            "kind": "full_text_republication",
+            "url": "https://www.lexology.com/library/detail.aspx?g=1c225346-7b25-47a2-a949-760868bee401",
+            "title": "Belgium: two years of the new FDI screening regime",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_annual_report",
+            "url": "https://economie.fgov.be/en/file/7472142/download?token=bfY39dVt",
+            "title": "Screening of Foreign Direct Investment - Annual Report 2024-2025",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_publication_record",
+            "url": "https://economie.fgov.be/en/publication/screening-foreign-direct-0",
+            "title": "Screening of Foreign Direct Investment - Annual Report 2024-2025",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "GCR identifies Vincent Reijns and dates the Insight article to 23 October 2025; Lexology carries the full text, and the FPS Economy's annual report corroborates the key second-year statistics."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The full practitioner chapter directly analyses Belgium's operational FDI screening regime and is grounded in the Interfederal Screening Committee's first two annual reports."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:10Z",
+      "deep_scan_package_id": "worker-b-20261207T083224Z-3a028a92e1a6",
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Interfederal Screening Committee (Belgium)",
+            "class": "member_state"
+          },
+          "mechanism": "screens",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2025-06-30",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Belgium"
+            ]
+          },
+          "kind": "evidence",
+          "text": "Belgium's FDI-screening mechanism received 100 notifications in 2024–25, up from 68 in 2023–24; no investment was refused, and one was authorised with mitigating measures.",
+          "qualification": "The chapter is practitioner-authored and individual decisions remain unpublished; the annual reports provide process statistics but limited visibility into substantive screening outcomes.",
+          "confidence": "high",
+          "record_key": "historical:id:83e7094366642e32",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:9847847a754652d9:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:3cb518406d952852": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "798c70e8",
+      "identity_hash": "345c201855687d84",
+      "reader_title": "EU FDI screening database proposal",
+      "reader_what": "GCR reports a Commission plan for a shared database to support national FDI reviews.",
+      "reader_why": "Shared case information could reduce capacity gaps among smaller national screening authorities.",
+      "reader_more": "The Commission's 2024 proposal envisaged a secure database to support cooperation on foreign investment screening. GCR reported that the head of the Commission's screening unit expected it to help smaller Member States process cases more quickly. That was a forecast about a proposed tool, not an observed improvement in processing speed.",
+      "deep_analysis": {
+        "work_kind": "Specialist news article reporting a Commission official's view on a proposed shared FDI-screening database",
+        "research_question": "How could shared EU-level information infrastructure support national FDI screening?",
+        "main_finding": "GCR reports that the Commission's investment-screening unit head expected a cross-border database to help smaller Member States process cases faster; COM(2024) 23 proposed a secure database for FDI-screening cooperation and national outcomes.",
+        "method_or_basis": "The GCR publisher listing verifies the article's title, date and official's reported view; the Commission's 2024 proposal supplies the substantive primary detail on the planned database.",
+        "qualification": "The article reports an expected administrative benefit; the Commission proposal confirms a database was proposed, but neither source demonstrates that it actually sped up reviews.",
+        "radar_relevance": "It captures a proposed information-sharing tool intended to strengthen EU-wide investment-screening cooperation and support national authorities with less capacity.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL could not be opened; the page title and source slug point to the original GCR news item."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is associated with this GCR news report; the item is identified through its publisher title and publication date."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "GCR's official News listing matches the exact headline and reports a 12 June 2024 publication date."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The GCR listing confirms the article title and date, although it does not expose a byline in the public listing."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The GCR News and foreign-direct-investment topic listings carry the item and summarize the Commission official's database statement."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "The Commission's 24 January 2024 COM(2024) 23 proposal provides the primary legislative basis for the secure shared database."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_news_listing",
+            "url": "https://globalcompetitionreview.com/news?page=46&sort=6",
+            "title": "EU FDI screening database would speed up national reviews, official says",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_legislative_proposal",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024PC0023",
+            "title": "COM(2024) 23 final - Proposal for a Regulation on the screening of foreign investments in the Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "GCR's publisher listing confirms the 12 June 2024 story and its summary; COM(2024) 23 confirms the proposed secure database, but the article's predicted speed gains are not measured."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The GCR item reports a concrete EU FDI-screening tool proposal, and the Commission's legislative proposal independently confirms the secure database provision."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:10Z",
+      "deep_scan_package_id": "worker-b-20261207T083224Z-3a028a92e1a6",
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2024-01-24",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "The Commission's 24 January 2024 proposal envisaged a secure database to support EU cooperation on FDI screening and the sharing of national review outcomes.",
+          "qualification": "The article reports an expected administrative benefit; the Commission proposal confirms a database was proposed, but neither source demonstrates that it actually sped up reviews.",
+          "confidence": "medium",
+          "record_key": "historical:id:3cb518406d952852",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:345c201855687d84:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:252dd5e932ab753a": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "4e6c1a50",
+      "identity_hash": "2b0a02aaa6ad3ac5",
+      "reader_title": "EU proposes a stronger investment-security toolkit",
+      "reader_what": "The Commission paired a revised FDI-screening proposal with a White Paper on selected outbound investments.",
+      "reader_why": "It marks the EU's early move to address inward investment risks and technology leakage abroad.",
+      "reader_more": "On 24 January 2024, the Commission proposed a revised EU framework for inbound foreign-investment screening and published a White Paper on outbound investment. The White Paper began a stepwise fact-finding and risk-assessment process for selected sensitive technologies; it was not itself a binding outbound-investment control regime. The two policy tracks should be tracked separately.",
+      "deep_analysis": {
+        "work_kind": "Specialist news article on the European Commission’s 24 January 2024 economic-security package",
+        "research_question": "What did the Commission’s 24 January 2024 package propose for inward and outbound investment screening?",
+        "main_finding": "The Commission’s 24 January 2024 package paired a proposal to require national FDI-screening mechanisms with a White Paper launching a stepwise review of selected outbound investments.",
+        "method_or_basis": "GCR’s specialist news listing reports the package; the Commission’s COM(2024) 23 proposal and COM(2024) 24 White Paper provide the primary documents.",
+        "qualification": "The GCR item reports proposals and a White Paper; it should not be read as evidence that an EU outbound-investment control regime was already in force.",
+        "radar_relevance": "It documents the EU’s early expansion of its investment-security toolkit from screening foreign capital entering the Union to assessing technology-leakage risks from EU outbound investment.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL could not be opened; the GCR article identity was recovered through the publisher listings."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is assigned to this GCR news report; its bibliographic identity is established through the publisher news archive."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "GCR’s European Parliament organisation listing matches the exact headline and gives the publication date as 24 January 2024."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The GCR listing confirms the title and 24 January 2024 date; no byline is exposed in the public listing."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "GCR’s publisher listings identify the item as news; the Commission’s COM(2024) 23 and COM(2024) 24 documents provide the underlying primary texts."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "The Commission’s 24 January 2024 economic-security package and its official factsheets independently confirm the FDI proposal and outbound-investment White Paper."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_news_listing",
+            "url": "https://globalcompetitionreview.com/organisations/european-parliament?page=4",
+            "title": "EU unveils proposed reforms to FDI screening regime",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_legislative_proposal",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024PC0023",
+            "title": "COM(2024) 23 final - Proposal for a Regulation on the screening of foreign investments in the Union",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_white_paper",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024DC0024",
+            "title": "COM(2024) 24 final - White Paper on Outbound Investments",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_commission_factsheet",
+            "url": "https://ec.europa.eu/commission/presscorner/api/files/attachment/877348/Factsheet%20Economic%20Security%20-%20outbound%20investment.pdf.pdf",
+            "title": "Monitoring and risk assessment of outbound investments",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "GCR's publisher listing confirms the 24 January 2024 story; COM(2024) 23 and COM(2024) 24 independently establish the proposed inbound FDI-screening revision and outbound-investment review process."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The GCR report covers a concrete EU economic-security package, and the Commission's primary proposal and White Paper substantiate its two investment-screening strands."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:11Z",
+      "deep_scan_package_id": "worker-b-20261207T083224Z-3a028a92e1a6",
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2024-01-24",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "On 24 January 2024, the Commission proposed a revised FDI-screening regulation that would require all Member States to maintain a national screening mechanism.",
+          "qualification": "The GCR item reports proposals and a White Paper; it should not be read as evidence that an EU outbound-investment control regime was already in force.",
+          "confidence": "high",
+          "record_key": "historical:id:252dd5e932ab753a",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:2b0a02aaa6ad3ac5:1",
+          "attributes": {}
+        },
+        {
+          "object": "outbound_investment.screening",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2024-01-24",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "text": "The Commission’s White Paper launched a stepwise monitoring and risk-assessment process for selected EU outbound investments in sensitive technologies.",
+          "qualification": "The White Paper invited consultation and proposed a monitoring and risk-assessment process; it did not itself impose binding outbound-investment controls.",
+          "confidence": "high",
+          "record_key": "historical:id:252dd5e932ab753a",
+          "merit": 54,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:2b0a02aaa6ad3ac5:2",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:72b669ea25c812b4": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "fae1e553",
+      "identity_hash": "e471c521d0f26cb9",
+      "reader_title": "Auditors identify gaps in EU FDI screening",
+      "reader_what": "GCR reports the European Court of Auditors’ 2023 assessment of the EU screening framework.",
+      "reader_why": "It shows how uneven national rules can leave gaps in EU-wide protection of strategic assets.",
+      "reader_more": "The ECA's Special Report 27/2023 found that six Member States still lacked screening mechanisms and that national definitions and sector coverage diverged. The cooperation mechanism improved information-sharing but was burdened by low-risk or ineligible cases. GCR's item is a specialist news summary; the audit itself is the primary evidence.",
+      "deep_analysis": {
+        "work_kind": "Specialist news article reporting the European Court of Auditors’ performance audit of EU FDI screening",
+        "research_question": "What weaknesses did the European Court of Auditors identify in the EU’s FDI-screening framework?",
+        "main_finding": "The ECA found the framework improved information-sharing but left major gaps: six Member States lacked screening mechanisms, national scopes diverged, and low-risk or ineligible cases burdened the cooperation mechanism.",
+        "method_or_basis": "GCR’s article reports the ECA’s Special Report 27/2023; the primary audit examines the EU regulation, national screening coverage and the operation of the cooperation mechanism.",
+        "qualification": "This is GCR news coverage of the ECA’s audit, not the audit report itself; the ECA report is the primary evidence and its findings should not be treated as an adopted reform.",
+        "radar_relevance": "It documents early gaps in the EU’s investment-security architecture, including uneven national coverage and limitations in cross-border risk coordination.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "blocked",
+            "note": "The supplied CELIS archive URL did not expose the GCR article body; the original publisher article was recovered separately."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "The GCR news article has no DOI; its identity is established by the original publisher page and byline."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "GCR’s article page matches the exact title and gives 11 December 2023 as the publication date."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The GCR publisher page names Charles McConnell and dates the article 11 December 2023."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "The GCR article page confirms the publisher and lead; the ECA’s Special Report 27/2023 is available in full from the audit institution."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "The ECA report and its 6 December 2023 press release independently confirm the audit findings described in the GCR story."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://globalcompetitionreview.com/gcr-fic/article/eu-must-address-fdi-screening-weaknesses-blocs-top-auditor-says",
+            "title": "EU must address FDI screening weaknesses, bloc’s top auditor says",
+            "evidence_used": false
+          },
+          {
+            "kind": "official_performance_audit",
+            "url": "https://www.eca.europa.eu/ECAHTML/SR-2023-27/en/body.html",
+            "title": "Special Report 27/2023: Screening foreign direct investments in the EU",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_audit_press_release",
+            "url": "https://www.eca.europa.eu/en/news/NEWS-SR-2023-27",
+            "title": "Foreign direct investment screening in the EU: time to address weaknesses",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "GCR identifies Charles McConnell's 11 December 2023 report; the ECA's Special Report 27/2023 independently confirms the blind spots, uneven national coverage and low-risk case burden described in the story."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_POLICY_DEVELOPMENT",
+        "reason": "The GCR report is a specialist account of a completed European Court of Auditors performance audit, whose full report substantiates the findings."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-07T10:13:11Z",
+      "deep_scan_package_id": "worker-b-20261207T083224Z-3a028a92e1a6",
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Court of Auditors",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2023-12-06",
+          "status_date_precision": "day",
+          "deadline": null,
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "text": "The ECA found that uneven national screening coverage and inconsistent scope left blind spots in the EU FDI-screening framework, while low-risk or ineligible notifications burdened the cooperation mechanism.",
+          "qualification": "This is GCR news coverage of the ECA’s audit, not the audit report itself; the ECA report is the primary evidence and its findings should not be treated as an adopted reform.",
+          "confidence": "high",
+          "record_key": "historical:id:72b669ea25c812b4",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:e471c521d0f26cb9:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
     }
   },
   "claims_profile": "radar-claims-v1",
-  "claims_updated_at": "2026-12-06T08:44:20Z"
+  "claims_updated_at": "2026-12-07T10:13:11Z"
 }
