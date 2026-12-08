@@ -1,0 +1,131 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261208T120402Z-117b6c32abe6",
+  "results": [
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3MzbUxMXzRqQVltM3gwMUg3c2JuOEhXU1V6djBCTHFuNHZaQ3dNMDBlb01vR2dLZVhmQmpXZnM5OFJmUGt2ZTVWalpoRlBCMnVQc0JIdzl5WER1SFRQWTFBMHdKNkFMWFR3SnNadHJTMmRGdkhDUlN1enJrNkhoYzNmMXZFWTZaU1VWRGtrbmFVMnlIUzBoUFBxemE3UTJfdXczNXIyS2lhRk1RLWltRXNsaXc?oc=5",
+      "source_hash": "5282ff4e",
+      "identity_hash": "8454cafe1eb8228e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "substantive_primary_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS URL is a feed wrapper and did not return substantive Bloomberg article text."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "This Bloomberg news article has no DOI; DOI-based bibliographic recovery is not applicable."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the Bloomberg article and confirmed its headline, publication date, authors and opening report."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "A title-and-author search confirmed Henrique Almeida and Eamon Akil Farhat as authors and 2 December 2026 as the publication date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "The Bloomberg article page itself is inaccessible in the web reader; the official EDP transcript and presentation are corroborating primary evidence, not a substitute for the Bloomberg article."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "success",
+            "note": "Broader searches located the Bloomberg-attributed syndication record and EDP’s official investor materials, which corroborate the reported European renewables pipeline and grid/permitting constraints."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_record",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-02/edp-eyes-european-growth-but-warns-about-grid-bottleneck-threat",
+            "title": "EDP Eyes European Growth But Warns About Grid Bottleneck Threat — Bloomberg",
+            "evidence_used": false
+          },
+          {
+            "kind": "news_syndication_identity_record",
+            "url": "https://headstart.news/articles/ee1730a32f8870ec7a4bbe6741cddc5e",
+            "title": "EDP Eyes European Growth But Warns About Grid Bottleneck Threat — Bloomberg-attributed excerpt",
+            "evidence_used": false
+          },
+          {
+            "kind": "issuer_primary_transcript",
+            "url": "https://edp.com/sites/default/files/document/2026-11/EDP_9M26_Transcript.pdf",
+            "title": "EDP 9M26 Results Conference Call transcript, 6 November 2026",
+            "evidence_used": true
+          },
+          {
+            "kind": "issuer_primary_investor_presentation",
+            "url": "https://www.edp.com/sites/default/files/document/2026-11/EDP_InvestorPresentation_November2026.pdf",
+            "title": "EDP Investors Presentation, November 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The supplied Google News feed did not expose the article body. A Bloomberg-attributed syndication record confirms the exact title, byline and date and links to the original Bloomberg article, which is inaccessible in the web reader. The underlying development is corroborated by EDP’s official 9M26 transcript (0.5 GW of European contracts secured, 1 GW under negotiation, 15 GW pipeline, and permitting/grid-connection constraints) and its November 2026 investor presentation."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_CORPORATE_INVESTMENT_DEVELOPMENT",
+        "reason": "Bloomberg reports EDP’s current European renewables expansion strategy, and EDP’s official 9M26 materials confirm new European contracts, a substantial pipeline and constraints from permitting and grid connections. This is a concrete investment-development signal with implications for European electricity supply and the energy transition."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Henrique Almeida; Eamon Akil Farhat"
+        },
+        "unset": [],
+        "reason": "The Bloomberg-attributed syndication record identifies Henrique Almeida and Eamon Akil Farhat as the authors; the scanner omitted the byline."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "EDP expands European renewables amid grid bottlenecks",
+      "reader_what": "EDP reports 0.5 GW of new European renewable contracts, 1 GW under negotiation and a 15 GW pipeline.",
+      "reader_why": "The pipeline could add renewable supply, but delivery depends on grid access and permitting.",
+      "reader_more": "Bloomberg reports that EDP plans to expand its renewable-energy business across Europe to meet rising electricity demand. EDP’s 9M26 call confirms 0.5 GW of new European contracts over 15 months, 1 GW under negotiation and a 15 GW pipeline. The company also identifies permitting and secured grid connections as constraints; pipeline figures are not completed capacity.",
+      "deep_analysis": {
+        "work_kind": "Current corporate investment and energy-infrastructure development signal",
+        "research_question": "How is EDP scaling its European renewables portfolio, and what grid and permitting constraints may slow delivery?",
+        "main_finding": "EDP’s 9M26 results call says it secured around 0.5 GW of new European renewable contracts over the previous 15 months, has around 1 GW under negotiation and a 15 GW pipeline across core European growth markets; it identifies permitting and grid access as constraints on development.",
+        "method_or_basis": "Bloomberg interview reporting on EDP’s European strategy, corroborated by the company’s official 9M26 results transcript and November 2026 investor presentation, which disclose the pipeline, investment plan and delivery constraints.",
+        "qualification": "The 0.5 GW figure is contracts secured over 15 months; 1 GW is under negotiation and 15 GW is a pipeline, not completed capacity. Grid and permitting constraints are company assessments, not a system-wide measurement.",
+        "radar_relevance": "The signal concerns corporate investment in European renewable generation and the grid-connection and permitting bottlenecks that may constrain capacity delivery and electricity supply as demand grows.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [
+            "energy.grid"
+          ],
+          "actor": {
+            "name": "EDP SA",
+            "class": "company"
+          },
+          "mechanism": "invests",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-11-06",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The 0.5 GW figure is contracts secured over 15 months; 1 GW is under negotiation and 15 GW is a pipeline, not completed capacity. Grid and permitting constraints are company assessments, not a system-wide measurement.",
+          "text": "EDP’s November 2026 results disclosure reports 0.5 GW of new European renewable contracts secured over 15 months, 1 GW under negotiation and a 15 GW pipeline, while identifying permitting and grid access as delivery constraints.",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}

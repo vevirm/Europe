@@ -1,0 +1,1347 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261208T120357Z-8b8a10d80034",
+  "results": [
+    {
+      "record_key": "link:https://doi.org/10.1177/30497531261508109",
+      "source_hash": "155ea6bc",
+      "identity_hash": "a339726a2033c966",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened https://doi.org/10.1177/30497531261508109 and the supplied SAGE reader URL; the SAGE page returned HTTP 403 and no article body was available."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "Searched the exact DOI 10.1177/30497531261508109 and attempted the DOI resolver; no matching DOI metadata record was surfaced and the resolver did not provide a usable record."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "failed",
+            "note": "Searched the exact quoted title “SME competitiveness in Europe: What can be done?”; no matching publication record appeared."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "failed",
+            "note": "Searched the title with Giovanni Zazzerini and 2026; results identified unrelated INSME event material and the author’s profile, not the claimed article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Searched SAGE and the purported journal “Dialogues in Entrepreneurship and Innovation”; no matching article or issue listing was found, and the SAGE article route remained inaccessible."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "Searched distinctive title fragments, the DOI suffix, author plus journal name, and broader publisher/repository routes; no independent matching article record or legitimate author copy was located."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Completed the six-step recovery ladder. The supplied SAGE page returned 403; DOI, exact-title, author/year, publisher/journal, and broader identity searches produced no matching record. An INSME event page mentioning Giovanni Zazzerini is unrelated and does not substantiate this work."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "A",
+        "reason_code": "UNVERIFIABLE_IDENTITY",
+        "reason": "The claimed article could not be substantiated: the supplied publisher page was inaccessible and the DOI, exact title, author/year, journal, and broader identity searches yielded no matching publication or legitimate repository copy."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No possible duplicate was supplied or identified."
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.47743/saeb-2026-0042",
+      "source_hash": "34f5b5bb",
+      "identity_hash": "880f04f77ae5f17a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Retrieved the journal article landing-page text at https://saeb.feaa.uaic.ro/index.php/saeb/article/view/4185; it contains the article title, author list, a substantive abstract with methods/results, and references."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "Attempted https://doi.org/10.47743/saeb-2026-0042; the resolver did not return a readable bibliographic record in the web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The article landing page at the journal domain displays the exact title “Energy Poverty and Socioeconomic Risk as Determinants of Youth Labour Market Exclusion in the European Union”."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "journal_article_landing_page",
+            "url": "https://saeb.feaa.uaic.ro/index.php/saeb/article/view/4185",
+            "title": "Energy Poverty and Socioeconomic Risk as Determinants of Youth Labour Market Exclusion in the European Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The journal-hosted page supplies a matching title, author list and a substantive abstract. The abstract describes a 27-country EU panel for 2009–2024 and reports the variables, fixed-effects method and main results. Bibliographic identity is verified from the journal page; the DOI resolver did not yield an independent record."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE_SOCIOECONOMIC_STUDY",
+        "reason": "The work is a socioeconomic study of energy poverty and youth labour-market exclusion. Its energy variables are not used to analyse strategic energy supply, external dependencies, critical infrastructure, industrial capacity or the EU economic-security toolbox; economic security is not the central subject."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Puiu-Lucian Georgescu; Anca Antohi; Maria Bărbuță-Mișu; Gabriela Zlati"
+        },
+        "unset": [],
+        "reason": "The journal-hosted article page spells out the first author’s full name as Puiu-Lucian Georgescu; the scanner abbreviated it as L. Georgescu."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "Energy poverty and youth labour-market exclusion",
+      "reader_what": "A fixed-effects panel study links energy-related risks to NEET rates across 27 EU Member States from 2009 to 2024.",
+      "reader_why": "",
+      "reader_more": "The study uses country-level panel data and the NEET rate to examine youth labour-market exclusion. Its abstract reports that higher household energy consumption is associated with higher NEET rates, while higher primary energy consumption per capita is associated with lower exclusion. The work is about socioeconomic risk and energy poverty, not strategic energy supply or economic-security exposure.",
+      "deep_analysis": {
+        "work_kind": "Empirical socioeconomic panel study",
+        "research_question": "How are energy poverty and socioeconomic risks associated with youth labour-market exclusion across EU Member States?",
+        "main_finding": "The abstract reports that higher household energy consumption is associated with higher NEET rates, while higher primary energy consumption per capita is associated with lower youth exclusion; long-term unemployment increases exclusion and economic development mitigates it.",
+        "method_or_basis": "Fixed-effects panel regression across 27 EU Member States for 2009–2024, using NEET rates and three energy-related indicators: primary energy consumption per capita, household final energy consumption per capita, and the share unable to keep homes adequately warm.",
+        "qualification": "The reported relationships are panel associations. The study does not analyse strategic energy imports, supply concentration, critical infrastructure, industrial exposure or EU economic-security instruments; the energy variables are socioeconomic risk measures.",
+        "radar_relevance": "The paper is relevant to social policy and energy poverty, but the energy-security language in its abstract does not make strategic energy security or European economic security its substantive object.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf",
+      "source_hash": "c9b571ad",
+      "identity_hash": "f9eca4d6f51f9cae",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the official Council document https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf; the PDF identifies document 16578/26, dated 7 December 2026, and contains the full Presidency note and compromise summary."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_council_document",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf",
+            "title": "Emissions Trading System (ETS) review – General approach",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official Council PDF verifies the document number, issuing body, date, subject and full text. It explicitly says the Presidency compromise is to be agreed by Council with a view to reaching a general approach."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_LEGISLATIVE_DEVELOPMENT",
+        "reason": "The Council Presidency’s 7 December compromise is a live legislative negotiating development on the EU ETS, with direct implications for industrial decarbonisation costs, carbon-leakage protection and energy security."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Emissions Trading System (ETS) review: Directive amending Directive 2003/87/EC and Decision (EU) 2015/1814 as regards driving competitiveness and cost-effective decarbonisation; and Regulation amending Regulations (EU) 2015/757 and (EU) 2023/1805 – General approach"
+        },
+        "unset": [],
+        "reason": "The official Council PDF gives the full subject line on page 1; the scanner title was a paraphrase rather than the document title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "Council Presidency advances an ETS compromise",
+      "reader_what": "The 7 December note sets out revised ETS rules on free allocation, industrial support and residual carbon-leakage safeguards.",
+      "reader_why": "ETS design affects industrial costs, carbon-leakage exposure, decarbonisation investment and energy security.",
+      "reader_more": "The Presidency text adds allowances for free allocation and introduces a residual carbon-leakage adjustment reserve for sectors covered by CBAM. It also changes support for maritime decarbonisation and municipal-waste incineration. The note records a negotiating compromise ahead of the 11 December Environment Council; it is not a final agreement.",
+      "deep_analysis": {
+        "work_kind": "Official Council negotiating note / current legislative development",
+        "research_question": "How should the Commission’s EU ETS review proposals be adjusted to balance decarbonisation, industrial competitiveness and carbon-leakage protection?",
+        "main_finding": "The Presidency’s third compromise text adds 75 million allowances to address free-allocation pressures and introduces a residual carbon-leakage adjustment reserve, alongside targeted changes for maritime, aviation and municipal waste incineration.",
+        "method_or_basis": "Official General Secretariat note summarising the Presidency’s compromise texts, Member State discussions and proposed adjustments to the Commission’s ETS review proposals.",
+        "qualification": "This is a Council Presidency compromise under negotiation, not a final Council or legislative agreement; its competitiveness and energy-security benefits are stated objectives, not measured outcomes.",
+        "radar_relevance": "This is a live EU policy development in the economic-security toolbox: ETS design influences industrial competitiveness, carbon leakage, investment in decarbonisation and the stated objective of reducing fossil-fuel dependency.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "mixed",
+          "status": "in_negotiation",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a Council Presidency compromise under negotiation, not a final Council or legislative agreement; its competitiveness and energy-security benefits are stated objectives, not measured outcomes.",
+          "text": "The Council Presidency’s 7 December 2026 ETS compromise proposes changes to free allocation and carbon-leakage support as part of negotiations on the EU ETS review.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers/#note-33",
+      "source_hash": "a4f5cfcf",
+      "identity_hash": "e23e47f4bb09f977",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains matching first-party text retrieved from https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers/; the text identifies the item as Zeitgeist Briefing #111 and includes its analysis, calculations and source references."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers/",
+            "title": "Europe’s price floor could rescue China’s weakest carmakers — Zeitgeist Briefing #111",
+            "evidence_used": true
+          },
+          {
+            "kind": "eu_commission_primary",
+            "url": "https://policy.trade.ec.europa.eu/news/commission-accepts-price-undertaking-chinese-electric-car-producer-2026-02-10_en",
+            "title": "Commission accepts price undertaking from Chinese electric car producer",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The first-party Global Trade Alert text in the package is substantive and matches the report title and series; its discussion of minimum-price undertakings is corroborated by the Commission’s own 10 February 2026 notice on the Volkswagen (Anhui)/CUPRA Tavascan undertaking."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_GEoeconomic_TRADE_DEFENCE_ANALYSIS",
+        "reason": "The briefing directly analyses EU trade-defence instruments affecting China-built vehicles and the distribution of rents between European producers and Chinese exporters."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "EU car trade measures and rent transfers",
+      "reader_what": "The briefing argues that minimum-price floors and quotas can raise Chinese exporters’ margins without building European production capability.",
+      "reader_why": "Trade-defence design can protect European producers, but poorly calibrated floors may mainly raise exporters’ margins.",
+      "reader_more": "The Global Trade Alert briefing analyses EU price undertakings and hybrid-import quotas for China-built vehicles. It argues that some minimum-price designs can transfer tariff rents to exporters rather than strengthen European production. The rent-transfer calculations are scenarios, not measured outcomes; the Commission separately confirms that a specific Volkswagen (Anhui) undertaking includes a minimum price, volume limit and EU investment commitments.",
+      "deep_analysis": {
+        "work_kind": "Independent trade-policy analysis / research briefing",
+        "research_question": "Do EU minimum-price undertakings and hybrid-import safeguards protect European vehicle producers, or can their design transfer rents to Chinese exporters?",
+        "main_finding": "The briefing argues that price-floor and quota design can preserve market access for Chinese producers and transfer some of the tariff rent to exporters without necessarily building European production capability.",
+        "method_or_basis": "The first-party briefing combines trade-policy analysis with calculations of import prices, price undertakings, tariff-equivalent margins and exporter profitability, and references the Commission’s vehicle trade-defence measures.",
+        "qualification": "The briefing’s rent-transfer estimates are author calculations and depend on assumptions about import volumes and price undertakings; they are not observed realised effects.",
+        "radar_relevance": "It examines a direct geoeconomic instrument—EU trade defence against China-built vehicles—and the effect of instrument design on European industrial capacity and market access.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade_defence.safeguard",
+          "secondary_objects": [
+            "trade_defence.anti_subsidy"
+          ],
+          "actor": {
+            "name": "Global Trade Alert",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The briefing’s rent-transfer estimates are author calculations and depend on assumptions about import volumes and price undertakings; they are not observed realised effects.",
+          "text": "Global Trade Alert’s December 2026 briefing argues that EU minimum-price undertakings and vehicle import safeguards can transfer rents to Chinese exporters without necessarily expanding European production capacity.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.businesseurope.eu/publications/businesseurope-reaction-to-the-publication-of-the-new-merger-guidelines/",
+      "source_hash": "22353df9",
+      "identity_hash": "d9ac2c76048e61d6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package’s retrieved BusinessEurope statement at https://www.businesseurope.eu/publications/businesseurope-reaction-to-the-publication-of-the-new-merger-guidelines/ matches the title and contains the organisation’s reaction to the European Commission’s new Merger Guidelines."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "organisation_statement",
+            "url": "https://www.businesseurope.eu/publications/businesseurope-reaction-to-the-publication-of-the-new-merger-guidelines/",
+            "title": "BusinessEurope reaction to the publication of the new Merger Guidelines",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The matching BusinessEurope statement is a first-party public reaction. It expresses the association’s position on merger control and competitiveness; it is not an evidence-led study or a substantive report on economic-security risks or policy outcomes."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_ADVOCACY_NOT_EVIDENCE_PRODUCT",
+        "reason": "This is a business-association reaction to new merger guidelines, not a completed evidence-led research product or a substantive economic-security development. Its competition-policy subject is not enough to qualify."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "BusinessEurope reacts to new merger guidelines",
+      "reader_what": "BusinessEurope welcomes the Commission’s new merger guidelines and calls for a more flexible, forward-looking merger assessment.",
+      "reader_why": "",
+      "reader_more": "The page is an organisational reaction to the European Commission’s merger-guidelines publication. It communicates BusinessEurope’s policy preferences rather than presenting independent research, empirical findings or an assessment of economic-security effects.",
+      "deep_analysis": {
+        "work_kind": "Business-association advocacy statement",
+        "research_question": "",
+        "main_finding": "BusinessEurope welcomes the Commission’s new Merger Guidelines and argues for a more flexible, forward-looking approach to merger assessment.",
+        "method_or_basis": "Public statement by a business association; no independent empirical method or evidence-led analysis is presented.",
+        "qualification": "The document is a stakeholder position, not an independent analysis of policy effects or an evidence-led economic-security report.",
+        "radar_relevance": "Although it concerns EU competition policy and industrial competitiveness, the work is advocacy rather than substantive evidence about economic-security risks, dependencies or policy effectiveness.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1pzVldGVXNlLV9QeGctZXdxSzNvc0Z1eUlCbW44YjZmQUVXdkRWM21ZSjVRTmVST245MDk1SUNRNXZtNzBxYllrb0k1YkhBWEozdmFNZzZpaHItNlNpTnAyQUI5Vm5sUlZDanBORXBWekdadS1acGREWldWOTBXQnJpbjFrMXROWnc2eEFobllkMHd5elNvVGlfYzJydndL?oc=5",
+      "source_hash": "f036ab95",
+      "identity_hash": "2fdc991013062de7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied Google News RSS URL was a feed wrapper and did not expose substantive article text; the report was recovered through its POLITICO-attributed syndication page."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Searched the exact headline and located the POLITICO-originated report, with the original title and publication date."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Searched the headline with POLITICO, EU, critical minerals and 2026; the matching POLITICO story was independently surfaced and identified as original reporting."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened the Ayde syndication record, which names POLITICO Europe as publisher and links to the original POLITICO article; the story says it is based on a draft of the upcoming Circular Economy Act obtained by POLITICO."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "original_news_reporting_summary",
+            "url": "https://ayde.com/noticias/2068339-eu-to-slash-exports-on-critical-minerals-scrap-metal-in-bid-to-tackle-chinese-dependence",
+            "title": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence — POLITICO Europe summary",
+            "evidence_used": true
+          },
+          {
+            "kind": "original_publisher_link_identity_only",
+            "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "title": "Original POLITICO Europe report",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The supplied Google News URL was a feed wrapper. The matching Ayde News syndication page explicitly identifies POLITICO Europe as publisher, gives the original publication time, reproduces the core report and links to the original POLITICO article. The report states that it is based on a Commission draft obtained by POLITICO."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_POLICY_PROPOSAL",
+        "reason": "POLITICO reports a concrete draft Circular Economy Act measure to restrict exports of scrap and waste containing specified critical raw materials, aimed at retaining secondary materials for EU industry. It is a current proposed policy development, not an adopted measure."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "POLITICO Europe",
+          "date": "2026-12-04"
+        },
+        "unset": [],
+        "reason": "The syndication record identifies POLITICO Europe as the original publisher and gives the original publication date as 4 December 2026; the Google News feed URL is only a discovery wrapper."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "EU considers restricting exports of critical-material waste",
+      "reader_what": "POLITICO reports that a draft Circular Economy Act would let the Commission restrict exports of scrap and critical-material-rich waste.",
+      "reader_why": "Retaining secondary raw materials could improve domestic feedstock availability for EU industry.",
+      "reader_more": "The report says the Commission is preparing a proposal to restrict exports of scrap metal and waste containing specified critical raw materials. The stated aim is to retain valuable secondary materials for European industry and reduce reliance on Chinese supplies. This is a draft-policy signal, not an adopted export ban.",
+      "deep_analysis": {
+        "work_kind": "Current policy proposal reported from a draft legislative initiative",
+        "research_question": "Will the upcoming Circular Economy Act include export restrictions on scrap and waste containing selected critical raw materials?",
+        "main_finding": "POLITICO reports that a draft of the Circular Economy Act would allow the Commission to restrict exports of scrap metal and waste containing specified critical raw materials to retain material for EU industry.",
+        "method_or_basis": "Original POLITICO reporting based on a draft of the upcoming Circular Economy Act obtained by the newsroom; the recovered syndication record identifies POLITICO as the original publisher and links to the source article.",
+        "qualification": "The article reports on a draft and an expected Commission proposal, not an adopted export restriction; the final scope and design may change before publication.",
+        "radar_relevance": "The proposed measure concerns EU control over secondary critical-material feedstock and the availability of inputs for European industrial value chains.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "materials.export_restriction",
+          "secondary_objects": [
+            "materials.critical_raw"
+          ],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The article reports on a draft and an expected Commission proposal, not an adopted export restriction; the final scope and design may change before publication.",
+          "text": "A draft of the EU Circular Economy Act reported by POLITICO would empower the Commission to restrict exports of scrap and waste containing specified critical raw materials.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=98b90063-ee3e-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "8549e45c",
+      "identity_hash": "4321dbde6b6d8e4a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package contains the matching official Council document PDF, and the Austrian Parliament’s EU-document register independently identifies Council document 16728/26, its title, France as the source, and the 1 December 2026 date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_council_document",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-16728-2026-INIT/en/pdf",
+            "title": "AOB for the meeting of the Competitiveness Council of 3 December 2026: Advocating for stronger REACH enforcement in the context of the proposed REACH restriction on PFAS — Information from France",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document_registry",
+            "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/107315",
+            "title": "Austrian Parliament register for Council document 16728/26",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The official Council note and the Austrian Parliament’s document register verify the title, issuing body, document number, date and that the paper is information from France for the 3 December 2026 Competitiveness Council."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_MEMBER_STATE_POLICY_PROPOSAL",
+        "reason": "France’s formal Council note asks the Commission to propose an EU initiative strengthening REACH enforcement, including controls on imported products and closer coordination among customs, market-surveillance and national authorities. This is a current policy proposal, not adopted EU policy."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "Council of the European Union"
+        },
+        "unset": [],
+        "reason": "The document itself is issued as a Council note from the General Secretariat to the Council; the Publications Office is the document-distribution service, not the issuing body."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "France calls for stronger REACH enforcement",
+      "reader_what": "France asks the Commission to propose an EU initiative strengthening REACH enforcement, including controls on imported products.",
+      "reader_why": "Stronger enforcement could improve fair competition in strategic EU value chains, but the request is not yet EU policy.",
+      "reader_more": "The Council note is information from France for the 3 December 2026 Competitiveness Council. It calls for a dedicated Commission initiative, better coordination between customs and market-surveillance authorities, and stronger national enforcement of REACH obligations. The note links enforcement to a level playing field for EU producers and imported products; it does not itself change the law.",
+      "deep_analysis": {
+        "work_kind": "Official Member State policy request / Council note",
+        "research_question": "How should the EU strengthen enforcement of REACH requirements in the context of the proposed PFAS restriction?",
+        "main_finding": "France asks the Commission to propose a dedicated initiative to strengthen REACH enforcement, improve customs and market-surveillance coordination, and ensure imported products comply with EU chemical rules.",
+        "method_or_basis": "Official information note from France circulated by the Council General Secretariat for the Competitiveness Council; the note sets out the Member State’s policy request and rationale.",
+        "qualification": "This is a French Member State request recorded in a Council note, not an adopted Commission initiative or a new PFAS restriction; the proposed enforcement measures remain subject to EU decision-making.",
+        "radar_relevance": "The proposal concerns enforcement of EU rules affecting imports and the level playing field for strategic value chains, including sectors relevant to European sovereignty, defence and decarbonisation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.toolbox_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "France",
+            "class": "member_state"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-02",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "France"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "This is a French Member State request recorded in a Council note, not an adopted Commission initiative or a new PFAS restriction; the proposed enforcement measures remain subject to EU decision-making.",
+          "text": "France’s 1 December 2026 Council note asks the Commission to propose an EU-wide initiative strengthening REACH enforcement and coordination over imported products.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:842377e3101a1cf8",
+      "source_hash": "9f2bd7f1",
+      "identity_hash": "c51301800bbc49b4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the full 28-page policy paper PDF at https://institutdelors.eu/content/uploads/2025/04/challengesprospectstransatlanticfreetradearea-5.pdf; the cover page identifies Policy Paper 99, October 2013, author Bertrand de Largentaye, and the full analysis of the proposed EU–US free-trade area."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://institutdelors.eu/content/uploads/2025/04/challengesprospectstransatlanticfreetradearea-5.pdf",
+            "title": "Challenges and Prospects of a Transatlantic Free Trade Area — Policy Paper 99",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The full Institut Jacques Delors PDF verifies the title, author, date and publication series. It examines the 2013 EU–US negotiations, regulatory barriers, trade, investment, energy and public procurement."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_GEoeconomic_PARTNERSHIP_ANALYSIS",
+        "reason": "The policy paper analyses a major proposed EU–US trade and investment partnership, including market access, cross-border investment, regulatory convergence and strategic bargaining. This is historical evidence on a direct geoeconomic partnership."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Bertrand de Largentaye",
+          "date": "2013-10"
+        },
+        "unset": [],
+        "reason": "The PDF and publisher record date Policy Paper 99 to October 2013; the scanner date of 2026-05-10 is incorrect."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "The 2013 EU–US transatlantic trade proposal",
+      "reader_what": "The paper assesses TTIP negotiations, focusing on regulatory barriers, market access, cross-border investment and strategic partnership.",
+      "reader_why": "It documents how the EU–US partnership was framed around market access, regulation and investment at the time.",
+      "reader_more": "The October 2013 paper reviews the proposed Transatlantic Trade and Investment Partnership and the negotiations launched that year. It highlights regulatory non-tariff barriers, investment rules, public procurement, energy access and sectoral differences. It is useful historical context on EU–US economic partnership, not evidence that the agreement was concluded.",
+      "deep_analysis": {
+        "work_kind": "Policy paper on a proposed transatlantic trade and investment agreement",
+        "research_question": "What were the aims, obstacles and possible effects of the proposed EU–US free-trade area under negotiation in 2013?",
+        "main_finding": "The paper identifies regulatory non-tariff barriers as the central negotiating issue and assesses how market access, investment rules, public procurement and regulatory convergence could shape the partnership.",
+        "method_or_basis": "Policy analysis of the negotiating mandate, EU–US trade and investment data, sectoral regulatory differences and possible scenarios for the agreement.",
+        "qualification": "The paper assesses EU–US negotiations as they stood in October 2013; it does not document a concluded agreement or realised effects.",
+        "radar_relevance": "The work addresses a direct geoeconomic partnership between the EU and a major external economy, including trade, investment exposure, regulatory standards and access to energy and public procurement markets.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [
+            "trade.market_access"
+          ],
+          "actor": {
+            "name": "Jacques Delors Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2013-10",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "United States"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper assesses EU–US negotiations as they stood in October 2013; it does not document a concluded agreement or realised effects.",
+          "text": "The October 2013 policy paper assesses the proposed EU–US Transatlantic Trade and Investment Partnership, focusing on market access, regulatory convergence and cross-border investment.",
+          "confidence": "high",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:2af9748319a54aeb",
+      "source_hash": "34a26de4",
+      "identity_hash": "579c53c1f4fc413c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the full 22-page Egmont Paper 124 PDF at https://egmontinstitute.be/app/uploads/2023/09/Victor-De-Decker_Paper_124_vFinal.pdf; the cover identifies Victor De Decker and September 2023, and the full paper analyses Belgium’s economic-security challenges, toolkit and EU role."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://egmontinstitute.be/app/uploads/2023/09/Victor-De-Decker_Paper_124_vFinal.pdf",
+            "title": "Charting Belgium’s Economic Security – a complex country in a complex world",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The full Egmont PDF verifies the title, author, series and September 2023 publication. It covers China, industrial policy, energy, minerals, supply-chain shocks, critical technologies and the division of economic-security competences in Belgium."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_NATIONAL_ECONSEC_REPORT",
+        "reason": "This is a substantive country-level economic-security assessment covering dependencies, coercion, industrial policy, critical minerals, supply-chain shocks and Belgium’s role in the EU economic-security architecture."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Victor De Decker",
+          "date": "2023-09-28"
+        },
+        "unset": [],
+        "reason": "The PDF cover identifies Victor De Decker and September 2023; the Egmont publication page dates the paper 28 September 2023, rather than the scanner’s 2026-04-29."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "Belgium’s economic-security position and toolkit",
+      "reader_what": "The Egmont paper maps Belgium’s exposure to China, energy and mineral dependencies, supply-chain shocks and EU economic-security instruments.",
+      "reader_why": "Belgium’s federal structure affects how national authorities can implement EU-level economic-security tools.",
+      "reader_more": "The paper defines economic security, surveys Belgium’s main external vulnerabilities and maps the EU toolkit across promote, protect and partner measures. It highlights dependencies on Chinese minerals and pharmaceutical inputs, foreign ownership of logistics infrastructure, energy imports and semiconductor supply chains. It also explains how Belgium’s divided federal and regional competences complicate implementation.",
+      "deep_analysis": {
+        "work_kind": "Country-level economic-security policy report",
+        "research_question": "What are Belgium’s principal economic-security challenges, which EU and national tools address them, and how can Belgium contribute to the European architecture?",
+        "main_finding": "The paper identifies vulnerabilities in Chinese supply chains, energy imports, critical minerals, logistics infrastructure and emerging technologies, and argues that Belgium’s federal division of competences complicates implementation of the EU economic-security toolkit.",
+        "method_or_basis": "A structured policy assessment drawing on national strategy, EU instruments, supply-chain and sector data, and input from an informal working group of public officials, diplomats, private-sector representatives and academic experts.",
+        "qualification": "The paper maps Belgium’s position and policy toolkit as of September 2023; it is an analytical assessment and does not measure the later effectiveness of the instruments it discusses.",
+        "radar_relevance": "It is directly about European economic security, combining national dependencies and exposure with EU-level instruments, member-state implementation and coordination.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.strategy",
+          "secondary_objects": [
+            "econsec.toolbox_coordination"
+          ],
+          "actor": {
+            "name": "Belgium",
+            "class": "member_state"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2023-09-28",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Belgium"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper maps Belgium’s position and policy toolkit as of September 2023; it is an analytical assessment and does not measure the later effectiveness of the instruments it discusses.",
+          "text": "The September 2023 Egmont paper maps Belgium’s economic-security vulnerabilities and explains how federal and regional competences shape its role in the EU economic-security architecture.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:776cca152f31d368",
+      "source_hash": "c6f3f011",
+      "identity_hash": "95e8ed4259fafa13",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The package includes the matching full-text article PDF for “Running in Circles: How Europe’s Quest for Autonomy Creates New Dependencies”; the IAI article page and journal metadata independently confirm the title, author and 2026 publication."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7141147485.pdf",
+            "title": "Running in Circles: How Europe’s Quest for Autonomy Creates New Dependencies",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_article_page",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/00396338.2026.2647641",
+            "title": "Running in Circles: How Europe’s Quest for Autonomy Creates New Dependencies",
+            "evidence_used": true
+          },
+          {
+            "kind": "author_institution_record",
+            "url": "https://www.iai.it/en/publications/c09/running-circles-how-europes-quest-autonomy-creates-new-dependencies",
+            "title": "Istituto Affari Internazionali article record",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The OpenAlex cached PDF matches the full journal article. The Taylor & Francis publisher record and IAI author-institution page independently confirm Riccardo Alcaro, the journal Survival, volume 68 issue 2, pages 85–116, and online publication on 27 March 2026."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_STRATEGIC_AUTONOMY_ANALYSIS",
+        "reason": "The article directly analyses EU open strategic autonomy, de-risking and the new dependencies that can arise from efforts to reduce external vulnerabilities."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Riccardo Alcaro",
+          "date": "2026-03-27"
+        },
+        "unset": [],
+        "reason": "The journal publication record identifies Riccardo Alcaro and the online publication date of 27 March 2026; the scanner date 2026-03-04 is incorrect."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "Europe’s pursuit of autonomy can create new dependencies",
+      "reader_what": "Alcaro argues that EU autonomy policies can reduce some vulnerabilities while creating new dependencies and coordination challenges.",
+      "reader_why": "It highlights how autonomy strategies can reduce vulnerabilities while creating new dependencies on partners and suppliers.",
+      "reader_more": "The article examines the EU’s pursuit of open strategic autonomy and the trade-offs involved in reducing external dependencies. It argues that diversification and new policy instruments can shift, rather than eliminate, reliance on external partners and technologies. Its contribution is analytical and conceptual, not a quantitative audit of policy results.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed policy and international political-economy analysis",
+        "research_question": "How does the EU’s pursuit of strategic autonomy reshape its external dependencies and the risks associated with economic interdependence?",
+        "main_finding": "The article argues that Europe’s autonomy agenda can create new dependencies even as it seeks to reduce existing vulnerabilities, and that policy choices must account for the trade-offs of interdependence.",
+        "method_or_basis": "Conceptual and policy analysis of EU strategic autonomy, geoeconomic competition and the institutional and external relationships shaping the EU’s approach.",
+        "qualification": "The article is a conceptual and policy analysis of EU strategic autonomy, not an evaluation of the realised effectiveness of each instrument or a quantitative measure of dependencies.",
+        "radar_relevance": "The work directly addresses EU economic-security strategy, dependency management and the risk that autonomy instruments generate new external reliance.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "goal.strategic_autonomy",
+          "secondary_objects": [
+            "dependency.import_concentration"
+          ],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-03-27",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The article is a conceptual and policy analysis of EU strategic autonomy, not an evaluation of the realised effectiveness of each instrument or a quantitative measure of dependencies.",
+          "text": "Riccardo Alcaro’s 2026 analysis argues that EU strategic-autonomy policies may reduce some dependencies while generating new external dependencies and coordination challenges.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:136de44cdfc6eed1",
+      "source_hash": "3076956f",
+      "identity_hash": "7e8974a6b1470aba",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the MERICS report page at https://merics.org/en/report/how-china-imposes-sanctions and the linked full report PDF; the page identifies the author, publication date, 39-case dataset and key findings."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://merics.org/en/report/how-china-imposes-sanctions",
+            "title": "How China imposes sanctions — A guide to the evolution of Beijing’s new policy tool",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_pdf",
+            "url": "https://cofdi.merics.org/sites/default/files/2023-06/MERICS%20Report%20How%20China%20imposes%20sanctions.pdf",
+            "title": "MERICS report PDF — How China imposes sanctions",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The MERICS page and full PDF verify author Francesca Ghiretti, June 2023 date and the analysis of 39 cases of Chinese sanctions and countersanctions from 2012 to 2023."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_GEOECONOMIC_SANCTIONS_STUDY",
+        "reason": "The report provides a documented historical analysis of China’s unilateral sanctions and countersanctions, including the legal tools, targets and economic-coercion mechanisms relevant to European exposure."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Francesca Ghiretti"
+        },
+        "unset": [],
+        "reason": "The MERICS report page and PDF identify Francesca Ghiretti as the author; the scanner omitted the author field."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "How China developed its sanctions toolkit",
+      "reader_what": "MERICS analyses 39 cases and finds a sharp rise in China’s unilateral sanctions after 2018, often targeting individuals and companies.",
+      "reader_why": "China’s evolving sanctions toolkit is relevant to European firms and policymakers exposed to retaliation.",
+      "reader_more": "The report reviews 39 cases from 2012 to 2023, distinguishing UN sanctions, trade-conflict measures and unilateral Chinese sanctions. It finds that unilateral sanctions rose sharply after 2018 and that visa bans, asset freezes and bans on cooperation are common tools. The report also explains the role of the Anti-Foreign Sanctions Law and Unreliable Entity List.",
+      "deep_analysis": {
+        "work_kind": "Research report on sanctions and economic coercion",
+        "research_question": "How has China developed and used unilateral sanctions and countersanctions as a foreign-policy tool?",
+        "main_finding": "Across 39 cases from 2012–2023, the report finds that China’s unilateral sanctions rose sharply after 2018, with a preference for targeting individuals and single companies and using visa bans, asset freezes and restrictions on cooperation.",
+        "method_or_basis": "MERICS case-based report analysing 39 central-government sanctions cases, legal instruments and the targets and measures used.",
+        "qualification": "The report analyses 39 cases identified by the authors from 2012–2023; its counts depend on the report’s case selection and its distinction between official and unofficial measures.",
+        "radar_relevance": "The report documents a third-country coercion and sanctions toolkit that can affect European officials, firms and entities, and informs analysis of exposure to retaliation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "sanctions.package",
+          "secondary_objects": [
+            "coercion.incident"
+          ],
+          "actor": {
+            "name": "China",
+            "class": "third_country"
+          },
+          "mechanism": "sanctions",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2023",
+          "scope": {
+            "level": "third_country",
+            "countries": [
+              "China"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The report analyses 39 cases identified by the authors from 2012–2023; its counts depend on the report’s case selection and its distinction between official and unofficial measures.",
+          "text": "MERICS’ 2023 case review finds that China’s unilateral sanctions increased sharply after 2018 and are commonly directed at individuals, companies and institutions.",
+          "confidence": "high",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:71bf8f245451ef4c",
+      "source_hash": "4000ed16",
+      "identity_hash": "887febcc7de9d951",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Retrieved the full article text from PubMed Central at https://pmc.ncbi.nlm.nih.gov/articles/PMC8127427/; the article contains the abstract, methods, interview design, case analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8127427/",
+            "title": "Regional factors enabling manufacturing reshoring strategies: A case study perspective",
+            "evidence_used": true
+          },
+          {
+            "kind": "university_author_record",
+            "url": "https://research.birmingham.ac.uk/en/publications/regional-factors-enabling-manufacturing-reshoring-strategies-a-ca/",
+            "title": "University of Birmingham publication record",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The full PMC article and University of Birmingham publication record verify title, authors, journal and DOI. The study examines a West Midlands company’s manufacturing reshoring journey and the role of regional policy, supplier networks and skills."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_RESHORING_AND_INDUSTRIAL_CAPACITY_EVIDENCE",
+        "reason": "Although geographically narrow, the study examines a cross-border manufacturing reshoring strategy and how regional industrial policy, supplier networks and skills can strengthen a European manufacturing base and global-value-chain position."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Diletta Pegoraro; Lisa De Propris; Agnieszka Chidlow"
+        },
+        "unset": [],
+        "reason": "The full article and University of Birmingham record give the second author’s name as Lisa De Propris; the scanner omitted “De”."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "Regional policy and manufacturing reshoring in the UK",
+      "reader_what": "A West Midlands case study shows how regional policy, supplier networks and skills can enable manufacturing reshoring.",
+      "reader_why": "The case shows how regional supplier networks, skills and institutions can support reshoring and local production capacity.",
+      "reader_more": "The peer-reviewed study follows one West Midlands firm that brought production back from overseas. It uses interviews with the company and regional stakeholders, alongside secondary data, to examine the local conditions that supported the decision. The authors argue that locally implemented industrial policy can strengthen regional value chains, but the single-firm case limits generalisation.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed qualitative case study on manufacturing reshoring",
+        "research_question": "How do regional characteristics and locally implemented industrial policies enable firms to adopt manufacturing reshoring strategies?",
+        "main_finding": "The study finds that regional institutions, supplier networks, skills, technology and coordinated local policy can attract reshoring and support upgrading of regional value chains.",
+        "method_or_basis": "Qualitative case study of a West Midlands manufacturing firm, based on interviews with the CEO and regional policy stakeholders conducted in 2018–2019 and supported by secondary sources.",
+        "qualification": "The evidence is a qualitative case study of one West Midlands firm, supplemented by interviews with regional stakeholders; it illustrates mechanisms and is not representative evidence for all UK or EU manufacturing.",
+        "radar_relevance": "The study provides historical evidence on a cross-border reshoring mechanism and the regional industrial-capacity conditions that can support manufacturing in a European economy; it is a single UK case, not an EU-wide estimate.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "industry.manufacturing_capacity",
+          "secondary_objects": [
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "University of Birmingham research team",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2021-05-17",
+          "scope": {
+            "level": "third_country",
+            "countries": [
+              "United Kingdom"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The evidence is a qualitative case study of one West Midlands firm, supplemented by interviews with regional stakeholders; it illustrates mechanisms and is not representative evidence for all UK or EU manufacturing.",
+          "text": "The West Midlands case study finds that regional industrial policy, supplier networks and skills can support a firm’s manufacturing reshoring and regional value-chain upgrading.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:bf64657ecf182c65",
+      "source_hash": "4dcad536",
+      "identity_hash": "18a44919ac043014",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The original Wilson Center article is available at https://www.wilsoncenter.org/article/europe-and-america-dont-see-eye-eye-economic-security-how-avoid-fragmentation and contains the full text, byline, posted date and discussion of EU–US economic-security divergence."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "original_publisher_full_text",
+            "url": "https://www.wilsoncenter.org/article/europe-and-america-dont-see-eye-eye-economic-security-how-avoid-fragmentation",
+            "title": "Europe and America don’t see eye to eye on economic security: How to avoid fragmentation",
+            "evidence_used": true
+          },
+          {
+            "kind": "republication_page",
+            "url": "https://egmontinstitute.be/europe-and-america-dont-see-eye-to-eye-on-economic-security-how-to-avoid-fragmentation/",
+            "title": "Egmont Institute republication",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Wilson Center original confirms Tobias Gehrke and 24 October 2022. The Egmont page explicitly says the article was first published on the Wilson Center website and gives its republication date as 26 October 2022."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_TRANSATLANTIC_ECONSEC_ANALYSIS",
+        "reason": "The article directly examines EU–US differences over China-related technology controls, industrial subsidies, critical-mineral supply chains and the coordination needed to avoid fragmentation among allies."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Tobias Gehrke",
+          "source": "Wilson Center",
+          "date": "2022-10-24"
+        },
+        "unset": [],
+        "reason": "The original Wilson Center page identifies Tobias Gehrke and the posted date 24 October 2022; Egmont labels its 26 October page as a republication of that original."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "EU–US differences over economic security",
+      "reader_what": "Gehrke argues that diverging US and EU approaches to China, technology controls and industrial subsidies risk fragmenting allied cooperation.",
+      "reader_why": "It explains why diverging US and EU approaches can weaken coordinated responses to supply-chain concentration and coercion.",
+      "reader_more": "The article compares the US focus on limiting China’s technological rise with Europe’s effort to balance resilience, competitiveness and autonomy. It discusses semiconductor export controls, US clean-energy subsidies, critical-mineral sourcing and the risk of transatlantic fragmentation. Gehrke argues for common principles, joint investment and stronger cooperation on supply-chain resilience.",
+      "deep_analysis": {
+        "work_kind": "Policy analysis on transatlantic economic security",
+        "research_question": "How can the EU and US avoid fragmentation as they pursue different approaches to economic security and China?",
+        "main_finding": "The article argues that US and EU differences over China-centric controls, industrial subsidies and critical-mineral sourcing can weaken allied cooperation unless partners agree on shared principles and invest jointly in resilient supply chains.",
+        "method_or_basis": "Qualitative policy analysis of US semiconductor export controls, the Inflation Reduction Act, critical-mineral supply chains, the Trade and Technology Council and allied economic-security initiatives.",
+        "qualification": "The article is a 2022 policy analysis of transatlantic differences and proposed cooperation; it does not establish that the recommended joint investments or coordination were implemented.",
+        "radar_relevance": "It directly addresses Europe’s economic-security partnerships, critical-technology and mineral dependencies, and the coordination needed to align policy with the United States and other partners.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "European Union and United States",
+            "class": "european_system"
+          },
+          "mechanism": "coordinates",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2022-10-24",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "United States"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The article is a 2022 policy analysis of transatlantic differences and proposed cooperation; it does not establish that the recommended joint investments or coordination were implemented.",
+          "text": "Gehrke’s October 2022 analysis argues that EU–US differences over China-related controls and industrial subsidies risk fragmenting cooperation on critical supply chains.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:39adc3497b699927",
+      "source_hash": "94da1210",
+      "identity_hash": "359cf53c3daaf4e9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the full journal-article PDF at https://egmontinstitute.be/app/uploads/2022/06/EU-Open-Strategic-Autonomy_Gehrke_2022.pdf; the first page identifies Tobias Gehrke and cites the article in European Foreign Affairs Review, volume 27, special issue (2022), pages 61–78."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "journal_article_full_text",
+            "url": "https://egmontinstitute.be/app/uploads/2022/06/EU-Open-Strategic-Autonomy_Gehrke_2022.pdf",
+            "title": "EU Open Strategic Autonomy and the Trappings of Geoeconomics",
+            "evidence_used": true
+          },
+          {
+            "kind": "journal_publisher_record",
+            "url": "https://kluwerlawonline.com/journalarticle/European%2BForeign%2BAffairs%2BReview/27.Special%20Issue/EERR2022012",
+            "title": "European Foreign Affairs Review journal record",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The full PDF and Kluwer journal record verify Tobias Gehrke, European Foreign Affairs Review 27(Special Issue), pages 61–78, 2022, DOI 10.54648/eerr2022012. Egmont’s page dates the republication 3 May 2022."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_GEOECONOMICS_ANALYSIS",
+        "reason": "The peer-reviewed article directly analyses the EU’s open strategic autonomy strategy, including economic coercion, trade distortions, critical assets, supply chains and the tension between openness and protection."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Tobias Gehrke",
+          "source": "European Foreign Affairs Review",
+          "date": "2022-04"
+        },
+        "unset": [],
+        "reason": "The Kluwer journal record identifies the journal, author and April 2022 issue publication; the article’s bibliographic citation gives volume 27, special issue, pages 61–78. The Egmont page is a republication."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "Open strategic autonomy and the EU’s geoeconomic turn",
+      "reader_what": "Gehrke frames open strategic autonomy as an effort to balance economic interdependence with protection against coercion and critical-asset risks.",
+      "reader_why": "It frames the trade-off between openness and protection as central to the EU’s economic-security strategy.",
+      "reader_more": "The article places EU open strategic autonomy in international political-economy debates about interdependence and geoeconomics. It identifies four priorities: tackling economic distortions, defending against coercion, linking trade policy with values and sustainability, and protecting critical assets and supply chains. It is a conceptual framework for understanding EU policy shifts, not an evaluation of their results.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed international political-economy article",
+        "research_question": "How does the EU’s open strategic autonomy strategy reflect changing structures of global economic interdependence and geoeconomic competition?",
+        "main_finding": "The article identifies four emerging priorities in EU economic policy: tackling economic distortions, defending against economic coercion, linking policy with values and sustainability, and protecting critical assets and supply chains.",
+        "method_or_basis": "Conceptual analysis grounded in international political economy and geoeconomics, applied to EU trade strategy and changing economic interdependence.",
+        "qualification": "The article is a conceptual IPE analysis of EU policy priorities, not an empirical evaluation of the realised effectiveness of those policies.",
+        "radar_relevance": "The work is directly about the EU’s economic-security policy framework and the trade-off between openness, strategic autonomy, protection against coercion and supply-chain resilience.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "goal.strategic_autonomy",
+          "secondary_objects": [
+            "econsec.strategy"
+          ],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2022-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The article is a conceptual IPE analysis of EU policy priorities, not an empirical evaluation of the realised effectiveness of those policies.",
+          "text": "Gehrke’s 2022 journal article frames EU open strategic autonomy as a response to geoeconomic interdependence, economic coercion and risks to critical assets and supply chains.",
+          "confidence": "high",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:9c9ae3b2cab405ed",
+      "source_hash": "a394718e",
+      "identity_hash": "bd97a4a3421b9366",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the full wiiw Research Report 454 PDF at https://wiiw.ac.at/learning-from-tumultuous-times-an-analysis-of-vulnerable-sectors-in-international-trade-in-the-context-of-the-corona-health-crisis-dlp-5882.pdf; the cover dates it July 2021 and the abstract details the 4,700-product risk indicator, input-output analysis and EU27 reshoring scenario."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "issuer_full_report",
+            "url": "https://wiiw.ac.at/learning-from-tumultuous-times-an-analysis-of-vulnerable-sectors-in-international-trade-in-the-context-of-the-corona-health-crisis-dlp-5882.pdf",
+            "title": "Learning from Tumultuous Times: An Analysis of Vulnerable Sectors in International Trade in the Context of the Corona Health Crisis",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The full wiiw report verifies authors Oliver Reiter and Robert Stehrer, July 2021 publication, the product-risk methodology and the modelled EU27 reshoring scenario."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUPPLY_CHAIN_VULNERABILITY_EVIDENCE",
+        "reason": "The report measures product-level vulnerabilities in global trade, identifies higher-tech EU industries’ exposure to risky inputs and models the economic implications of reshoring vulnerable products to the EU27."
+      },
+      "metadata_correction": {
+        "fields": {
+          "date": "2021-07"
+        },
+        "unset": [],
+        "reason": "The report cover explicitly dates Research Report 454 to July 2021; the scanner’s 2021-01-01 is a placeholder rather than the publication month."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "Mapping vulnerable products in global trade",
+      "reader_what": "The wiiw report builds a risk index for 4,700 products and finds higher-tech industries more exposed to vulnerable inputs.",
+      "reader_why": "It identifies product-level import vulnerabilities and models how reshoring could change EU27 value added.",
+      "reader_more": "The report constructs a product-riskiness indicator using market concentration, network position and international substitutability. It links risky imports to multi-country input-output tables and finds higher-tech industries more exposed to supply-chain vulnerability. A modelled scenario in which risky imports are reshored from outside the EU27 to the EU27 suggests GDP could rise by up to 0.5%; this is not an observed effect.",
+      "deep_analysis": {
+        "work_kind": "Empirical trade and supply-chain vulnerability research report",
+        "research_question": "Which globally traded products are vulnerable to trade shocks, which industries and countries rely on them, and what could reshoring imply for EU27 GDP?",
+        "main_finding": "The report identifies 4,700 risky products, finds that higher-tech industries are more exposed to vulnerable inputs, and models a possible EU27 GDP gain of up to 0.5% if risky imports from outside the EU27 were reshored.",
+        "method_or_basis": "A product-riskiness indicator based on concentration, clustering, network centrality and substitutability; bilateral imports are matched to multi-country input-output tables, followed by a partial global extraction scenario.",
+        "qualification": "The report’s estimate of up to 0.5% higher EU27 GDP is a modelled reshoring scenario, not an observed outcome; product-risk classifications depend on the constructed indicator and underlying trade data.",
+        "radar_relevance": "The report directly measures external trade and supply-chain vulnerabilities affecting EU industrial sectors and provides historical evidence on reshoring and supply-chain resilience.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "dependency.import_concentration",
+          "secondary_objects": [
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "Vienna Institute for International Economic Studies (wiiw)",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2021-07",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "evidence",
+          "qualification": "The report’s estimate of up to 0.5% higher EU27 GDP is a modelled reshoring scenario, not an observed outcome; product-risk classifications depend on the constructed indicator and underlying trade data.",
+          "text": "The wiiw report identifies 4,700 risky traded products and finds that higher-tech industries have greater exposure to vulnerable imported inputs.",
+          "confidence": "high",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:0ec18e5e208c0f92",
+      "source_hash": "96f7ba3f",
+      "identity_hash": "60fa725fe6e7650d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the full wiiw Research Report 409 PDF at https://wiiw.ac.at/the-future-development-of-eu-industry-in-a-global-context-dlp-3776.pdf; the cover dates it January 2016 and the abstract describes the EU export-profile model and value-chain analysis."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "issuer_full_report",
+            "url": "https://wiiw.ac.at/the-future-development-of-eu-industry-in-a-global-context-dlp-3776.pdf",
+            "title": "The Future Development of EU Industry in a Global Context",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The full wiiw report verifies the title, authors, January 2016 date and that it was prepared as background study for the European Competitiveness Report 2015. It models EU exports, sectoral value added and global value-chain effects."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_EU_INDUSTRIAL_TRADE_EXPOSURE_EVIDENCE",
+        "reason": "The EU-wide report provides historical evidence on industrial export profiles, comparative advantage and value-chain exposure as emerging economies move into higher-value sectors. It is retained as structural context on European industrial capacity and trade exposure, not as a dedicated economic-security assessment."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Robert Stehrer; Sandra M. Leitner; Manuel Marcias; Daniel Mirza; Roman Stöllinger",
+          "date": "2016-01"
+        },
+        "unset": [],
+        "reason": "The report title page lists Robert Stehrer as coordinator and first author, followed by Sandra Leitner, Manuel Marcias, Daniel Mirza and Roman Stöllinger, and dates the report January 2016."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No duplicate identified."
+      },
+      "reader_title": "The future of EU industry in global trade",
+      "reader_what": "The report models EU exports and sectoral value added amid emerging-economy competition and more dispersed global value chains.",
+      "reader_why": "It provides a historical baseline for how global competition and value-chain dispersion shape EU industrial capacity.",
+      "reader_more": "Prepared as background research for the European Competitiveness Report 2015, the study examines global trade shifts and the future profile of EU exports. It uses a model-based approach to assess sectoral trade volumes, quality competitiveness, value-chain value added and GDP effects. Its relevance is as a historical baseline on industrial and trade exposure, rather than a dedicated economic-security analysis.",
+      "deep_analysis": {
+        "work_kind": "EU-wide industrial and trade modelling report",
+        "research_question": "How might changing global trade patterns and competition from emerging economies affect the future profile of EU exports and sectoral value added?",
+        "main_finding": "The report finds that emerging economies are moving into higher-value sectors where European industries traditionally held comparative advantage, while global value chains are becoming more dispersed; it models possible effects on EU exports, value added and GDP.",
+        "method_or_basis": "Model-based analysis of EU export profiles at sectoral and aggregate levels, using trade volumes, quality competitiveness and a value-chain approach to quantify sectoral value added and GDP effects.",
+        "qualification": "The report’s projections are model-based scenarios built on trade data and assumptions available in 2015; they are not observed future outcomes or a dedicated assessment of economic-security policy.",
+        "radar_relevance": "The report provides historical evidence on the EU’s industrial capacity and external trade exposure in a changing global production system. Its economic-security relevance is structural and indirect, not a dedicated analysis of dependencies or security instruments.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "industry.manufacturing_capacity",
+          "secondary_objects": [
+            "trade.market_access"
+          ],
+          "actor": {
+            "name": "Vienna Institute for International Economic Studies (wiiw)",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "evaluates",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2016-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "evidence",
+          "qualification": "The report’s projections are model-based scenarios built on trade data and assumptions available in 2015; they are not observed future outcomes or a dedicated assessment of economic-security policy.",
+          "text": "The wiiw report models how global competition and dispersed value chains could change EU export profiles and sectoral value added.",
+          "confidence": "medium",
+          "status_date_precision": "month"
+        }
+      ]
+    }
+  ]
+}
