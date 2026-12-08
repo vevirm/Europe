@@ -7,40 +7,32 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **3706** (Main **1642** + Historical **2064**)
-- Automatic queue still needing V2 verification: **52** (Main **18** + Historical **34**)
-- Currently assigned to workers: **51** (Main **17** + Historical **34**)
+- Automatic queue still needing V2 verification: **68** (Main **25** + Historical **43**)
+- Currently assigned to workers: **17** (Main **8** + Historical **9**)
 - Bounded access-recovery retries still eligible: **22**
 - Dropped after three failed recovery passes (archived): **214**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **1**
+- Automatic queue pending and not yet assigned: **51**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261207T101456Z-d8c78ee84afd`
-- Assigned unresolved records: **36**
-  1. `historical:id:97b12f2245e07cbd` — EU Foreign Subsidies Regulation in Its Third Year | CELIS
-  2. `historical:id:5a319fd680bc9bac` — Foreign Investment in EU Defence: Screening and Autonomy
-  3. `historical:id:0d5a85fcd3a8b362` — FDI Screening, FSR and EU Strategic Technologies | CELIS
-  4. `historical:id:1069f799196fc1d7` — EU Economic Security and the Transatlantic Shift | CELIS
-  5. `historical:id:e88d9b703e4d51b9` — Sovereign Wealth Funds, Pension Funds and FDI Screening
-  6. `historical:id:6fd93abedddc8abd` — Investment Screening in EU Candidate Countries | CELIS
-  7. `historical:id:0fb85dc648516671` — Investment Screening in Defence: Security and Openness
-  8. `historical:id:af5c7c33ac2a7766` — Export Controls and Outbound Investment Screening | CELIS
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261208T120357Z-8b8a10d80034`
+- Assigned unresolved records: **16**
+  1. `link:https://doi.org/10.1177/30497531261508109` — SME competitiveness in Europe: What can be done?
+  2. `link:https://doi.org/10.47743/saeb-2026-0042` — Energy Poverty and Socioeconomic Risk as Determinants of Youth Labour Market Exclusion in the European Union
+  3. `link:https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf` — 16578/26 2 TREE.1.A EN In parallel, the Commission proposed a targeted amen
+  4. `link:https://globaltradealert.org/reports/Europes-price-floor-could-rescue-Chinas-weakest-carmakers/#note-33` — Europe's price floor could rescue China's weakest carmakers - Global Trade Alert
+  5. `link:https://www.businesseurope.eu/publications/businesseurope-reaction-to-the-publication-of-the-new-merger-guidelines/` — BusinessEurope reaction to the publication of the new Merger Guidelines
+  6. `link:https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1pzVldGVXNlLV9QeGctZXdxSzNvc0Z1eUlCbW44YjZmQUVXdkRWM21ZSjVRTmVST245MDk1SUNRNXZtNzBxYllrb0k1YkhBWEozdmFNZzZpaHItNlNpTnAyQUI5Vm5sUlZDanBORXBWekdadS1acGREWldWOTBXQnJpbjFrMXROWnc2eEFobllkMHd5elNvVGlfYzJydndL?oc=5` — EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence
+  7. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=98b90063-ee3e-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — AOB for the meeting of the Competitiveness Council of 03 December 2026: Advocating for stronger REACH enforcement in the context of the proposed REACH restriction on PFAS - Information from France - Publications Office of the EU
+  8. `historical:id:842377e3101a1cf8` — Challenges and prospects of a transatlantic free trade area - Institut Jacques Delors
+  - … plus 8 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261207T101503Z-7a4c6e68ffad`
-- Assigned unresolved records: **15**
-  1. `link:https://doi.org/10.1002/aepp.70145` — The EU –Mercosur Free Trade Agreement: Productivity, Structural Change, and Deforestation in Brazil — recovery attempt 2/3
-  2. `link:https://doi.org/10.1016/j.ets.2026.100080` — A logistics trilemma: Assessing transport infrastructure and route viability for Kazakh oil exports to Europe — recovery attempt 3/3
-  3. `link:https://doi.org/10.15407/ingedu2026.59.336` — Agricultural machinery manufacturing in Ukraine’s national economy: historical stages, production structure and development factors — recovery attempt 3/3
-  4. `link:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM3RXT2NwbXpKZnN6Mm9Ec2NHVnY2ZGV6anBsTkVRcDJDUGt0MDRVN2JpYU0wenFNNm5Cd0J0MEJXSkhCdWgwbUN2R003d0Z0NjFsR2JRbEJBWHdlYlhhdjhoT2tkLWJnaTFIeFYzRV9jV3ZLb2R1V2NsV0xRNGkwWGVORFJGdkhOS055ZmZJOEhjMi0yNllXM05VcU14V1JqUDB6ZXQwSThxSzU5WGhtU0x5ZHFWVkdMLWZNOGEwcUZMZk8wWV9aRW9rbUdOcnhQWXRTdldyanI?oc=5` — Chinese AI for Europe’s defense + When artificial intelligence becomes emotional comfort - Table.Briefings — recovery attempt 3/3
-  5. `link:https://doi.org/10.15407/ingedu2026.59.219` — Building a war economy and military capability potential: historical parallels, contemporary global challenges and lessons from the war in Ukraine — recovery attempt 3/3
-  6. `link:https://doi.org/10.1080/08039410.2026.2772318` — Global Gateway and Green Hydrogen in Latin America and the Caribbean: Between Green De-Risking and Industrial Cooperation — recovery attempt 3/3
-  7. `link:https://doi.org/10.1080/23745118.2026.2762325` — Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials — recovery attempt 3/3
-  8. `link:https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnlXaFhKWlJmZGh4QU5NYWEyNExtWm9rb3VRZTY2eU1KVlU0VGJnSHFMdUoyb2pDQ0k4Q25Ja0J0eUZTQjEyTTFWT01zVklkTVZzRGtWX2JRb29GQmk0NkhXSHEwb281Ym9iRlp0WWlXaGhsQmwyU05Ddzg1STllVFJOM25pb2VhVUNMbndaeUo5QXZnRkpLd3VxdjdJYXRLR3pxb0xDR3JJeWhuVW5fT09ndW4xU2RmdXYwdGptRQ?oc=5` — Europe’s de-risking dilemma + How China is winning over Africa’s youth - Table.Briefings — recovery attempt 3/3
-  - … plus 7 more in the package manifest
+- Current package: `worker-b-20261208T120402Z-117b6c32abe6`
+- Assigned unresolved records: **1**
+  1. `link:https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3MzbUxMXzRqQVltM3gwMUg3c2JuOEhXU1V6djBCTHFuNHZaQ3dNMDBlb01vR2dLZVhmQmpXZnM5OFJmUGt2ZTVWalpoRlBCMnVQc0JIdzl5WER1SFRQWTFBMHdKNkFMWFR3SnNadHJTMmRGdkhDUlN1enJrNkhoYzNmMXZFWTZaU1VWRGtrbmFVMnlIUzBoUFBxemE3UTJfdXczNXIyS2lhRk1RLWltRXNsaXc?oc=5` — EDP Eyes European Growth But Warns About Grid Bottleneck Threat — recovery attempt 2/3
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
