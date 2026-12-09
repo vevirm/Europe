@@ -7,40 +7,32 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **3722** (Main **1649** + Historical **2073**)
-- Automatic queue still needing V2 verification: **52** (Main **18** + Historical **34**)
-- Currently assigned to workers: **52** (Main **18** + Historical **34**)
+- Automatic queue still needing V2 verification: **89** (Main **40** + Historical **49**)
+- Currently assigned to workers: **37** (Main **22** + Historical **15**)
 - Bounded access-recovery retries still eligible: **22**
 - Dropped after three failed recovery passes (archived): **214**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **0**
+- Automatic queue pending and not yet assigned: **52**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261208T123349Z-d8c78ee84afd`
+- Current package: `worker-a-20261209T180559Z-855b581ca98c`
 - Assigned unresolved records: **36**
-  1. `historical:id:97b12f2245e07cbd` — EU Foreign Subsidies Regulation in Its Third Year | CELIS
-  2. `historical:id:5a319fd680bc9bac` — Foreign Investment in EU Defence: Screening and Autonomy
-  3. `historical:id:0d5a85fcd3a8b362` — FDI Screening, FSR and EU Strategic Technologies | CELIS
-  4. `historical:id:1069f799196fc1d7` — EU Economic Security and the Transatlantic Shift | CELIS
-  5. `historical:id:e88d9b703e4d51b9` — Sovereign Wealth Funds, Pension Funds and FDI Screening
-  6. `historical:id:6fd93abedddc8abd` — Investment Screening in EU Candidate Countries | CELIS
-  7. `historical:id:0fb85dc648516671` — Investment Screening in Defence: Security and Openness
-  8. `historical:id:af5c7c33ac2a7766` — Export Controls and Outbound Investment Screening | CELIS
+  1. `link:https://data.consilium.europa.eu/doc/document/WK-16431-2026-INIT/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
+  2. `link:https://data.consilium.europa.eu/doc/document/ST-13545-2026-REV-1/en/pdf` — Changes in comparison to the Commission proposal, document ST 10094/26 + ADD1, are marked in bold for additions and in strikethrough for deletions.
+  3. `link:https://rhg.com/wp-content/uploads/2026/12/Securing-Europes-Wind-Industry-Amid-Growing-Chinese-Competition.pdf` — Securing Europe’s Wind Industry Amid Growing Chinese Competition
+  4. `link:https://doi.org/10.1177/2336825x261514996` — Weaponising infrastructure: Energy connectivity and differentiated vulnerability in Central Europe after Russia’s full-scale invasion of Ukraine
+  5. `link:https://institutmontaigne.org/ressources/configuration-site/institut-montaigne-business-review-2025.pdf` — Cleantech Competitiveness Support Initiative
+  6. `link:https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/` — The jungle playbook: How the EU can adapt to survive – European Council on Foreign Relations
+  7. `link:https://rhg.com/research/new-excess-capacity-tariffs-will-hit-china-harder/` — New “Excess Capacity” Tariffs Will Hit China Harder
+  8. `link:https://doi.org/10.1016/j.trip.2026.102152` — The role of ports in the transition to low-emission trucks – a multi-system transition analysis
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261208T123358Z-978de2e638a2`
-- Assigned unresolved records: **16**
-  1. `link:https://doi.org/10.1016/j.ets.2026.100080` — A logistics trilemma: Assessing transport infrastructure and route viability for Kazakh oil exports to Europe — recovery attempt 3/3
-  2. `link:https://doi.org/10.15407/ingedu2026.59.336` — Agricultural machinery manufacturing in Ukraine’s national economy: historical stages, production structure and development factors — recovery attempt 3/3
-  3. `link:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM3RXT2NwbXpKZnN6Mm9Ec2NHVnY2ZGV6anBsTkVRcDJDUGt0MDRVN2JpYU0wenFNNm5Cd0J0MEJXSkhCdWgwbUN2R003d0Z0NjFsR2JRbEJBWHdlYlhhdjhoT2tkLWJnaTFIeFYzRV9jV3ZLb2R1V2NsV0xRNGkwWGVORFJGdkhOS055ZmZJOEhjMi0yNllXM05VcU14V1JqUDB6ZXQwSThxSzU5WGhtU0x5ZHFWVkdMLWZNOGEwcUZMZk8wWV9aRW9rbUdOcnhQWXRTdldyanI?oc=5` — Chinese AI for Europe’s defense + When artificial intelligence becomes emotional comfort - Table.Briefings — recovery attempt 3/3
-  4. `link:https://doi.org/10.15407/ingedu2026.59.219` — Building a war economy and military capability potential: historical parallels, contemporary global challenges and lessons from the war in Ukraine — recovery attempt 3/3
-  5. `link:https://doi.org/10.1080/08039410.2026.2772318` — Global Gateway and Green Hydrogen in Latin America and the Caribbean: Between Green De-Risking and Industrial Cooperation — recovery attempt 3/3
-  6. `link:https://doi.org/10.1080/23745118.2026.2762325` — Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials — recovery attempt 3/3
-  7. `link:https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnlXaFhKWlJmZGh4QU5NYWEyNExtWm9rb3VRZTY2eU1KVlU0VGJnSHFMdUoyb2pDQ0k4Q25Ja0J0eUZTQjEyTTFWT01zVklkTVZzRGtWX2JRb29GQmk0NkhXSHEwb281Ym9iRlp0WWlXaGhsQmwyU05Ddzg1STllVFJOM25pb2VhVUNMbndaeUo5QXZnRkpLd3VxdjdJYXRLR3pxb0xDR3JJeWhuVW5fT09ndW4xU2RmdXYwdGptRQ?oc=5` — Europe’s de-risking dilemma + How China is winning over Africa’s youth - Table.Briefings — recovery attempt 3/3
-  8. `link:https://doi.org/10.1002/aepp.70145` — The EU –Mercosur Free Trade Agreement: Productivity, Structural Change, and Deforestation in Brazil — recovery attempt 2/3
-  - … plus 8 more in the package manifest
+- Current package: `worker-b-20261209T180611Z-d8d7b9539437`
+- Assigned unresolved records: **1**
+  1. `historical:id:2812f1a117f555b9` — Another perfect storm for European defence – but can the Union really make strength?
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
