@@ -7,40 +7,40 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **3758** (Main **1670** + Historical **2088**)
-- Automatic queue still needing V2 verification: **69** (Main **35** + Historical **34**)
-- Currently assigned to workers: **56** (Main **22** + Historical **34**)
-- Bounded access-recovery retries still eligible: **26**
+- Automatic queue still needing V2 verification: **190** (Main **118** + Historical **72**)
+- Currently assigned to workers: **72** (Main **72** + Historical **0**)
+- Bounded access-recovery retries still eligible: **27**
 - Dropped after three failed recovery passes (archived): **214**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **13**
+- Automatic queue pending and not yet assigned: **118**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261210T115638Z-d8c78ee84afd`
+- Current package: `worker-a-20261214T073212Z-97c9e22d2e35`
 - Assigned unresolved records: **36**
-  1. `historical:id:97b12f2245e07cbd` — EU Foreign Subsidies Regulation in Its Third Year | CELIS
-  2. `historical:id:5a319fd680bc9bac` — Foreign Investment in EU Defence: Screening and Autonomy
-  3. `historical:id:0d5a85fcd3a8b362` — FDI Screening, FSR and EU Strategic Technologies | CELIS
-  4. `historical:id:1069f799196fc1d7` — EU Economic Security and the Transatlantic Shift | CELIS
-  5. `historical:id:e88d9b703e4d51b9` — Sovereign Wealth Funds, Pension Funds and FDI Screening
-  6. `historical:id:6fd93abedddc8abd` — Investment Screening in EU Candidate Countries | CELIS
-  7. `historical:id:0fb85dc648516671` — Investment Screening in Defence: Security and Openness
-  8. `historical:id:af5c7c33ac2a7766` — Export Controls and Outbound Investment Screening | CELIS
+  1. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=8a2ef881-f4e8-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Working Party on Competitiveness and Growth (Public Procurement) - Publications Office of the EU
+  2. `link:https://data.consilium.europa.eu/doc/document/WK-16154-2026-ADD-2/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
+  3. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=d5da6fcc-ee51-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on strengthening energy security in the electricity and gas sectors, amending Regulations (EU) 2019/942 and (EU) 2024/1789, and repealing Regulations (EU) 2017/1938 and (EU) 2019/941 - Publications Office of the EU
+  4. `link:https://doi.org/10.82088/iaidoc2604` — The Reshaping of the European Economic Sovereignty
+  5. `link:https://institutdelors.eu/content/uploads/2026/09/R133-A_Franco-German_Agenda_for_European-Economic_Security_Fabry_Kohler-Suzuki_EN_DIGITAL_VERSION.pdf` — A Franco-German Agenda for European Economic Security - Institut Jacques Delors
+  6. `link:https://doi.org/10.69473/iasr.2026.29.3.229` — The European Union-New Zealand Free Trade Agreement: The Inclusion of Normative Provisions in a Like-Minded Partnership
+  7. `link:https://doi.org/10.82088/iaip2615` — A European Industrial Policy for Strategic Autonomy
+  8. `link:https://www.bruegel.org/sites/default/files/2026-12/PB%2024%202026_0.pdf` — How to ensure European energy security beyond the current crisis
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261209T192112Z-915d8488d91e`
-- Assigned unresolved records: **20**
-  1. `link:https://doi.org/10.1016/j.ets.2026.100080` — A logistics trilemma: Assessing transport infrastructure and route viability for Kazakh oil exports to Europe — recovery attempt 3/3
-  2. `link:https://doi.org/10.15407/ingedu2026.59.336` — Agricultural machinery manufacturing in Ukraine’s national economy: historical stages, production structure and development factors — recovery attempt 3/3
-  3. `link:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM3RXT2NwbXpKZnN6Mm9Ec2NHVnY2ZGV6anBsTkVRcDJDUGt0MDRVN2JpYU0wenFNNm5Cd0J0MEJXSkhCdWgwbUN2R003d0Z0NjFsR2JRbEJBWHdlYlhhdjhoT2tkLWJnaTFIeFYzRV9jV3ZLb2R1V2NsV0xRNGkwWGVORFJGdkhOS055ZmZJOEhjMi0yNllXM05VcU14V1JqUDB6ZXQwSThxSzU5WGhtU0x5ZHFWVkdMLWZNOGEwcUZMZk8wWV9aRW9rbUdOcnhQWXRTdldyanI?oc=5` — Chinese AI for Europe’s defense + When artificial intelligence becomes emotional comfort - Table.Briefings — recovery attempt 3/3
-  4. `link:https://doi.org/10.15407/ingedu2026.59.219` — Building a war economy and military capability potential: historical parallels, contemporary global challenges and lessons from the war in Ukraine — recovery attempt 3/3
-  5. `link:https://doi.org/10.1080/08039410.2026.2772318` — Global Gateway and Green Hydrogen in Latin America and the Caribbean: Between Green De-Risking and Industrial Cooperation — recovery attempt 3/3
-  6. `link:https://doi.org/10.1080/23745118.2026.2762325` — Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials — recovery attempt 3/3
-  7. `link:https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnlXaFhKWlJmZGh4QU5NYWEyNExtWm9rb3VRZTY2eU1KVlU0VGJnSHFMdUoyb2pDQ0k4Q25Ja0J0eUZTQjEyTTFWT01zVklkTVZzRGtWX2JRb29GQmk0NkhXSHEwb281Ym9iRlp0WWlXaGhsQmwyU05Ddzg1STllVFJOM25pb2VhVUNMbndaeUo5QXZnRkpLd3VxdjdJYXRLR3pxb0xDR3JJeWhuVW5fT09ndW4xU2RmdXYwdGptRQ?oc=5` — Europe’s de-risking dilemma + How China is winning over Africa’s youth - Table.Briefings — recovery attempt 3/3
-  8. `link:https://doi.org/10.1002/aepp.70145` — The EU –Mercosur Free Trade Agreement: Productivity, Structural Change, and Deforestation in Brazil — recovery attempt 2/3
-  - … plus 12 more in the package manifest
+- Current package: `worker-b-20261214T073222Z-ab2dddba19ac`
+- Assigned unresolved records: **36**
+  1. `link:https://doi.org/10.1016/j.egyr.2026.109975` — Green hydrogen uptake in the European Union: Enablers, barriers, and pathways
+  2. `link:https://doi.org/10.1016/j.jclepro.2026.149947` — Assessing microplastic fibre emission potential in Europe's textile waste trade
+  3. `link:https://www.iss.europa.eu/sites/default/files/2026-07/2026-07%20Autonomy%20through%20partnerships.pdf` — Autonomy through partnerships: Charting the EU's global digital engagement
+  4. `link:https://doi.org/10.1016/j.iref.2026.106207` — Time-varying transmission of exogenous and endogenous crises among US, EU, and MENA region
+  5. `link:https://doi.org/10.1093/jaenfo/jnag025` — Between cooperation and coercion: ex post enforcement, market investigation tools, and digital regulation in the EU, UK, and Germany
+  6. `link:https://doi.org/10.82088/iaip2619` — Squaring the Circle: Integrating Climate and Trade Policies in Italy
+  7. `link:https://www.bruegel.org/external-publication/nato-military-capabilities-and-russian-threat-difference-differences-analysis` — NATO military capabilities and the Russian threat: A difference-in-differences analysis of the 2014 Russian invasion
+  8. `link:https://data.consilium.europa.eu/doc/document/ST-14866-2026-INIT/en/pdf` — 14866/26 2 LIFE.5 LIMITE EN The text is as it appears in the Biotech Act (2025/0406) incorporating all changes made by the IE
+  - … plus 28 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
