@@ -6,41 +6,41 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **3791** (Main **1703** + Historical **2088**)
-- Automatic queue still needing V2 verification: **157** (Main **85** + Historical **72**)
-- Currently assigned to workers: **72** (Main **27** + Historical **45**)
-- Bounded access-recovery retries still eligible: **30**
+- Authoritative V2 verified: **3825** (Main **1737** + Historical **2088**)
+- Automatic queue still needing V2 verification: **123** (Main **51** + Historical **72**)
+- Currently assigned to workers: **51** (Main **24** + Historical **27**)
+- Bounded access-recovery retries still eligible: **32**
 - Dropped after three failed recovery passes (archived): **214**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **85**
+- Automatic queue pending and not yet assigned: **72**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261214T091325Z-508321270b5a`
+- Current package: `worker-a-20261214T091849Z-d3df1a4cae30`
 - Assigned unresolved records: **36**
-  1. `link:https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbDRzTHZGaFhaVENNUlQzVUVFRXNBcm9EUGxRbTlyVzA2ZTdaU3BHaW1PaHhuOFhINm5zdXNQaU1oMDlYR2JkSzA4U1c3UnpwdWQxLTFzNXJsVUcxdU9vT19TQk5XNmpBc2dKTjQwaTV0czNIenU2Y0pTYllIeWh1ZXNYODctd05tZjdvWlVuMnc4Ylhsa1dLOU5Sbk9CekJuRTQxOGNmbGFJMFY0bUdKMkwtQXkyWFNoZEluVVVQUUl6c1Zjb2pWMEFFa3pOS2F6SlZIa21KTDVEUnB1d1NZQnExdk02VFBfTENYWXEzQkY?oc=5` — Methane regulation: Council greenlights updated import rules to safeguard security of supply - Council, European Union
-  2. `link:https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWpUc1d5cTVjUHVmREtISnljMGNIc3FDR2wzUE5xYmlHS1ZSbUFVRVVNMVhEajlmejRERkdmdS0zSkh5OTNwRUR3X094M2haY2ExRng2czRKMVlFSEwyNlpVNkpTN3hSb01pZkxqTGFEVDFuaHlkSHAxNS1DUjloYi1Hak14aEZPQUtYN2ExRUlUSXVsNWdNSHBtQ0ZRNkxaYXUtbmJtVkdBb0RVVGZuM1lZWXJ1N3lnODFIMg?oc=5` — Ford Otosan CEO says Turkey could consider retaliation over EU's Made in Europe rules
-  3. `link:https://borderlex.net/2026/12/08/textile-makers-demand-rebalancing-mechanism-as-chinese-imports-soar/` — Textile makers demand ‘rebalancing mechanism’ as Chinese imports soar - Borderlex - European trade policy
-  4. `link:https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjh0Zk9pZUtoTENuOHFaOXJkWkQ5cl9YYXNSck53UklCWFU2VlVEeUt2TUk0V2FkWGZVVVBFZFVQamgxRUJQaTNoYlBoaTFjX2xZT3ZOOHdLY2FIcFNEMnRZQmxPZG1rdkQtTzBjNTM1SGRZclJoSVNrS3F0X1N6UVNBblJ0ZmMwN1VieF9tbEhEVFZVMDVUcU0tVzF0bTRpN2g0U2ZybVFCM1lWUGk4QVJ4X0FBNEZVdjFZR0VDLTdrODBqR3JobUtfVzJwbVFnLXBpcXhnOWJCVXc3MnFn?oc=5` — This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg
-  5. `link:https://news.google.com/rss/articles/CBMib0FVX3lxTE5BTzJRa1ZianNpRnJBcmJpTncyTW9YTThYVURacV8xa2I1bWd4bkMzblhOWFdIX1VDQ3BVNmo3MUVEeGZHSnI4MGR3S2xzOGFQYzVmNm1QblgwVzNucHRWYTRid1p6Q2NGVDFMQWF5QQ?oc=5` — Competitiveness Council (Research and space), 4 December 2026 - Council, European Union
-  6. `link:https://borderlex.net/2026/12/01/exclusive-panama-offers-to-be-reserve-host-for-2028-wto-ministerial/` — Exclusive: Panama offers to be reserve host for 2028 WTO ministerial - Borderlex - European trade policy
-  7. `link:https://borderlex.net/2026/12/01/wto-members-warn-eu-over-pesticide-limits-on-imported-food/` — WTO members warn EU over pesticide limits on imported food - Borderlex - European trade policy
-  8. `link:https://op.europa.eu/en/publication-detail/-/publication/da3417e3-ed36-11f1-b745-01aa75ed71a1/language-en` — The political foundations of industrial policy - Publications Office of the EU
+  1. `historical:id:af5c7c33ac2a7766` — Export Controls and Outbound Investment Screening | CELIS
+  2. `historical:id:97ae4d20a7eb210d` — Economic Security in OECD Countries: CFIS 24 Panel | CELIS
+  3. `historical:id:58858116b9c8094e` — EU Foreign Subsidies Regulation: First Year in Practice
+  4. `historical:id:2d78f61145668874` — An Economic Assessment of the EU–Japan Economic Partnership Agreement with Realistic Preference Utilization Rates
+  5. `historical:id:e9b76e6623cfac70` — Foreign Investment Attraction and EU Membership
+  6. `historical:id:348e029c0be59361` — Implications of EU Economic and Financial Sanctions against Russian Federation
+  7. `historical:id:fab980f9322ae81f` — The EU's Geoeconomic Turn: From Policy Laggard to Institutional Innovator
+  8. `historical:id:8d7e7c3f7a48017a` — Organizational Overlap and Bureaucratic Actors: How EU–NATO Relations Empower the European Commission
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261214T091329Z-1fcf6de065f6`
-- Assigned unresolved records: **36**
-  1. `historical:id:24ed348a6dbd75ff` — Energy Security and Investment Screening in the EU | CELIS
-  2. `historical:id:312d86df3de544d1` — Investment Screening & Economic Security: October 2025
-  3. `historical:id:bbd0997476ae0ca9` — Investment Screening & Economic Security: September 2025
-  4. `historical:id:01563ddaca6b0b8d` — Stakeholder Perspectives on EU Regulatory Frameworks: Navigating Critical Raw Materials, Battery Innovation, and Recycling Challenges
-  5. `historical:id:dd6c03c95f7a7f3d` — Legal Research Programme
-  6. `historical:id:14e2bc72e3df039c` — Turning the Tide: Towards Open Economic Security - Ten Reflections
-  7. `historical:id:16ef4775fc61fa78` — Towards a European economic security model
-  8. `historical:id:a83bcb05b3208d69` — The economics of economic security
-  - … plus 28 more in the package manifest
+- Current package: `worker-b-20261214T091858Z-e820f63783ff`
+- Assigned unresolved records: **15**
+  1. `historical:id:fd83da8c2ebf0854` — A Key Development In M&A: Spanish FDI Screening – Law.com - CELIS Institute — recovery attempt 3/3
+  2. `historical:id:cc6907d9a775500f` — Report: 5G set for 2021 investment boom | – Advanced Television - CELIS Institute — recovery attempt 3/3
+  3. `historical:id:b5407abbf447371f` — France: New plant won’t change Huawei 5G phase-out – POLITICO.eu - CELIS Institute — recovery attempt 3/3
+  4. `historical:id:7f8ec3233587e102` — The EU–Japan cooperation: sluggish but gradual and stable road to strategic partnership — recovery attempt 3/3
+  5. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=38d67121-ea10-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Semiconductor industrial policy - Publications Office of the EU — recovery attempt 2/3
+  6. `link:https://doi.org/10.1080/1523908x.2026.2753155` — The geopolitics of green industrial policy integration: comparing divergent pathways and functional convergence in EU and South Korean hydrogen strategies — recovery attempt 2/3
+  7. `link:https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnpuc0FCRzZjNXFLRFJWSk02YlZ2SkVlV1ZsWTd0ck9Vdnh5bjFuMGc3UHBSdWlFSFpqbkU5dWNjUFV3dWFoTFJLdWZ5RVBWUzUwNWxxQnlIQV95aVhMQnFZSzk5dWpXV1NjTWVSem04ZmsyakVFczBxcUhUdTByTEpDblI?oc=5` — EU weighs tighter export controls to prevent battery waste going to China — recovery attempt 2/3
+  8. `link:https://doi.org/10.1080/00396338.2026.2755240` — Establishing Hybrid Deterrence in Europe — recovery attempt 2/3
+  - … plus 7 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
