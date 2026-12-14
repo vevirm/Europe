@@ -6,40 +6,40 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **3758** (Main **1670** + Historical **2088**)
-- Automatic queue still needing V2 verification: **190** (Main **118** + Historical **72**)
-- Currently assigned to workers: **72** (Main **72** + Historical **0**)
-- Bounded access-recovery retries still eligible: **27**
+- Authoritative V2 verified: **3791** (Main **1703** + Historical **2088**)
+- Automatic queue still needing V2 verification: **157** (Main **85** + Historical **72**)
+- Currently assigned to workers: **72** (Main **27** + Historical **45**)
+- Bounded access-recovery retries still eligible: **30**
 - Dropped after three failed recovery passes (archived): **214**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **118**
+- Automatic queue pending and not yet assigned: **85**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261214T073212Z-97c9e22d2e35`
+- Current package: `worker-a-20261214T091325Z-508321270b5a`
 - Assigned unresolved records: **36**
-  1. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=8a2ef881-f4e8-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Working Party on Competitiveness and Growth (Public Procurement) - Publications Office of the EU
-  2. `link:https://data.consilium.europa.eu/doc/document/WK-16154-2026-ADD-2/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
-  3. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=d5da6fcc-ee51-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — COMMISSION STAFF WORKING DOCUMENT IMPACT ASSESSMENT REPORT Accompanying the document Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on strengthening energy security in the electricity and gas sectors, amending Regulations (EU) 2019/942 and (EU) 2024/1789, and repealing Regulations (EU) 2017/1938 and (EU) 2019/941 - Publications Office of the EU
-  4. `link:https://doi.org/10.82088/iaidoc2604` — The Reshaping of the European Economic Sovereignty
-  5. `link:https://institutdelors.eu/content/uploads/2026/09/R133-A_Franco-German_Agenda_for_European-Economic_Security_Fabry_Kohler-Suzuki_EN_DIGITAL_VERSION.pdf` — A Franco-German Agenda for European Economic Security - Institut Jacques Delors
-  6. `link:https://doi.org/10.69473/iasr.2026.29.3.229` — The European Union-New Zealand Free Trade Agreement: The Inclusion of Normative Provisions in a Like-Minded Partnership
-  7. `link:https://doi.org/10.82088/iaip2615` — A European Industrial Policy for Strategic Autonomy
-  8. `link:https://www.bruegel.org/sites/default/files/2026-12/PB%2024%202026_0.pdf` — How to ensure European energy security beyond the current crisis
+  1. `link:https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbDRzTHZGaFhaVENNUlQzVUVFRXNBcm9EUGxRbTlyVzA2ZTdaU3BHaW1PaHhuOFhINm5zdXNQaU1oMDlYR2JkSzA4U1c3UnpwdWQxLTFzNXJsVUcxdU9vT19TQk5XNmpBc2dKTjQwaTV0czNIenU2Y0pTYllIeWh1ZXNYODctd05tZjdvWlVuMnc4Ylhsa1dLOU5Sbk9CekJuRTQxOGNmbGFJMFY0bUdKMkwtQXkyWFNoZEluVVVQUUl6c1Zjb2pWMEFFa3pOS2F6SlZIa21KTDVEUnB1d1NZQnExdk02VFBfTENYWXEzQkY?oc=5` — Methane regulation: Council greenlights updated import rules to safeguard security of supply - Council, European Union
+  2. `link:https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWpUc1d5cTVjUHVmREtISnljMGNIc3FDR2wzUE5xYmlHS1ZSbUFVRVVNMVhEajlmejRERkdmdS0zSkh5OTNwRUR3X094M2haY2ExRng2czRKMVlFSEwyNlpVNkpTN3hSb01pZkxqTGFEVDFuaHlkSHAxNS1DUjloYi1Hak14aEZPQUtYN2ExRUlUSXVsNWdNSHBtQ0ZRNkxaYXUtbmJtVkdBb0RVVGZuM1lZWXJ1N3lnODFIMg?oc=5` — Ford Otosan CEO says Turkey could consider retaliation over EU's Made in Europe rules
+  3. `link:https://borderlex.net/2026/12/08/textile-makers-demand-rebalancing-mechanism-as-chinese-imports-soar/` — Textile makers demand ‘rebalancing mechanism’ as Chinese imports soar - Borderlex - European trade policy
+  4. `link:https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjh0Zk9pZUtoTENuOHFaOXJkWkQ5cl9YYXNSck53UklCWFU2VlVEeUt2TUk0V2FkWGZVVVBFZFVQamgxRUJQaTNoYlBoaTFjX2xZT3ZOOHdLY2FIcFNEMnRZQmxPZG1rdkQtTzBjNTM1SGRZclJoSVNrS3F0X1N6UVNBblJ0ZmMwN1VieF9tbEhEVFZVMDVUcU0tVzF0bTRpN2g0U2ZybVFCM1lWUGk4QVJ4X0FBNEZVdjFZR0VDLTdrODBqR3JobUtfVzJwbVFnLXBpcXhnOWJCVXc3MnFn?oc=5` — This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg
+  5. `link:https://news.google.com/rss/articles/CBMib0FVX3lxTE5BTzJRa1ZianNpRnJBcmJpTncyTW9YTThYVURacV8xa2I1bWd4bkMzblhOWFdIX1VDQ3BVNmo3MUVEeGZHSnI4MGR3S2xzOGFQYzVmNm1QblgwVzNucHRWYTRid1p6Q2NGVDFMQWF5QQ?oc=5` — Competitiveness Council (Research and space), 4 December 2026 - Council, European Union
+  6. `link:https://borderlex.net/2026/12/01/exclusive-panama-offers-to-be-reserve-host-for-2028-wto-ministerial/` — Exclusive: Panama offers to be reserve host for 2028 WTO ministerial - Borderlex - European trade policy
+  7. `link:https://borderlex.net/2026/12/01/wto-members-warn-eu-over-pesticide-limits-on-imported-food/` — WTO members warn EU over pesticide limits on imported food - Borderlex - European trade policy
+  8. `link:https://op.europa.eu/en/publication-detail/-/publication/da3417e3-ed36-11f1-b745-01aa75ed71a1/language-en` — The political foundations of industrial policy - Publications Office of the EU
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261214T073222Z-ab2dddba19ac`
+- Current package: `worker-b-20261214T091329Z-1fcf6de065f6`
 - Assigned unresolved records: **36**
-  1. `link:https://doi.org/10.1016/j.egyr.2026.109975` — Green hydrogen uptake in the European Union: Enablers, barriers, and pathways
-  2. `link:https://doi.org/10.1016/j.jclepro.2026.149947` — Assessing microplastic fibre emission potential in Europe's textile waste trade
-  3. `link:https://www.iss.europa.eu/sites/default/files/2026-07/2026-07%20Autonomy%20through%20partnerships.pdf` — Autonomy through partnerships: Charting the EU's global digital engagement
-  4. `link:https://doi.org/10.1016/j.iref.2026.106207` — Time-varying transmission of exogenous and endogenous crises among US, EU, and MENA region
-  5. `link:https://doi.org/10.1093/jaenfo/jnag025` — Between cooperation and coercion: ex post enforcement, market investigation tools, and digital regulation in the EU, UK, and Germany
-  6. `link:https://doi.org/10.82088/iaip2619` — Squaring the Circle: Integrating Climate and Trade Policies in Italy
-  7. `link:https://www.bruegel.org/external-publication/nato-military-capabilities-and-russian-threat-difference-differences-analysis` — NATO military capabilities and the Russian threat: A difference-in-differences analysis of the 2014 Russian invasion
-  8. `link:https://data.consilium.europa.eu/doc/document/ST-14866-2026-INIT/en/pdf` — 14866/26 2 LIFE.5 LIMITE EN The text is as it appears in the Biotech Act (2025/0406) incorporating all changes made by the IE
+  1. `historical:id:24ed348a6dbd75ff` — Energy Security and Investment Screening in the EU | CELIS
+  2. `historical:id:312d86df3de544d1` — Investment Screening & Economic Security: October 2025
+  3. `historical:id:bbd0997476ae0ca9` — Investment Screening & Economic Security: September 2025
+  4. `historical:id:01563ddaca6b0b8d` — Stakeholder Perspectives on EU Regulatory Frameworks: Navigating Critical Raw Materials, Battery Innovation, and Recycling Challenges
+  5. `historical:id:dd6c03c95f7a7f3d` — Legal Research Programme
+  6. `historical:id:14e2bc72e3df039c` — Turning the Tide: Towards Open Economic Security - Ten Reflections
+  7. `historical:id:16ef4775fc61fa78` — Towards a European economic security model
+  8. `historical:id:a83bcb05b3208d69` — The economics of economic security
   - … plus 28 more in the package manifest
 
 ### Worker SINGLE
