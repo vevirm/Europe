@@ -6,41 +6,41 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **3825** (Main **1737** + Historical **2088**)
-- Automatic queue still needing V2 verification: **141** (Main **62** + Historical **79**)
-- Currently assigned to workers: **72** (Main **38** + Historical **34**)
-- Bounded access-recovery retries still eligible: **31**
-- Dropped after three failed recovery passes (archived): **214**
+- Authoritative V2 verified: **3894** (Main **1772** + Historical **2122**)
+- Automatic queue still needing V2 verification: **70** (Main **25** + Historical **45**)
+- Currently assigned to workers: **70** (Main **25** + Historical **45**)
+- Bounded access-recovery retries still eligible: **29**
+- Dropped after three failed recovery passes (archived): **216**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **69**
+- Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261215T134522Z-6df41817a723`
+- Current package: `worker-a-20261215T152111Z-19177c88c67c`
 - Assigned unresolved records: **36**
-  1. `link:https://cdn.ceps.eu/2026/12/2026-19-ERCC-EU-Korea-nuclear-energy-no1-formatted.pdf` — Licensed to build? EU-Korea nuclear industry cooperation between the Westinghouse settlement and Made in Europe – CEPS
-  2. `link:https://doi.org/10.82088/iaip2613` — When the Rules No Longer Rule: The EU and Canada’s Responses to Trump’s Tariffs
-  3. `link:https://doi.org/10.1016/j.resconrec.2026.109148` — Critical raw material risks in advanced photovoltaic technologies and free-space luminescent solar concentrators: An integrated life-cycle and geopolitical assessment
-  4. `link:https://doi.org/10.1080/09662839.2026.2774116` — Moving the goalposts: NATO burden-sharing and the politics of the GDP-based spending target
-  5. `link:https://doi.org/10.2478/zireb-2026-0021` — The “Green Shield” Paradox and Imported Fossilflation: Asymmetric Deindustrialisation in the European LNG Crisis
-  6. `link:https://www.businesseurope.eu/wp-content/uploads/2026/12/2026-12-14_Employers-Sanctions-Directive_Joint-Employers-Statement_FINAL.pdf` — Social partners hearing on the evaluation of the employers sanctions directive – Employers’ views
-  7. `link:https://wiiw.ac.at/focus-of-the-month-a-deepening-storm-russia-s-war-in-ukraine-dlp-7817.pdf` — Monthly Report No. 12/2026 (publication)
-  8. `link:https://doi.org/10.1016/j.enpol.2026.115751` — Socio-economic implications of South Africa's transition to renewable energy: A just transition perspective
+  1. `historical:id:ff017ccca02ffb22` — Harbours of innovation: unlocking the circular opportunities of EU ports
+  2. `historical:id:18f64c0404e934d7` — CFIS 24: Paris Insights – FDI and EU Strategic Autonomy - CELIS Institute
+  3. `historical:id:4f9d424e6fd9cf1c` — Frames and Issue Linkage: EU Trade Policy in the Geoeconomic Turn
+  4. `historical:id:39e6277eb52fd207` — Electricity grids and geopolitics: A game-theoretic analysis of the synchronization of the Baltic States’ electricity networks with Continental Europe
+  5. `historical:id:9b3839e42b9fbc17` — More bark than bite? European digital sovereignty discourse and changes to the European Union’s external relations policy
+  6. `historical:id:34e90804a1c7bf02` — EU poised to copy US subsidies for green technology – new evidence from China shows how it could backfire - Kiel Institute
+  7. `historical:id:d6a8ab397dba784f` — Will Europe Defend Taiwan?
+  8. `historical:id:b78dda748bf3e9cd` — The EU’s hegemonic imaginaries: from European strategic autonomy in defence to technological sovereignty
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261215T134529Z-d69571932ae7`
-- Assigned unresolved records: **36**
-  1. `historical:id:4a325c58a5a1ca26` — EU Geoeconomics: A Framework for Analyzing Bilateral Relations in the European Union
-  2. `historical:id:2692e258b53988a0` — Interregionalism in Transnational Interest Networks: Euro-Asian Civil Society and the EU–ASEAN Free Trade Agreement
-  3. `historical:id:d5dc22ef3024cffa` — The service sector in the free-trade agreement between the EU and Singapore: closing the gap between policy and business realities
-  4. `historical:id:ed8dbff1f3863631` — A case of failed interregionalism? Analyzing the EU-ASEAN free trade agreement negotiations
-  5. `historical:id:c092dca68ced5395` — The tables have turned on the European Commission: the changing nature of the pre-negotiation phase in EU bilateral trade agreements
-  6. `historical:id:7e9847c291f3bd7c` — Asymmetric industrial energy prices and international trade
-  7. `historical:id:c6d220b808f5d74d` — Unleashing the potential of EU-India cooperation beyond the Free Trade Agreement
-  8. `historical:id:62ad7dcc0440979a` — The future of EU economic security lies beyond the G7
-  - … plus 28 more in the package manifest
+- Current package: `worker-b-20261215T152118Z-a5ffd31edff3`
+- Assigned unresolved records: **34**
+  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
+  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
+  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
+  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
+  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
+  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
+  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
+  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
+  - … plus 26 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
