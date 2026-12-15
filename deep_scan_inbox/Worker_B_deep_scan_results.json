@@ -1,0 +1,2710 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-b-20261215T134529Z-d69571932ae7",
+  "results": [
+    {
+      "record_key": "historical:id:4a325c58a5a1ca26",
+      "source_hash": "5c04230a",
+      "identity_hash": "979f54286d1381bc",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://content.openalex.org/works/W2903704698.pdf; OpenAlex authenticated DOI lookup matched W2903704698; retrieved via OpenAlex cached full-text PDF"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_publication_page",
+            "url": "https://www.fni.no/publications/eu-geoeconomics-a-framework-for-analyzing-bilateral-relations-in-the-european-union",
+            "title": "EU Geoeconomics: A Framework for Analyzing Bilateral Relations in the European Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article is a substantive conceptual study of geoeconomic relations within the EU and provides a useful historical framework for analysing strategic economic dependencies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU geoeconomics inside the Union",
+      "reader_what": "The article develops a framework for analysing how EU member states use economic and legal means in vital sectors.",
+      "reader_why": "It makes visible how control over vital economic sectors can become part of intra-EU political relations.",
+      "reader_more": "It focuses on situations where states and companies share control over vital parts of national economies. The authors formulate six testable propositions and discuss how the framework can be used in EU studies.",
+      "deep_analysis": {
+        "work_kind": "conceptual research article",
+        "research_question": "How can bilateral relations between EU member states be analysed through a geoeconomic framework?",
+        "main_finding": "The article presents a framework focused on state–company control over vital sectors and develops six testable propositions.",
+        "method_or_basis": "Conceptual framework development and discussion of six propositions against developments in EU studies.",
+        "qualification": "The article develops a framework and propositions; it does not itself establish that a particular member state has used economic leverage in a specific case.",
+        "radar_relevance": "It offers historical conceptual evidence about geoeconomic relations within the EU, rather than a current event.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.strategy",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Thomas Sattich and Tor Håkon Jackson Inderberg",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2018-12-11",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The article develops a framework and propositions; it does not itself establish that a particular member state has used economic leverage in a specific case.",
+          "text": "The authors develop a framework for analysing geoeconomic relations between EU member states where states and companies share control over vital sectors.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:2692e258b53988a0",
+      "source_hash": "8733f7b7",
+      "identity_hash": "ac2d5ab9e835c3fb",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied reader-facing URL https://doi.org/10.1080/14747731.2016.1223959 did not expose substantive text in this pass."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching publication record and substantive abstract/page at https://www.researchgate.net/publication/308364930_Interregionalism_in_Transnational_Interest_Networks_Euro-Asian_Civil_Society_and_the_EU-ASEAN_Free_Trade_Agreement."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "matching_article_abstract",
+            "url": "https://www.researchgate.net/publication/308364930_Interregionalism_in_Transnational_Interest_Networks_Euro-Asian_Civil_Society_and_the_EU-ASEAN_Free_Trade_Agreement",
+            "title": "Interregionalism in Transnational Interest Networks: Euro-Asian Civil Society and the EU–ASEAN Free Trade Agreement",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The work is a verified study of interregional civil-society participation in trade negotiations, but it does not substantively address European economic security."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Civil-society networks and the EU–ASEAN trade agreement",
+      "reader_what": "The article studies transnational civil-society networks opposing the EU–ASEAN free-trade agreement.",
+      "reader_why": "",
+      "reader_more": "The abstract identifies the Asia-Europe Meeting and civil-society organisations that shadowed the interregional process. Its subject is participation and opposition in trade negotiations, not strategic economic dependencies or economic-security policy.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed research article",
+        "research_question": "",
+        "main_finding": "The article examines civil-society participation and opposition around the EU–ASEAN free-trade process.",
+        "method_or_basis": "Empirical case study using a framework of modes of political participation; the abstract identifies the Asia-Europe Meeting and shadow civil-society networks.",
+        "qualification": "The available matching abstract is substantive for the article's subject, but does not support a claim about economic-security dependencies or strategic supply.",
+        "radar_relevance": "Trade negotiation politics alone is insufficient for Strand A without a supported economic-security mechanism.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:d5dc22ef3024cffa",
+      "source_hash": "fc6cd2ad",
+      "identity_hash": "c7047c29e7c9515f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://link.springer.com/article/10.1007/s10308-016-0464-z; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://link.springer.com/article/10.1007/s10308-016-0464-z",
+            "title": "The EU–Singapore FTA and services trade",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The source is a substantive study of services liberalisation under the EU–Singapore FTA, but its focus is ordinary trade-policy implementation rather than economic security."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The EU–Singapore FTA and services trade",
+      "reader_what": "The article examines how the EU–Singapore free-trade agreement addresses services-sector policy and business realities.",
+      "reader_why": "",
+      "reader_more": "The supplied text discusses the agreement's services provisions and the relationship between negotiated policy and business practice. It does not identify a strategic dependency, critical technology, coercive leverage or other economic-security mechanism.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed research article",
+        "research_question": "",
+        "main_finding": "The article analyses the services chapter of the EU–Singapore FTA and the gap between policy provisions and business realities.",
+        "method_or_basis": "Substantive article text supplied from the publication.",
+        "qualification": "The work concerns trade-policy implementation; no strategic economic-security mechanism is established in the inspected text.",
+        "radar_relevance": "A trade agreement is not by itself sufficient for Strand A.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:ed8dbff1f3863631",
+      "source_hash": "9acec9f3",
+      "identity_hash": "a77628cf8586e51b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://link.springer.com/article/10.1007/s10308-016-0450-5; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://link.springer.com/article/10.1007/s10308-016-0450-5",
+            "title": "The EU–ASEAN negotiations and failed interregionalism",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The verified article concerns interregional trade negotiations, not a strategic economic-security relationship or instrument."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The EU–ASEAN negotiations and failed interregionalism",
+      "reader_what": "The article analyses why EU–ASEAN free-trade negotiations failed as an interregional project.",
+      "reader_why": "",
+      "reader_more": "The supplied publication text treats the negotiations as a case of interregionalism and examines the political dynamics behind their failure. It does not substantively address European strategic dependencies or economic-security instruments.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed research article",
+        "research_question": "",
+        "main_finding": "The article explains the failure of EU–ASEAN free-trade negotiations as an interregional process.",
+        "method_or_basis": "Substantive article text supplied from the publication.",
+        "qualification": "The analysis is about interregionalism and negotiation failure; it does not establish an economic-security mechanism.",
+        "radar_relevance": "The EU–ASEAN trade relationship is relevant background but does not meet the substantive Strand A threshold.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:c092dca68ced5395",
+      "source_hash": "d5de1ed6",
+      "identity_hash": "d094f2e0405d32a0",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied DOI URL did not open through the browser."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact-title search located the matching article in the Journal of European Public Policy, volume 23 issue 9, pages 1367–1385."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Author publication page confirms Markus Gastinger, 2016, journal article and reproduces the abstract; the journal issue table of contents independently confirms title and publication details."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "author_publication_record",
+            "url": "https://markus-gastinger.eu/publications.html",
+            "title": "Markus Gastinger – Publications (article entry and abstract)",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The work is a verified study of EU institutional control over trade negotiations, but it does not substantively analyse economic-security dependencies or strategic trade instruments."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The changing pre-negotiation phase in EU trade agreements",
+      "reader_what": "The article examines how member states increased oversight of the Commission's pre-negotiation role in EU bilateral trade agreements.",
+      "reader_why": "",
+      "reader_more": "It argues that the Commission initially used an informational advantage during pre-negotiations, while member states later strengthened monitoring through ministerial meetings and national experts. The empirical context is EU–India relations.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed research article",
+        "research_question": "",
+        "main_finding": "The article explains how information asymmetry initially increased Commission autonomy and how member states later strengthened oversight of trade negotiations.",
+        "method_or_basis": "Principal–agent analysis of EU bilateral trade negotiations, using EU–India relations as the empirical context.",
+        "qualification": "The article is about institutional control of trade negotiations; the abstract does not identify a specific economic-security mechanism.",
+        "radar_relevance": "Institutional trade-policy history alone does not meet the Radar's economic-security admission criteria.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:7e9847c291f3bd7c",
+      "source_hash": "5ef3be8d",
+      "identity_hash": "3cb34105350476b7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://content.openalex.org/works/W2105485126.pdf; OpenAlex authenticated DOI lookup matched W2105485126; retrieved via OpenAlex cached full-text PDF"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://content.openalex.org/works/W2105485126.pdf",
+            "title": "Industrial energy-price differences and international trade",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The article is a verified empirical study of energy prices and trade competitiveness, but it does not establish a strategic supply, dependency or economic-security mechanism."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Industrial energy-price differences and international trade",
+      "reader_what": "The article estimates how differences in industrial energy prices affect bilateral trade across 42 countries and 62 manufacturing sectors.",
+      "reader_why": "",
+      "reader_more": "It finds statistically significant but very small average effects on imports, with larger effects in energy-intensive sectors. Its EU ETS simulations predict only modest trade effects, below the scale needed to establish a major European economic-security exposure.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed empirical article",
+        "research_question": "",
+        "main_finding": "Relative industrial energy-price changes have a statistically significant but very small average effect on imports; energy-intensive sectors are more affected.",
+        "method_or_basis": "Panel dataset covering 42 countries, 62 manufacturing sectors and 16 years, with simulations of EU ETS carbon prices.",
+        "qualification": "The estimated average effect is very small; the study is not an assessment of energy security or strategic supply dependencies.",
+        "radar_relevance": "The EU ETS is discussed, but the article's main object is trade response to price differences, not economic security.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:c6d220b808f5d74d",
+      "source_hash": "618821a2",
+      "identity_hash": "d8130751ba3ad1d3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/unleashing-the-potential-of-eu-india-cooperation-beyond-the-free-trade-agreement/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_brief",
+            "url": "https://www.epc.eu/publication/unleashing-the-potential-of-eu-india-cooperation-beyond-the-free-trade-agreement/",
+            "title": "EU–India cooperation beyond the free-trade agreement",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source explicitly connects EU–India trade partnership, diversification and geopolitical cooperation, providing a substantive historical policy analysis of a strategic economic relationship."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU–India cooperation beyond the free-trade agreement",
+      "reader_what": "The policy brief argues that the EU–India FTA should be accompanied by wider strategic cooperation beyond trade.",
+      "reader_why": "Diversifying trade partnerships and maintaining political cooperation can reduce the EU's exposure to a narrow set of external relationships.",
+      "reader_more": "It links the agreement to geopolitical changes and the EU's diversification of trade partnerships. It argues that the relationship may also support cooperation on global governance and security, while noting continuing disagreements over India's ties with Russia.",
+      "deep_analysis": {
+        "work_kind": "policy brief",
+        "research_question": "How can the EU–India relationship develop beyond the free-trade agreement?",
+        "main_finding": "The brief argues that the FTA should be accompanied by a broader political and strategic partnership.",
+        "method_or_basis": "Policy analysis of the EU–India relationship and the geopolitical context of the concluded FTA.",
+        "qualification": "The brief is a policy argument about future cooperation; it does not demonstrate that the proposed wider partnership has already produced outcomes.",
+        "radar_relevance": "The work treats trade diversification and strategic partnership as connected dimensions of EU economic security.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "partners",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union",
+              "India"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The brief is a policy argument about future cooperation; it does not demonstrate that the proposed wider partnership has already produced outcomes.",
+          "text": "The European Policy Centre argues that the EU–India free-trade agreement should be accompanied by broader strategic cooperation beyond trade.",
+          "confidence": "medium",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:62ad7dcc0440979a",
+      "source_hash": "d7f06645",
+      "identity_hash": "9495d1b2f1ae32ed",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/the-future-of-eu-economic-security-lies-beyond-the-g7/; retrieved via reader-facing URL; strongest available package material was abstract_or_landing_page"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/the-future-of-eu-economic-security-lies-beyond-the-g7/",
+            "title": "The future of EU economic security lies beyond the G7",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "This is a substantive EU economic-security policy analysis focused on partnership diversification, technology security and supply-chain resilience."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The EU's economic security beyond the G7",
+      "reader_what": "The brief argues that the EU needs a diversified network of partnerships beyond the G7 to strengthen economic security.",
+      "reader_why": "Diversified partnerships can broaden access to critical minerals, industrial capabilities and technology-security coordination.",
+      "reader_more": "It identifies the limits of G7 cooperation under transatlantic tensions and points to industrial, technological and trade partnerships with middle powers. It also discusses coordination on critical minerals, export controls and Chinese overcapacity.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "The EU should rely on a diversified, multilayered network of alliances rather than treating the G7 as its sole economic-security platform.",
+        "method_or_basis": "Policy analysis of the G7, transatlantic relations, supply-chain resilience and prospective partnerships.",
+        "qualification": "The piece is a policy recommendation; the proposed partnerships and coordination arrangements are not reported as completed outcomes.",
+        "radar_relevance": "It directly addresses EU economic-security strategy and international partnership choices.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-06-17",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union",
+              "Japan",
+              "South Korea",
+              "Australia",
+              "United Kingdom",
+              "Canada"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The piece is a policy recommendation; the proposed partnerships and coordination arrangements are not reported as completed outcomes.",
+          "text": "The European Policy Centre recommends that the EU build a broader network of industrial and technological partnerships to strengthen economic security.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:96fef00a0c44216d",
+      "source_hash": "8a29f550",
+      "identity_hash": "6deaca341a40780a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/the-eus-financial-security-in-a-shifting-transatlantic-relationship/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/the-eus-financial-security-in-a-shifting-transatlantic-relationship/",
+            "title": "EU financial security and transatlantic dependence",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source directly analyses European financial dependencies and the possibility that financial infrastructure and currencies may be weaponised."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU financial security and transatlantic dependence",
+      "reader_what": "The analysis identifies the EU's dependence on dollar-centred financial flows and infrastructure as an economic-security vulnerability.",
+      "reader_why": "Dependence on external currencies and payment infrastructures may create channels through which political pressure can affect European financial activity.",
+      "reader_more": "It links financial dependence to possible coercion and business-continuity risks. It also discusses vulnerabilities in foreign-currency funding, payment infrastructure and the EU's capacity to withstand a more difficult transatlantic relationship.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "The EU's financial vulnerabilities stem partly from dependence on the dollar-centred system and financial infrastructures it does not fully control.",
+        "method_or_basis": "Analysis of currency, banking and payment-system dependencies.",
+        "qualification": "The analysis identifies exposures and risks; it does not document a specific instance in which the United States has used these dependencies to coerce the EU.",
+        "radar_relevance": "It is a direct assessment of EU financial resilience and economic-security exposure.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.financial_resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-06-02",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union",
+              "United States"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The analysis identifies exposures and risks; it does not document a specific instance in which the United States has used these dependencies to coerce the EU.",
+          "text": "The analysis identifies the EU's dependence on dollar-centred financial flows and infrastructures as a potential economic-security vulnerability.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:4e9937e3cd358302",
+      "source_hash": "9d48e635",
+      "identity_hash": "5aa07d5f1d5c002e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/strengthening-supply-chain-resilience-in-the-age-of-economic-security/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/strengthening-supply-chain-resilience-in-the-age-of-economic-security/",
+            "title": "Strengthening Korea–EU supply-chain resilience",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source is a substantive analysis of supply-chain vulnerabilities and the economic-security relationship between the EU and South Korea."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Strengthening Korea–EU supply-chain resilience",
+      "reader_what": "The paper argues that Korea–EU cooperation should improve supply-chain resilience through diversification, upstream capacity and crisis-response coordination.",
+      "reader_why": "Cooperation can expose hidden upstream dependencies and improve the ability to switch suppliers or recover from disruptions.",
+      "reader_more": "It distinguishes exposure, substitutability and recovery speed, showing why import diversification alone does not guarantee resilience. It also identifies shared upstream dependencies and the limits of self-sufficiency policies.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "Supply-chain resilience depends on exposure, substitutability and recovery speed, not simply on the number or geography of direct suppliers.",
+        "method_or_basis": "Policy analysis combined with product-level import evidence for Korea and discussion of EU–Korea industrial complementarities.",
+        "qualification": "The article proposes cooperation priorities; it does not establish that the recommended crisis-response and capacity-building measures have already been implemented.",
+        "radar_relevance": "It directly examines critical supply-chain dependencies and EU–Korea industrial cooperation.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "supply_chain.diversification",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Korea Development Institute authors",
+            "class": "other"
+          },
+          "mechanism": "diversifies",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-07",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union",
+              "South Korea"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The article proposes cooperation priorities; it does not establish that the recommended crisis-response and capacity-building measures have already been implemented.",
+          "text": "The paper recommends EU–South Korea cooperation to diversify supply sources and strengthen upstream industrial capabilities.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:e05d682602a3f827",
+      "source_hash": "ed08784e",
+      "identity_hash": "f3073f2fb7eb86cc",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/south-korean-trade-minister-visits-epc-towards-a-deeper-eukorea-industrial-and-innovation-partnership/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_event_report",
+            "url": "https://www.epc.eu/publication/south-korean-trade-minister-visits-epc-towards-a-deeper-eukorea-industrial-and-innovation-partnership/",
+            "title": "EPC event on EU–Korea industrial and innovation cooperation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_EVENT_OR_PROMOTIONAL",
+        "reason": "The item is an event report and does not provide a substantive evidence product for Strand A."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EPC event on EU–Korea industrial and innovation cooperation",
+      "reader_what": "The page reports a closed-door discussion between the Korean trade minister and the European Policy Centre.",
+      "reader_why": "",
+      "reader_more": "It records broad discussion of trade, industrial cooperation, advanced manufacturing and innovation. It is an event report rather than a substantive evidence-led analysis of economic-security policy or a documented policy decision.",
+      "deep_analysis": {
+        "work_kind": "event report",
+        "research_question": "",
+        "main_finding": "The page summarises a policy discussion about EU–Korea trade and innovation cooperation.",
+        "method_or_basis": "Institutional account of a closed-door event.",
+        "qualification": "The page reports discussion and proposals, not adopted measures or independently assessed outcomes.",
+        "radar_relevance": "A discussion of a potentially relevant partnership is not by itself a substantive economic-security evidence product.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.ets.2026.100080",
+      "source_hash": "9d21429d",
+      "identity_hash": "12661e5aaa8b79b9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "The supplied DOI URL did not open directly."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "DOI search located the matching open-access ScienceDirect article, title, author Erjan Akhmedov and abstract."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page_and_abstract",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2950298526000310",
+            "title": "A logistics trilemma: Assessing transport infrastructure and route viability for Kazakh oil exports to Europe",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The study directly examines EU crude-oil supply routes, infrastructure concentration and diversification under disruption risk."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Kazakh oil export routes and Europe's supply resilience",
+      "reader_what": "The article finds that no single Kazakh oil-export corridor simultaneously offers high capacity, low cost and strong operational resilience.",
+      "reader_why": "Alternative routes can reduce concentration risk, although higher costs and limited scalability constrain their contribution.",
+      "reader_more": "It compares established pipeline routes with the emerging Trans-Caspian corridor. Pipeline routes offer scale and cost advantages but concentrate flows, while alternatives improve flexibility at higher cost and with coordination constraints.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed empirical article",
+        "research_question": "How viable are Kazakhstan's principal crude-oil export routes to the EU?",
+        "main_finding": "The routes involve trade-offs between capacity, cost efficiency and operational resilience; no single route satisfies all three.",
+        "method_or_basis": "Comparative assessment of pipeline and multimodal routes by throughput capacity, transport costs and operational constraints.",
+        "qualification": "The data used are confidential; the article's conclusion is a route-level assessment and does not establish the realised effects of future infrastructure investment.",
+        "radar_relevance": "It addresses a consequential European oil-supply dependency and the resilience of alternative export corridors.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "supply_chain.diversification",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Erjan Akhmedov",
+            "class": "other"
+          },
+          "mechanism": "diversifies",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2026-12",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union",
+              "Kazakhstan"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The data used are confidential; the article's conclusion is a route-level assessment and does not establish the realised effects of future infrastructure investment.",
+          "text": "The article finds that alternative Kazakh oil-export routes can improve flexibility for EU supply but face higher costs, limited scalability and coordination constraints.",
+          "confidence": "high",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:968e17a8e75b398e",
+      "source_hash": "9413c04a",
+      "identity_hash": "60d8553747bd542f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/russia-sanctions-trumps-moment-of-truth/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/russia-sanctions-trumps-moment-of-truth/",
+            "title": "Russia sanctions and the US legislative turn",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source analyses sanctions and tariff leverage affecting Russian energy exports and third-country trade, a direct geoeconomic mechanism with implications for Europe."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Russia sanctions and the US legislative turn",
+      "reader_what": "The brief analyses a US bill expanding sanctions on Russia and authorising conditional tariffs on third-country buyers of Russian energy.",
+      "reader_why": "Tariff threats against third-country buyers could transmit sanctions pressure through energy trade and supply relationships.",
+      "reader_more": "It discusses possible effects on third countries, energy revenues and sanctions evasion. The author cautions that passage by the House does not itself impose tariffs or immediately stop Russian energy exports.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "The US bill would authorise conditional tariffs and broaden sanctions pressure on Russian energy, finance and defence sectors.",
+        "method_or_basis": "Analysis of the legislative text, sanctions targets, Russian fiscal and energy context.",
+        "qualification": "The bill had passed the US House but still required presidential action; the proposed tariffs were not automatic and had not yet been imposed.",
+        "radar_relevance": "The analysis concerns sanctions leverage, Russian energy revenues and the transatlantic economic-security environment.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "sanctions.package",
+          "secondary_objects": [],
+          "actor": {
+            "name": "United States Congress",
+            "class": "third_country"
+          },
+          "mechanism": "sanctions",
+          "direction": "becomes_conditional",
+          "status": "proposed",
+          "status_date": "2026",
+          "scope": {
+            "level": "third_country",
+            "countries": [
+              "United States",
+              "Russia"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The bill had passed the US House but still required presidential action; the proposed tariffs were not automatic and had not yet been imposed.",
+          "text": "A US bill passed by the House would authorise conditional tariffs on countries continuing to purchase large quantities of Russian oil or gas.",
+          "confidence": "medium",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:70bdc4ffcf77e449",
+      "source_hash": "4775ff97",
+      "identity_hash": "ed2b74a7e3ca2f59",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/reframing-the-reset-from-post-brexit-stabilisation-to-strategic-partnership/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_brief",
+            "url": "https://www.epc.eu/publication/reframing-the-reset-from-post-brexit-stabilisation-to-strategic-partnership/",
+            "title": "Reframing the EU–UK strategic relationship",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source links the EU–UK relationship to economic and democratic resilience, technology, trade and strategic cooperation."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Reframing the EU–UK strategic relationship",
+      "reader_what": "The brief argues that the EU and UK need a more systematic partnership on economic resilience, technology, trade and security.",
+      "reader_why": "Coordination can preserve scale and resilience in areas where fragmented EU–UK approaches may weaken shared capabilities.",
+      "reader_more": "It identifies a strategic gap between growing bilateral cooperation and the absence of a sustained EU–UK agenda. It recommends using the summit process to strengthen coordination in areas where European scale and resilience matter.",
+      "deep_analysis": {
+        "work_kind": "policy brief",
+        "research_question": "",
+        "main_finding": "The EU and UK should move beyond post-Brexit stabilisation towards flexible cooperation in strategic areas.",
+        "method_or_basis": "Policy analysis and recommendations for the EU–UK summit process.",
+        "qualification": "The recommendations describe a proposed direction; the brief does not report that a comprehensive strategic partnership has been concluded.",
+        "radar_relevance": "It addresses strategic economic and technological cooperation between the EU and a major European partner.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026",
+          "scope": {
+            "level": "europe",
+            "countries": [
+              "European Union",
+              "United Kingdom"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The recommendations describe a proposed direction; the brief does not report that a comprehensive strategic partnership has been concluded.",
+          "text": "The brief recommends more systematic EU–UK cooperation on economic resilience, technology, trade and regulation.",
+          "confidence": "medium",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:77e73d3e115bf05e",
+      "source_hash": "086697ca",
+      "identity_hash": "c56c86059d1be0c2",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/from-reset-to-integrated-partnership-the-eu-perspective/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/from-reset-to-integrated-partnership-the-eu-perspective/",
+            "title": "From the EU–UK reset to an integrated partnership",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The analysis explicitly connects EU–UK partnership to economic coercion, competitiveness and European strategic resilience."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "From the EU–UK reset to an integrated partnership",
+      "reader_what": "The paper treats closer EU–UK cooperation as strategic amid economic coercion and shared competitiveness pressures.",
+      "reader_why": "Cooperation can address shared exposure to economic coercion and competitiveness pressures while preserving the EU's institutional autonomy.",
+      "reader_more": "It stresses that trust, regulatory alignment and institutional constraints will shape how far the relationship can develop. The paper argues that closer cooperation should not undermine the EU's decision-making autonomy.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "Closer EU–UK cooperation is increasingly a strategic necessity, but institutional and political constraints remain.",
+        "method_or_basis": "EU-side policy analysis of the post-Brexit relationship and possible institutional arrangements.",
+        "qualification": "The piece is an assessment and recommendation; it does not establish that the proposed integrated partnership has been achieved.",
+        "radar_relevance": "The work concerns strategic partnership and resilience in Europe's external economic relations.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026",
+          "scope": {
+            "level": "europe",
+            "countries": [
+              "European Union",
+              "United Kingdom"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The piece is an assessment and recommendation; it does not establish that the proposed integrated partnership has been achieved.",
+          "text": "The paper argues that the EU and UK should develop closer cooperation in response to economic coercion and shared competitiveness pressures.",
+          "confidence": "medium",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:1d34c0472d4c659d",
+      "source_hash": "2752ec79",
+      "identity_hash": "e41a99e040761b54",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/developing-a-new-sanctions-framework-to-counter-migrant-smuggling-and-human-trafficking/; retrieved via reader-facing URL; strongest available package material was abstract_or_landing_page"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_brief",
+            "url": "https://www.epc.eu/publication/developing-a-new-sanctions-framework-to-counter-migrant-smuggling-and-human-trafficking/",
+            "title": "A proposed sanctions framework on migrant smuggling",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The work concerns migration enforcement and human trafficking sanctions rather than European economic security."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "A proposed sanctions framework on migrant smuggling",
+      "reader_what": "The policy brief examines a possible sanctions regime targeting migrant smuggling and human trafficking.",
+      "reader_why": "",
+      "reader_more": "It discusses migration-security concerns and the UK's 2025 regime as a model for possible EU action. The source does not establish a strategic economic-security dependency or a trade, investment, technology or supply-chain mechanism.",
+      "deep_analysis": {
+        "work_kind": "policy brief",
+        "research_question": "",
+        "main_finding": "The brief recommends a dedicated sanctions regime to target individuals and entities involved in migrant smuggling and human trafficking.",
+        "method_or_basis": "Comparative policy analysis of the UK's sanctions regime and possible EU design.",
+        "qualification": "The EU framework is described as under exploration and negotiation, not as an adopted regime.",
+        "radar_relevance": "The subject is migration and law-enforcement policy, not the Radar's economic-security remit.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:43bb54898a7fdac1",
+      "source_hash": "82c6ca02",
+      "identity_hash": "6f5b234961615bce",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/cyber-sanctions-strengthening-euuk-responses-to-cyber-threats/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/cyber-sanctions-strengthening-euuk-responses-to-cyber-threats/",
+            "title": "EU–UK cyber sanctions and economic resilience",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source explicitly connects cyber sanctions with risks to economic stability and recommends EU–UK coordination as part of a geoeconomic response."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU–UK cyber sanctions and economic resilience",
+      "reader_what": "The paper compares EU and UK cyber-sanctions regimes and recommends closer coordination against malicious cyber activity.",
+      "reader_why": "Coordinated sanctions can increase the effectiveness of responses to malicious cyber operations that threaten economic stability.",
+      "reader_more": "It identifies constraints in EU attribution, information sharing, decision-making and enforcement, while describing stronger operational integration in the UK system. It links cyber threats to economic stability and democratic institutions.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "The EU and UK have complementary cyber-sanctions capabilities, but coordination on attribution, intelligence and enforcement could be strengthened.",
+        "method_or_basis": "Comparative analysis of EU and UK cyber-sanctions frameworks and policy recommendations.",
+        "qualification": "The paper proposes improvements; it does not report that the recommended coordination measures have been adopted.",
+        "radar_relevance": "It connects cyber threats, economic stability and sanctions coordination in the EU–UK relationship.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "sanctions.package",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union and United Kingdom",
+            "class": "european_system"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026",
+          "scope": {
+            "level": "europe",
+            "countries": [
+              "European Union",
+              "United Kingdom"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The paper proposes improvements; it does not report that the recommended coordination measures have been adopted.",
+          "text": "The paper recommends stronger EU–UK coordination on cyber sanctions, attribution, intelligence sharing and enforcement.",
+          "confidence": "medium",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:d7d6dba206ffde03",
+      "source_hash": "7a9ac112",
+      "identity_hash": "5b7e11dbb348b4fb",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/celis-update-on-investment-screening-and-economic-security-november-2025/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_research_update",
+            "url": "https://celis.institute/celis-update-on-investment-screening-and-economic-security-november-2025/",
+            "title": "Investment screening and economic security: November 2025",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source is a substantive monitoring report on FDI screening and economic-security instruments across Europe."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Investment screening and economic security: November 2025",
+      "reader_what": "The update records Cyprus's first comprehensive FDI-screening law and other European investment-screening developments.",
+      "reader_why": "Screening can give authorities visibility over foreign acquisitions in sectors tied to critical infrastructure, technology and essential inputs.",
+      "reader_more": "The Cyprus law introduces prior notification and approval for certain non-EU/EEA/Swiss investments in sensitive sectors, including critical infrastructure, technologies, energy and raw materials. The update also tracks developments in France, the Netherlands and EU policy.",
+      "deep_analysis": {
+        "work_kind": "policy monitoring report",
+        "research_question": "",
+        "main_finding": "Cyprus adopted a comprehensive FDI-screening law covering investments in sensitive sectors and strategic inputs.",
+        "method_or_basis": "Country-by-country monitoring of investment-screening laws, filings and policy developments.",
+        "qualification": "The update is a dated monitoring snapshot; the Cyprus framework's entry into force was scheduled for 2 April 2026.",
+        "radar_relevance": "It documents the spread and implementation of European investment-screening mechanisms.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Republic of Cyprus",
+            "class": "member_state"
+          },
+          "mechanism": "screens",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2025-11-14",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Cyprus"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The update is a dated monitoring snapshot; the Cyprus framework's entry into force was scheduled for 2 April 2026.",
+          "text": "Cyprus adopted its first comprehensive FDI-screening law, covering certain non-EU/EEA/Swiss investments in sensitive sectors.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:e91d0d51cac01ff4",
+      "source_hash": "9dc5a923",
+      "identity_hash": "099e1e9712c1550f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/wp-content/uploads/2025/10/CELIS_Non-Paper_10-2025.pdf; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "first_party_pdf",
+            "url": "https://celis.institute/wp-content/uploads/2025/10/CELIS_Non-Paper_10-2025.pdf",
+            "title": "State Capital in the Age of Economic Security: Strategic Investment Funds Between Industrial Policy and Investment Screening",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source directly addresses state capital, strategic investment funds and investment screening as economic-security instruments."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "State Capital in the Age of Economic Security: Strategic Investment Funds Between Industrial Policy and Investment Screening"
+        },
+        "unset": [],
+        "reason": "The first-party PDF title page gives the full title; the scanner label was a shortened descriptive title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "State capital and strategic investment funds",
+      "reader_what": "The CELIS paper examines strategic investment funds as instruments between industrial policy and investment screening.",
+      "reader_why": "State investment can support strategic industrial capacity, while screening and governance determine how capital affects control and openness.",
+      "reader_more": "It situates state capital within the wider economic-security debate and examines how investment funds can support strategic industries while raising questions about ownership, control and openness.",
+      "deep_analysis": {
+        "work_kind": "policy research paper",
+        "research_question": "",
+        "main_finding": "The paper analyses strategic investment funds as a state-capital instrument at the intersection of industrial policy and investment screening.",
+        "method_or_basis": "Policy and legal analysis in the CELIS economic-security non-paper series.",
+        "qualification": "The paper is an analytical contribution; its discussion does not imply that every European state fund operates under the same mandate or screening model.",
+        "radar_relevance": "It addresses the relationship between public capital, strategic industries and investment-security governance.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "finance.strategic_investment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Simon Sharghi-Erdmosa",
+            "class": "other"
+          },
+          "mechanism": "invests",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025-10-21",
+          "scope": {
+            "level": "europe",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper is an analytical contribution; its discussion does not imply that every European state fund operates under the same mandate or screening model.",
+          "text": "The paper analyses strategic investment funds as state-capital instruments situated between industrial policy and investment screening.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:97b12f2245e07cbd",
+      "source_hash": "793c0247",
+      "identity_hash": "1ff1a7de66f3e3ef",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/wp-content/uploads/2026/12/CELIS_Non-Paper_03-2026.pdf; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "first_party_pdf",
+            "url": "https://celis.institute/wp-content/uploads/2026/12/CELIS_Non-Paper_03-2026.pdf",
+            "title": "Here to Stay: The EU FSR's Third Year – Between Simplification and Enforcement",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The paper is a substantive analysis of an EU instrument designed to address distortions caused by foreign subsidies in the internal market."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Here to Stay: The EU FSR's Third Year – Between Simplification and Enforcement"
+        },
+        "unset": [],
+        "reason": "The first-party PDF title page gives the full title; the scanner label was a shortened descriptive title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The EU Foreign Subsidies Regulation in its third year",
+      "reader_what": "The CELIS paper reviews the EU Foreign Subsidies Regulation during its third year, focusing on simplification and enforcement.",
+      "reader_why": "The regulation provides a mechanism for examining foreign financial contributions that may distort competition in the EU internal market.",
+      "reader_more": "The publication is a conference-related legal analysis of how the FSR is being implemented and how its enforcement is developing. It treats foreign subsidies as a competition and economic-security concern in the EU market.",
+      "deep_analysis": {
+        "work_kind": "legal policy paper",
+        "research_question": "",
+        "main_finding": "The paper reviews the EU Foreign Subsidies Regulation's implementation and the balance between simplification and enforcement.",
+        "method_or_basis": "Legal and policy analysis drawing on the second EU FSR conference.",
+        "qualification": "The source is an analytical review, not an official evaluation by the European Commission.",
+        "radar_relevance": "The FSR is a central EU instrument for addressing foreign subsidies and competitive distortions.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "foreign_subsidies.investigation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "regulates",
+          "direction": "unchanged",
+          "status": "operating",
+          "status_date": "2026",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The source is an analytical review, not an official evaluation by the European Commission.",
+          "text": "The CELIS paper reviews the EU Foreign Subsidies Regulation's enforcement and simplification during its third year.",
+          "confidence": "high",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:24ed348a6dbd75ff",
+      "source_hash": "6afd1e20",
+      "identity_hash": "878b7a8f7e308958",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/wp-content/uploads/2025/10/CELIS_Non-Paper_11-2025.pdf; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "first_party_pdf",
+            "url": "https://celis.institute/wp-content/uploads/2025/10/CELIS_Non-Paper_11-2025.pdf",
+            "title": "Powering Ahead: Investment Screening in Energy Technologies and Renewable Energy Production",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source directly addresses investment screening in energy technologies and renewable-energy production, a strategic European energy-security domain."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Powering Ahead: Investment Screening in Energy Technologies and Renewable Energy Production"
+        },
+        "unset": [],
+        "reason": "The first-party PDF title page gives the full title; the scanner label was a shortened descriptive title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Investment screening in energy technologies",
+      "reader_what": "The CELIS paper examines investment screening in energy technologies and renewable-energy production.",
+      "reader_why": "Screening can help authorities assess whether foreign investment affects control over strategically important energy technologies and production.",
+      "reader_more": "It places screening within the economic-security debate and considers the balance between attracting investment and protecting strategic energy capabilities. The title page identifies it as a 2025 CELIS non-paper.",
+      "deep_analysis": {
+        "work_kind": "policy research paper",
+        "research_question": "",
+        "main_finding": "The paper examines investment screening as a tool for governing foreign investment in energy technologies and renewable-energy production.",
+        "method_or_basis": "Policy analysis associated with the CELIS Forum on Investment Screening.",
+        "qualification": "The paper's title and supplied pages establish the subject; the available excerpt does not support detailed claims about particular screening decisions.",
+        "radar_relevance": "It addresses the protection of strategic energy capabilities while retaining investment openness.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [],
+          "actor": {
+            "name": "CELIS / Tobias Pfeiffer",
+            "class": "other"
+          },
+          "mechanism": "screens",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025-10-21",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The paper's title and supplied pages establish the subject; the available excerpt does not support detailed claims about particular screening decisions.",
+          "text": "The paper examines investment screening in energy technologies and renewable-energy production as an economic-security issue.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:5a319fd680bc9bac",
+      "source_hash": "2cba9975",
+      "identity_hash": "994ff41913ce744f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/publications/non-paper-no-09-2025-to-the-defence-of-defence-investment-screening-and-strategic-autonomy-in-the-eu-defence-sector/; retrieved via reader-facing URL; strongest available package material was abstract_or_landing_page"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_publication_page",
+            "url": "https://celis.institute/publications/non-paper-no-09-2025-to-the-defence-of-defence-investment-screening-and-strategic-autonomy-in-the-eu-defence-sector/",
+            "title": "Foreign investment screening in the EU defence sector",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source directly addresses FDI screening and strategic autonomy in the EU defence sector."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "To the Defence of Defence? Investment Screening and Strategic Autonomy in the EU Defence Sector"
+        },
+        "unset": [],
+        "reason": "The CELIS publication record and supplied abstract identify the full non-paper title; the scanner used a descriptive heading."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Foreign investment screening in the EU defence sector",
+      "reader_what": "The CELIS paper examines how European authorities screen foreign investment in defence while balancing security and openness.",
+      "reader_why": "Screening and mitigation arrangements may help governments manage security risks from foreign takeovers while preserving access to investment.",
+      "reader_more": "It discusses fragmented rules, risk mitigation, cross-border cooperation and strategic autonomy. Its focus is the governance of foreign takeovers and investment in the European defence sector.",
+      "deep_analysis": {
+        "work_kind": "policy research paper",
+        "research_question": "",
+        "main_finding": "The paper analyses investment screening and strategic autonomy in the EU defence sector.",
+        "method_or_basis": "Policy and legal analysis presented as a CELIS non-paper based on a 2025 panel.",
+        "qualification": "The source is an expert policy paper, not an official EU assessment; its recommendations should not be read as adopted policy.",
+        "radar_relevance": "It concerns foreign investment, defence-industrial capacity and security governance.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.defence_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Anna Vlasiuk Nibe",
+            "class": "other"
+          },
+          "mechanism": "screens",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025-10-20",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The source is an expert policy paper, not an official EU assessment; its recommendations should not be read as adopted policy.",
+          "text": "The paper analyses how EU screening authorities manage foreign investment in the defence sector while balancing security and openness.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:0d5a85fcd3a8b362",
+      "source_hash": "da6063c1",
+      "identity_hash": "197e1799798362a2",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/wp-content/uploads/2025/10/CELIS_Non-Paper_08-2025.pdf; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "first_party_pdf",
+            "url": "https://celis.institute/wp-content/uploads/2025/10/CELIS_Non-Paper_08-2025.pdf",
+            "title": "Balancing Innovation and Sovereignty: The Role of FDI Screening and FSR in Shaping Strategic Technologies",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source directly examines two EU economic-security instruments in relation to strategic technologies."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Balancing Innovation and Sovereignty: The Role of FDI Screening and FSR in Shaping Strategic Technologies"
+        },
+        "unset": [],
+        "reason": "The first-party PDF title page gives the full title; the scanner label was a shortened descriptive title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "FDI screening, foreign subsidies and strategic technologies",
+      "reader_what": "The CELIS paper examines how FDI screening and the Foreign Subsidies Regulation shape investment in strategic technologies.",
+      "reader_why": "Screening and subsidy controls can shape who gains access to strategic technology assets and how public support affects competition.",
+      "reader_more": "It frames the issue as a balance between innovation and sovereignty. The supplied PDF identifies the author, non-paper number and economic-security series.",
+      "deep_analysis": {
+        "work_kind": "policy research paper",
+        "research_question": "",
+        "main_finding": "The paper examines the role of FDI screening and the FSR in shaping investment and innovation in strategic technologies.",
+        "method_or_basis": "Policy and legal analysis in the CELIS economic-security non-paper series.",
+        "qualification": "The supplied excerpt establishes the paper's focus and provenance; it does not support detailed conclusions about the effects of individual screening decisions.",
+        "radar_relevance": "It directly addresses EU investment-security and technology-security instruments.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.technology_security",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Francesco Giovanni Lizzi",
+            "class": "other"
+          },
+          "mechanism": "screens",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025-10-16",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The supplied excerpt establishes the paper's focus and provenance; it does not support detailed conclusions about the effects of individual screening decisions.",
+          "text": "The paper analyses how FDI screening and the Foreign Subsidies Regulation shape investment in strategic technologies.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.15407/ingedu2026.59.336",
+      "source_hash": "dbff7d43",
+      "identity_hash": "6f18dda1bef6bc9d",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened https://doi.org/10.15407/ingedu2026.59.336 and the publisher route https://ingedu.org.ua/?page_id=526&lang=en&aid=360; the publisher returned an access error and no article content."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "Searched DOI 10.15407/ingedu2026.59.336 and attempted DOI resolution; no matching bibliographic record or accessible article text was returned. The scanner’s OpenAlex identifier did not yield a readable matching record."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "failed",
+            "note": "Searched the exact English title “Agricultural machinery manufacturing in Ukraine’s national economy: historical stages, production structure and development factors”; no matching publication record was found."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "failed",
+            "note": "Searched the title with Ivan Savchenko, the journal title and 2026; no matching 2026 article was located. Results instead surfaced a different 2025 article by Savchenko and Venger with a different title and DOI."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Searched the journal’s official ingedu.org.ua site and the issuing institute’s publication routes; the supplied publisher page was inaccessible and no matching title was found in the accessible institutional results."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "Ran broader searches using Ukrainian and English title variants, Savchenko plus 2026, journal issue 59 and the DOI suffix; none identified the claimed work. The similar 2025 article is not the same publication."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Third-attempt hard-final pass completed. The DOI and supplied publisher route did not provide a matching bibliographic record or substantive text. Exact-title, author/year, official journal/institutional and Ukrainian/English variant searches found a different 2025 Savchenko article, not the claimed 2026 work. The identity of this assigned record therefore remains unverified."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "A",
+        "reason_code": "SOURCE_IDENTITY_UNVERIFIABLE",
+        "reason": "After the third-attempt hard-final retrieval pass, the claimed 2026 article could not be matched to a publisher or repository record. A different 2025 article by the same author is not a valid substitute."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:312d86df3de544d1",
+      "source_hash": "1d5cbac9",
+      "identity_hash": "28cb55bf033d7953",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/celis-update-on-investment-screening-and-economic-security-october-2025/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_research_update",
+            "url": "https://celis.institute/celis-update-on-investment-screening-and-economic-security-october-2025/",
+            "title": "Investment screening and economic security: October 2025",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source is a substantive monitoring update devoted to investment screening and economic security."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Investment screening and economic security: October 2025",
+      "reader_what": "The update records European investment-screening developments and their relationship to economic security.",
+      "reader_why": "Screening mechanisms provide a route for assessing foreign acquisitions that may affect strategic assets or sectors.",
+      "reader_more": "It provides a dated country-by-country overview of FDI-screening laws, decisions and policy changes. The source is useful as a historical snapshot of the spread of screening mechanisms in Europe.",
+      "deep_analysis": {
+        "work_kind": "policy monitoring report",
+        "research_question": "",
+        "main_finding": "The update tracks investment-screening and economic-security developments across European jurisdictions.",
+        "method_or_basis": "Country-by-country monitoring of legislative, institutional and implementation developments.",
+        "qualification": "The update is a dated snapshot and should not be treated as a current account of each national regime.",
+        "radar_relevance": "It documents the development of European FDI-screening arrangements.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "CELIS Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "screens",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2025-10-11",
+          "scope": {
+            "level": "europe",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The update is a dated snapshot and should not be treated as a current account of each national regime.",
+          "text": "The October 2025 update documents the expansion and implementation of investment-screening arrangements in Europe.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:bbd0997476ae0ca9",
+      "source_hash": "0a1ae889",
+      "identity_hash": "000c62ddcd88133a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/celis-update-on-investment-screening-and-economic-security-september-2025/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_research_update",
+            "url": "https://celis.institute/celis-update-on-investment-screening-and-economic-security-september-2025/",
+            "title": "Investment screening and economic security: September 2025",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source is a substantive monitoring update on European investment screening and economic security."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Investment screening and economic security: September 2025",
+      "reader_what": "The update surveys European investment-screening developments during September 2025.",
+      "reader_why": "Monitoring national screening developments helps identify how European authorities assess foreign investment in sensitive sectors.",
+      "reader_more": "It tracks national measures and institutional developments relevant to FDI screening and economic security. Its role is a historical monitoring record rather than a standalone evaluation of policy effectiveness.",
+      "deep_analysis": {
+        "work_kind": "policy monitoring report",
+        "research_question": "",
+        "main_finding": "The update records investment-screening developments across European jurisdictions.",
+        "method_or_basis": "Country-by-country monitoring of legislative and policy developments.",
+        "qualification": "The update is a dated snapshot; it does not establish the later status or effectiveness of each measure.",
+        "radar_relevance": "It provides historical evidence about the evolution of Europe's investment-security toolbox.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "CELIS Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "screens",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2025-09-07",
+          "scope": {
+            "level": "europe",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The update is a dated snapshot; it does not establish the later status or effectiveness of each measure.",
+          "text": "The September 2025 update documents investment-screening developments across European jurisdictions.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:1069f799196fc1d7",
+      "source_hash": "12a8e41f",
+      "identity_hash": "691ee285fd99f8f4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/wp-content/uploads/2025/06/CELIS_Non-Paper_07-2025.pdf; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "first_party_pdf",
+            "url": "https://celis.institute/wp-content/uploads/2025/06/CELIS_Non-Paper_07-2025.pdf",
+            "title": "EU economic security and the transatlantic shift",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source directly addresses EU economic security and the changing transatlantic context."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU economic security and the transatlantic shift",
+      "reader_what": "The paper examines how changes in the transatlantic relationship affect the EU's economic-security choices.",
+      "reader_why": "A changing US relationship can affect Europe's access to markets, technology and security cooperation.",
+      "reader_more": "It discusses the tension between openness, strategic dependencies and the need for more autonomous European responses. It treats economic security as a policy problem shaped by the changing reliability of external partners.",
+      "deep_analysis": {
+        "work_kind": "policy research paper",
+        "research_question": "",
+        "main_finding": "The paper analyses how the transatlantic shift changes the EU's economic-security environment and policy choices.",
+        "method_or_basis": "Policy analysis in the CELIS economic-security non-paper series.",
+        "qualification": "The paper is an analytical contribution and should not be read as an official EU policy position.",
+        "radar_relevance": "It directly concerns the EU's economic-security strategy and transatlantic dependencies.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.strategy",
+          "secondary_objects": [],
+          "actor": {
+            "name": "CELIS Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025-06-22",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union",
+              "United States"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper is an analytical contribution and should not be read as an official EU policy position.",
+          "text": "The paper analyses how a changing transatlantic relationship affects the EU's economic-security strategy.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:e88d9b703e4d51b9",
+      "source_hash": "e02a9c83",
+      "identity_hash": "9eca013daedf891c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/publications/non-paper-no-05-2025-sovereign-wealth-and-pension-funds-and-investment-screening/; retrieved via reader-facing URL; strongest available package material was abstract_or_landing_page"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_publication_page",
+            "url": "https://celis.institute/publications/non-paper-no-05-2025-sovereign-wealth-and-pension-funds-and-investment-screening/",
+            "title": "Sovereign wealth funds, pension funds and FDI screening",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The publication directly addresses investment screening and the security implications of foreign capital."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Sovereign wealth funds, pension funds and FDI screening",
+      "reader_what": "The CELIS paper examines how sovereign wealth and pension funds intersect with foreign-investment screening.",
+      "reader_why": "Investment screening can help assess whether ownership and control arrangements create security risks in strategic sectors.",
+      "reader_more": "It considers the relationship between long-term capital, foreign ownership and national-security review. The subject is directly connected to the governance of investment in strategically sensitive sectors.",
+      "deep_analysis": {
+        "work_kind": "policy research paper",
+        "research_question": "",
+        "main_finding": "The paper examines sovereign wealth and pension funds in relation to FDI screening.",
+        "method_or_basis": "Policy and legal analysis in the CELIS economic-security non-paper series.",
+        "qualification": "The available page is an abstract-level description; it establishes the subject but does not support detailed claims about particular fund transactions.",
+        "radar_relevance": "It addresses the intersection of foreign capital and European investment-security governance.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "CELIS Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "screens",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025-04-28",
+          "scope": {
+            "level": "europe",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The available page is an abstract-level description; it establishes the subject but does not support detailed claims about particular fund transactions.",
+          "text": "The paper examines how sovereign wealth and pension funds intersect with foreign-investment screening.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:6fd93abedddc8abd",
+      "source_hash": "3a8bac21",
+      "identity_hash": "7fb373a0c6508912",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/wp-content/uploads/2025/04/CELIS_Non-Paper_02-2025.pdf; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "first_party_pdf",
+            "url": "https://celis.institute/wp-content/uploads/2025/04/CELIS_Non-Paper_02-2025.pdf",
+            "title": "Investment screening in EU candidate countries",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source directly concerns investment screening in EU candidate countries and the extension of security-related investment controls beyond current members."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Investment screening in EU candidate countries",
+      "reader_what": "The CELIS paper examines investment-screening frameworks in countries seeking EU membership.",
+      "reader_why": "Screening in candidate countries may affect the consistency of security review across the wider European economic area.",
+      "reader_more": "It provides historical context on how candidate countries approach foreign investment and strategic assets. This is relevant to the gradual alignment of economic-security practices around the EU.",
+      "deep_analysis": {
+        "work_kind": "policy research paper",
+        "research_question": "",
+        "main_finding": "The paper analyses investment-screening frameworks in EU candidate countries.",
+        "method_or_basis": "Comparative policy analysis in the CELIS economic-security non-paper series.",
+        "qualification": "Candidate-country regimes are not equivalent to EU membership rules, and the paper should not be read as evidence of full harmonisation.",
+        "radar_relevance": "It addresses the geographic extension and alignment of European investment-security practices.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "CELIS Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "screens",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2025-04-28",
+          "scope": {
+            "level": "associated_country",
+            "countries": [
+              "EU candidate countries"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "Candidate-country regimes are not equivalent to EU membership rules, and the paper should not be read as evidence of full harmonisation.",
+          "text": "The paper compares investment-screening frameworks in EU candidate countries as part of the wider European economic-security landscape.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:0fb85dc648516671",
+      "source_hash": "c15b196c",
+      "identity_hash": "153ff443b40e264e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://celis.institute/publications/non-paper-no-04-2025-investment-screening-in-the-defence-sector-promoting-national-security-and-neoliberalism/; retrieved via reader-facing URL; strongest available package material was abstract_or_landing_page"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_publication_page",
+            "url": "https://celis.institute/publications/non-paper-no-04-2025-investment-screening-in-the-defence-sector-promoting-national-security-and-neoliberalism/",
+            "title": "Investment screening in defence: security and openness",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The publication directly addresses investment screening in the defence sector and the balance between security and openness."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Investment screening in defence: security and openness",
+      "reader_what": "The CELIS paper examines the tension between national-security screening and openness to investment in the defence sector.",
+      "reader_why": "Screening may help manage risks to defence capabilities while imposing conditions on access to investment.",
+      "reader_more": "It considers how investment controls may protect defence-related capabilities while also affecting competition and access to capital. The subject is directly relevant to European defence-industrial security.",
+      "deep_analysis": {
+        "work_kind": "policy research paper",
+        "research_question": "",
+        "main_finding": "The paper analyses foreign-investment screening in defence as a balance between national security and market openness.",
+        "method_or_basis": "Policy and legal analysis in the CELIS economic-security non-paper series.",
+        "qualification": "The available publication page gives an abstract-level account; it does not establish the effect of screening on actual defence investment flows.",
+        "radar_relevance": "It addresses foreign investment and security governance in a strategic industrial sector.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.defence_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "CELIS Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "screens",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025-04-28",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The available publication page gives an abstract-level account; it does not establish the effect of screening on actual defence investment flows.",
+          "text": "The paper examines investment screening in defence as a means of balancing national security and openness.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:01563ddaca6b0b8d",
+      "source_hash": "6144fb92",
+      "identity_hash": "1f08457b471e124f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://ore.eu/article/view/902/version/1564; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_page",
+            "url": "https://ore.eu/article/view/902/version/1564",
+            "title": "Stakeholder perspectives on EU critical-materials and battery regulation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source is a substantive research article about EU regulatory frameworks for critical raw materials and battery innovation, both strategic economic-security domains."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Stakeholder perspectives on EU critical-materials and battery regulation",
+      "reader_what": "The article examines stakeholder perspectives on EU rules affecting critical raw materials, battery innovation and recycling.",
+      "reader_why": "Regulatory choices can influence the development, recycling and supply security of materials and batteries used in strategic industries.",
+      "reader_more": "It discusses how regulatory frameworks shape innovation and industrial practice across these connected areas. The article provides evidence about the policy environment for materials and battery value chains.",
+      "deep_analysis": {
+        "work_kind": "peer-reviewed research article",
+        "research_question": "",
+        "main_finding": "The article analyses stakeholder perspectives on EU regulatory frameworks for critical raw materials, battery innovation and recycling.",
+        "method_or_basis": "Research article published in Open Research Europe; substantive web text supplied from the publication.",
+        "qualification": "Stakeholder perspectives describe perceived regulatory effects and should not be treated as a complete evaluation of policy outcomes.",
+        "radar_relevance": "It addresses the regulatory conditions shaping critical-materials and battery value chains in Europe.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "materials.critical_raw",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Research authors",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025-04-14",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "Stakeholder perspectives describe perceived regulatory effects and should not be treated as a complete evaluation of policy outcomes.",
+          "text": "The article analyses stakeholder perspectives on EU regulation affecting critical raw materials, battery innovation and recycling.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:dd6c03c95f7a7f3d",
+      "source_hash": "f69b1c81",
+      "identity_hash": "b9d2134dfd61cfac",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.ecb.europa.eu/pub/legal-research/legal-research-programme/html/index.en.html; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_institutional_page",
+            "url": "https://www.ecb.europa.eu/pub/legal-research/legal-research-programme/html/index.en.html",
+            "title": "European Central Bank Legal Research Programme",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_GENERIC_PROGRAMME_PAGE",
+        "reason": "The item is a general research-programme page and does not provide a substantive economic-security evidence product."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European Central Bank Legal Research Programme",
+      "reader_what": "The page describes the European Central Bank's legal research programme.",
+      "reader_why": "",
+      "reader_more": "It is a general institutional programme page rather than a substantive study or report on a specific economic-security issue. The supplied text does not establish a strategic dependency, policy instrument or current development relevant to the Radar.",
+      "deep_analysis": {
+        "work_kind": "institutional programme page",
+        "research_question": "",
+        "main_finding": "The page outlines the ECB's legal research programme and related activities.",
+        "method_or_basis": "Institutional programme description.",
+        "qualification": "No substantive economic-security analysis or relevant policy development is presented in the inspected page.",
+        "radar_relevance": "A legal research programme is not by itself a Strand A economic-security evidence product.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:14e2bc72e3df039c",
+      "source_hash": "62c7bee7",
+      "identity_hash": "442fc5258d433f43",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/turning-the-tide-towards-open-economic-security-ten-reflections/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/turning-the-tide-towards-open-economic-security-ten-reflections/",
+            "title": "Towards open economic security: ten reflections",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The paper directly addresses the design of an EU economic-security model and the trade-off between protection and openness."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Towards open economic security: ten reflections",
+      "reader_what": "The paper argues for an open economic-security approach that protects strategic interests without abandoning international cooperation.",
+      "reader_why": "A calibrated approach can address strategic vulnerabilities while retaining the benefits of trade and international partnerships.",
+      "reader_more": "It presents ten reflections on how the EU might balance resilience, openness and strategic autonomy. The source is a substantive policy analysis rather than an official EU strategy.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "The paper argues for an open economic-security model that combines strategic protection with continued international cooperation.",
+        "method_or_basis": "Ten-part policy reflection on the EU's economic-security strategy and instruments.",
+        "qualification": "The paper offers policy arguments and recommendations, not an adopted EU policy framework.",
+        "radar_relevance": "It is directly concerned with the EU's economic-security toolbox and its relationship to openness.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.strategy",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "mixed",
+          "status": "proposed",
+          "status_date": "2025",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The paper offers policy arguments and recommendations, not an adopted EU policy framework.",
+          "text": "The paper advocates an open economic-security approach that combines strategic protection with international cooperation.",
+          "confidence": "medium",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:16ef4775fc61fa78",
+      "source_hash": "8c82315d",
+      "identity_hash": "dac1bdd6c3c86503",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/towards-a-european-economic-security-model/; retrieved via reader-facing URL; strongest available package material was abstract_or_landing_page"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/towards-a-european-economic-security-model/",
+            "title": "Towards a European economic security model",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source directly analyses the EU's economic-security toolbox and proposes a specific institutional mechanism to address strategic dependencies and coercion."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Towards a European economic-security model",
+      "reader_what": "The brief proposes an EU-level security override for threats to economic security.",
+      "reader_why": "A common supranational mechanism could reduce divergent national responses to economic coercion and strategic dependencies.",
+      "reader_more": "It proposes a supranational 'security override' that would be evidence-based, proportionate and transparently governed. The brief contrasts this with fragmented national measures and the Single Market Emergency Instrument.",
+      "deep_analysis": {
+        "work_kind": "policy brief",
+        "research_question": "",
+        "main_finding": "The brief proposes an EU-level security override that would allow restrictions on openness when economic security is directly threatened.",
+        "method_or_basis": "Institutional and policy analysis of the Single Market, EU competences and economic-security instruments.",
+        "qualification": "The security override is a policy proposal, not an existing EU competence or adopted instrument.",
+        "radar_relevance": "It directly addresses the design and coordination of the EU's economic-security toolbox.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.toolbox_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2025-12-03",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "advocacy",
+          "qualification": "The security override is a policy proposal, not an existing EU competence or adopted instrument.",
+          "text": "The brief proposes an EU-level security override for cases where evidence shows that economic security is directly threatened.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:a83bcb05b3208d69",
+      "source_hash": "ebc83076",
+      "identity_hash": "a752e9456d1a0045",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected matching first-party/publisher material at https://www.epc.eu/publication/the-economics-of-economic-security/; retrieved via reader-facing URL"
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "institutional_policy_analysis",
+            "url": "https://www.epc.eu/publication/the-economics-of-economic-security/",
+            "title": "The economics of economic security",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bibliographic identity was matched to the cited publisher, issuing body or institutional record; the substantive source text was read and used for the decision."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The source is a substantive policy analysis of the EU's economic-security agenda and its economic trade-offs."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The economics of economic security",
+      "reader_what": "The paper examines the economic foundations and trade-offs involved in European economic-security policy.",
+      "reader_why": "Economic-security measures can reduce exposure to disruption or coercion but may also raise costs and weaken the benefits of openness.",
+      "reader_more": "It discusses the costs and benefits of reducing dependencies, strengthening resilience and maintaining openness. It treats economic security as a question involving economic efficiency as well as strategic risk.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "The paper analyses the economic rationale and trade-offs involved in economic-security policy.",
+        "method_or_basis": "Economic and policy analysis of dependencies, resilience and openness.",
+        "qualification": "The paper provides an analytical framing; it does not measure the realised effects of a single EU instrument.",
+        "radar_relevance": "It directly addresses the economic logic of European economic-security policy.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.risk_assessment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2025",
+          "scope": {
+            "level": "eu",
+            "countries": [
+              "European Union"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper provides an analytical framing; it does not measure the realised effects of a single EU instrument.",
+          "text": "The paper analyses the economic trade-offs involved in reducing strategic dependencies while maintaining openness.",
+          "confidence": "medium",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM3RXT2NwbXpKZnN6Mm9Ec2NHVnY2ZGV6anBsTkVRcDJDUGt0MDRVN2JpYU0wenFNNm5Cd0J0MEJXSkhCdWgwbUN2R003d0Z0NjFsR2JRbEJBWHdlYlhhdjhoT2tkLWJnaTFIeFYzRV9jV3ZLb2R1V2NsV0xRNGkwWGVORFJGdkhOS055ZmZJOEhjMi0yNllXM05VcU14V1JqUDB6ZXQwSThxSzU5WGhtU0x5ZHFWVkdMLWZNOGEwcUZMZk8wWV9aRW9rbUdOcnhQWXRTdldyanI?oc=5",
+      "source_hash": "6e29d14b",
+      "identity_hash": "24b26c49eb3738a9",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened the supplied Google News RSS article URL; it did not resolve to a reader-facing Table.Media article or expose substantive text."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "This is presented as a news/briefing item rather than a scholarly publication; no DOI is supplied or applicable."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "failed",
+            "note": "Searched the exact composite headline “Chinese AI for Europe’s defense + When artificial intelligence becomes emotional comfort”; no matching Table.Media article or edition was located."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "failed",
+            "note": "Searched the headline with Table.Media, Table.Briefings and the date 1 December 2026; no matching author, edition or publication record surfaced."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Searched Table.Media’s indexed publisher material for “Chinese AI for Europe’s defense” and “emotional comfort”; no matching article or briefing page was found."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "Ran separate searches for the distinctive Chinese-AI/European-defence phrase and the emotional-comfort phrase, including spelling variants; no independent copy, publisher record or identifiable original article was located."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Third-attempt hard-final pass completed. The supplied Google News item is a composite headline attributed to Table.Media, but the RSS URL did not expose the underlying source. Exact-title, phrase-variant, date/publisher and official Table.Media searches did not identify a matching article or briefing. The claimed source identity and content remain unverified."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "C",
+        "reason_code": "SOURCE_IDENTITY_UNVERIFIABLE",
+        "reason": "The Google News RSS record could not be resolved to a matching Table.Media article or briefing after the hard-final retrieval pass; the headline alone is insufficient to verify the claimed development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    }
+  ]
+}
