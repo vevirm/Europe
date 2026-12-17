@@ -1,0 +1,2668 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261217T103449Z-314f7f8ee36b",
+  "results": [
+    {
+      "record_key": "link:https://egmontinstitute.be/app/uploads/2026/12/Mouctar-Bah_Policy_Brief_425.pdf?type=pdf",
+      "source_hash": "092fbe2c",
+      "identity_hash": "0c563e02d38b6e54",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied first-party document URL https://egmontinstitute.be/app/uploads/2026/12/Mouctar-Bah_Policy_Brief_425.pdf?type=pdf; the retrieved text matches the assigned work."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Searched the exact title “Africa and Europe Should Lead the Afro-Eurasian Corridor”; Egmont’s publication page returned the matching brief."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Searched Mouctar Bah plus Egmont Policy Brief 425 and December 2026; the publisher record confirmed author, date and title."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://egmontinstitute.be/africa-and-europe-should-lead-the-afro-eurasian-corridor/",
+            "title": "Africa and Europe Should Lead the Afro-Eurasian Corridor",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_pdf",
+            "url": "https://egmontinstitute.be/app/uploads/2026/12/Mouctar-Bah_Policy_Brief_425.pdf?type=pdf",
+            "title": "Egmont Policy Brief 425 – Africa and Europe Should Lead the Afro-Eurasian Corridor",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The first-party Egmont PDF and matching publication page confirm the work, author, date and its analysis of EU-Africa trade, investment and local manufacturing."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The Egmont policy brief directly analyses EU-Africa trade, investment, manufacturing and supply-chain partnerships, and advances a concrete economic-partnership agenda."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Africa and Europe Should Lead the Afro-Eurasian Corridor",
+          "authors": "Mouctar Bah"
+        },
+        "unset": [],
+        "reason": "The first-party Egmont publication page and PDF identify the actual brief title and Mouctar Bah as author; the scanner had indexed the archive heading and Egmont Institute as author."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Africa and Europe as co-architects of an Afro-Eurasian corridor",
+      "reader_what": "The brief urges a joint EU-Africa economic corridor built around trade, investment, manufacturing and connected transport routes.",
+      "reader_why": "The proposal links African value-added production with European markets, capital and supply-chain interests.",
+      "reader_more": "The author argues that Europe remains Africa’s largest trading partner but is losing ground as Chinese manufacturing investment expands. He recommends building on the AfCFTA, AU Agenda 2063 and the EU Global Gateway, while treating African partners as equal designers rather than recipients. The brief is an advocacy-led policy argument, not an evaluation of an implemented corridor.",
+      "deep_analysis": {
+        "work_kind": "Think-tank policy brief",
+        "research_question": "How should Africa and Europe respond to changing trade, investment and manufacturing patterns across the Afro-Eurasian landmass?",
+        "main_finding": "The author argues that Africa and Europe should jointly develop a long-term economic corridor that connects trade, investment, manufacturing and transport infrastructure.",
+        "method_or_basis": "Policy analysis drawing on cited EU trade figures, Chinese and Russian investment examples, UNCTAD investment data and demographic projections.",
+        "qualification": "The brief is an advocacy-led proposal; its suggested corridor and six steps are recommendations, not an implemented policy or demonstrated outcome.",
+        "radar_relevance": "It directly addresses EU external economic partnerships, trade exposure, investment and manufacturing shifts in Africa, all relevant to Europe’s economic-security relationships.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Mouctar Bah",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The brief is an advocacy-led proposal; its suggested corridor and six steps are recommendations, not an implemented policy or demonstrated outcome.",
+          "text": "Mouctar Bah argues that Africa and Europe should jointly shape an Afro-Eurasian economic corridor linking trade, investment and manufacturing.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.54648/eerr2026036",
+      "source_hash": "b5eb46fe",
+      "identity_hash": "c85b942effd0eba1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "Opened supplied DOI https://doi.org/10.54648/eerr2026036; the browser could not retrieve the DOI redirect directly."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Searched DOI 10.54648/eerr2026036; Kluwer’s European Foreign Affairs Review record matched the assigned title and journal."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Searched the exact title in quotation marks; the Kluwer publisher record returned the matching article and its abstract."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "matched",
+            "note": "Searched the title with Malena Britz, Anna Södersten and 2026; the publisher record matched the article identity, but no separate full-text copy surfaced."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "Checked the Kluwer article page and searched for a university or author repository copy; the publisher exposes an abstract and purchase access, not an open full text."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Searched the DOI, title fragments and PDF/full-text variants; results led back to the same publisher abstract, with no lawful substantive copy located."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "The DOI and Kluwer publisher listing confirm the title, journal and article identity. The available abstract outlines a scenario-based legal analysis, but the full article remains inaccessible after the recorded retrieval routes."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The article’s identity is confirmed by its DOI and publisher record, but only an abstract is accessible; the full analysis could not be substantiated."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.jdec.2026.11.002",
+      "source_hash": "1d8a9545",
+      "identity_hash": "6961c96efe24a1b5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The DOI URL did not open directly in the browser; the DOI was then matched to the cached article PDF."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI lookup matched the article title and authors to OpenAlex work W7252065957 and its cached PDF."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search returned the matching Scilit bibliographic record with the same four authors and DOI."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7252065957.pdf",
+            "title": "Implementing blockchain for supply chain resilience: Challenges and insights from European business organisations",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The cached article PDF identifies the four authors, DOI and Journal of Digital Economy publication and provides the abstract, seven-case methodology and findings."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The seven-company study examines general blockchain implementation barriers, not a strategic European dependency, critical supply chain or economic-security policy mechanism."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Blockchain adoption barriers in seven European firms",
+      "reader_what": "Seven German and Dutch firms face organisational, data-sharing and integration barriers to blockchain-enabled supply-chain resilience.",
+      "reader_why": "",
+      "reader_more": "The study uses seven case companies, semi-structured interviews and documents collected between September 2023 and February 2024. It identifies financial and organisational constraints, information-sharing reluctance, privacy concerns, employee resistance and data-quality problems. Its subject is general organisational technology adoption rather than a strategic supply-chain dependency or EU economic-security instrument.",
+      "deep_analysis": {
+        "work_kind": "Empirical organisational case study",
+        "research_question": "What challenges do organisations face when adopting blockchain for supply-chain resilience, and how can they address them?",
+        "main_finding": "The study identifies internal and external barriers to blockchain adoption and proposes organisational, technological and collaborative responses.",
+        "method_or_basis": "Seven case studies in Germany and the Netherlands using semi-structured interviews, documents and supplementary communications.",
+        "qualification": "The findings concern seven firms in Germany and the Netherlands and describe implementation conditions; they do not establish that blockchain adoption has improved strategic supply security.",
+        "radar_relevance": "The paper concerns general business technology adoption and supply-chain management; it does not centre on a critical input, strategic dependency, cross-border coercion or EU economic-security policy.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.clsr.2026.106381",
+      "source_hash": "073be549",
+      "identity_hash": "fe821242b89b0e9b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matched the ScienceDirect article record for Computer Law & Security Review 62 (September 2026), article 106381."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search returned the ScienceDirect publisher page and the same DOI, title and author."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2212473X26001227",
+            "title": "Cloud sovereignty and contestability: what role for the EU Digital Markets Act and the Data Act?",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_pdf",
+            "url": "https://content.openalex.org/works/W7203463628.pdf",
+            "title": "Cloud sovereignty and contestability: what role for the EU Digital Markets Act and the Data Act?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher page confirms the open-access article, author, journal, volume, date and DOI; the supplied repository PDF contains substantive analysis of cloud concentration, DMA gatekeeper rules and Data Act portability/interoperability."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The article directly analyses EU cloud sovereignty, hyperscaler dependence and the use of the Digital Markets Act and Data Act to improve contestability."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Cloud sovereignty and EU competition rules",
+      "reader_what": "The article examines whether the DMA and Data Act can reduce hyperscaler lock-in and strengthen European cloud contestability.",
+      "reader_why": "Cloud concentration can constrain European firms’ autonomy, innovation capacity and control over foundational digital infrastructure.",
+      "reader_more": "Kalpana Tyagi treats cloud as foundational infrastructure rather than ordinary outsourced IT. She argues that Amazon, Microsoft and Google’s ecosystem control creates lock-in and sovereignty concerns, and evaluates a flexible DMA gatekeeper approach alongside Data Act portability and interoperability duties. The article offers a legal and normative analysis, not evidence that these rules have already reduced market concentration.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed legal analysis",
+        "research_question": "How can EU competition and data law address the structural power of global cloud hyperscalers?",
+        "main_finding": "The article argues that cloud should be assessed as part of a hyperscaler-controlled digital ecosystem and that the DMA and Data Act could support contestability and sovereignty.",
+        "method_or_basis": "Doctrinal and normative legal analysis of cloud market structure, DMA gatekeeper concepts and Data Act portability/interoperability obligations.",
+        "qualification": "The contribution is a legal and normative assessment of potential regulatory effects; it does not demonstrate that the DMA or Data Act has already reduced hyperscaler dependence.",
+        "radar_relevance": "It directly addresses EU control over foundational cloud infrastructure and the regulatory tools available to reduce strategic digital dependence.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [
+            "digital.governance"
+          ],
+          "actor": {
+            "name": "Kalpana Tyagi",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-08-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The contribution is a legal and normative assessment of potential regulatory effects; it does not demonstrate that the DMA or Data Act has already reduced hyperscaler dependence.",
+          "text": "Kalpana Tyagi argues that hyperscaler control of cloud ecosystems creates sovereignty risks and assesses EU legal tools to improve contestability.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://ecfr.eu/wp-content/uploads/2026/12/Mightier-than-the-sword-The-EU8217s-legal-armoury-against-US-tech-coercion-v2.pdf",
+      "source_hash": "ac792c31",
+      "identity_hash": "b9bc4fe2b62d4ebd",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied ECFR PDF; its title, author and December 2026 date match the assigned policy brief."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located ECFR’s matching publication page with the full policy brief and summary."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/",
+            "title": "Mightier than the sword: The EU’s legal armoury against US tech coercion",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_pdf",
+            "url": "https://ecfr.eu/wp-content/uploads/2026/12/Mightier-than-the-sword-The-EU8217s-legal-armoury-against-US-tech-coercion-v2.pdf",
+            "title": "Mightier than the sword: The EU’s legal armoury against US tech coercion",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "ECFR’s publication page and PDF match the assigned work and provide the full policy analysis, including the 65-instrument catalogue and its discussion of US pressure on EU law, officials and democratic processes."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The ECFR policy brief directly analyses US technological coercion, European digital dependencies and the EU legal and economic-security instruments available in response."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Mightier than the sword: The EU’s legal armoury against US tech coercion",
+          "authors": "José Ignacio Torreblanca"
+        },
+        "unset": [],
+        "reason": "ECFR’s first-party publication page identifies José Ignacio Torreblanca as author and gives the title without the scanner-added organisation suffix."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The EU’s legal response to US tech coercion",
+      "reader_what": "The brief catalogues 65 EU legal instruments and argues that Europe needs clearer triggers, ownership and resolve to use them.",
+      "reader_why": "Dependence on US technology can become leverage over EU regulation, sovereignty and democratic processes.",
+      "reader_more": "José Ignacio Torreblanca argues that US pressure operates across EU digital rules, the officials who enforce them and European democratic processes. The brief inventories 65 existing legal instruments and distinguishes tools already controlled by the Commission, national authorities or courts from measures requiring Council agreement. Its proposed response is a coordinated political strategy, not a claim that every listed instrument has been activated.",
+      "deep_analysis": {
+        "work_kind": "Think-tank policy brief",
+        "research_question": "How can the EU use its existing legal instruments to respond to US technological and political coercion?",
+        "main_finding": "The brief argues that the EU has a substantial legal toolkit but lacks agreed triggers, clear institutional ownership and political readiness to use it against coercion.",
+        "method_or_basis": "Legal and policy analysis cataloguing 65 EU instruments and assessing decision-makers, procedures and possible uses across three fronts of pressure.",
+        "qualification": "The paper is a policy argument and instrument inventory; many recommended responses are proposals, and the catalogue does not mean all tools have been deployed.",
+        "radar_relevance": "It directly addresses coercion arising from European technology dependence and the EU’s economic-security, digital-regulatory and legal response capacity.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "coercion.incident",
+          "secondary_objects": [
+            "digital.sovereignty"
+          ],
+          "actor": {
+            "name": "United States administration",
+            "class": "third_country"
+          },
+          "mechanism": "coerces",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2026-12-15",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The paper is a policy argument and instrument inventory; many recommended responses are proposals, and the catalogue does not mean all tools have been deployed.",
+          "text": "The brief argues that the US administration is using European technology dependencies to pressure the EU over its digital rules.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://cdn.ceps.eu/2026/12/2026-20-ERCC-EU-Korea-energy-cooperation-no2-formatted.pdf",
+      "source_hash": "1c160f6f",
+      "identity_hash": "cc75eec07193dc8a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied CEPS PDF; its title and report content match the assigned document."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact-title search located the CEPS publication page, which confirms the title, author and 15 December 2026 publication date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.ceps.eu/ceps-publications/nuclear-power-in-koreas-evolving-electricity-system-and-market/",
+            "title": "Nuclear power in Korea’s evolving electricity system and market",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_pdf",
+            "url": "https://cdn.ceps.eu/2026/12/2026-20-ERCC-EU-Korea-energy-cooperation-no2-formatted.pdf",
+            "title": "Nuclear power in Korea’s evolving electricity system and market",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The CEPS publisher page confirms Gustavo Quintana Cabrera, date and that this is part two of a study on EU-Korea nuclear-industry cooperation. The report itself frames reliable low-carbon electricity as an economic-security and competitiveness issue for both Korea and the EU."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Although Korea-centred, the CEPS analysis is explicitly the second part of an EU-Korea nuclear-industry cooperation study and addresses energy security and industrial competitiveness in both economies."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Nuclear power in Korea’s evolving electricity system and market",
+          "authors": "Gustavo Quintana Cabrera"
+        },
+        "unset": [],
+        "reason": "The CEPS publication page gives the exact title and names Gustavo Quintana Cabrera as author; the scanner had appended the publisher name to the title and listed CEPS as author."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Korean nuclear power and EU-Korea energy cooperation",
+      "reader_what": "The report analyses Korea’s nuclear electricity market and uses EU experience to inform energy-policy exchange and cooperation.",
+      "reader_why": "Affordable, reliable low-carbon electricity is treated as a determinant of industrial competitiveness and economic security in both regions.",
+      "reader_more": "The analysis describes Korea’s nuclear fleet, electricity-market design, renewable integration and implications for nuclear operations and revenues. It compares Korea’s reforms with EU experience and presents the report as a basis for structured EU-Korea policy exchange. The scope is electricity aspects of nuclear energy; thermal uses are excluded, and the report’s views are the author’s.",
+      "deep_analysis": {
+        "work_kind": "Think-tank in-depth analysis",
+        "research_question": "How are changes in Korea’s electricity system and market affecting nuclear generation, and what can EU experience contribute to policy exchange?",
+        "main_finding": "The report argues that electricity-market reform and renewable integration will shape nuclear plant operations and revenues, with lessons for both Korea and the EU.",
+        "method_or_basis": "Policy analysis of Korea’s electricity mix, nuclear fleet, market rules and reform proposals, using EU market experience as a comparative reference.",
+        "qualification": "The report focuses on Korea’s electricity system and electricity aspects of nuclear energy; it is part two of an EU-Korea cooperation study and does not evaluate a completed bilateral policy outcome.",
+        "radar_relevance": "It links EU-Korea nuclear-industry cooperation and policy exchange to reliable low-carbon electricity, energy-system resilience and European industrial competitiveness.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [
+            "partnership.like_minded_coordination"
+          ],
+          "actor": {
+            "name": "Gustavo Quintana Cabrera",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-15",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The report focuses on Korea’s electricity system and electricity aspects of nuclear energy; it is part two of an EU-Korea cooperation study and does not evaluate a completed bilateral policy outcome.",
+          "text": "The CEPS analysis assesses how nuclear generation and electricity-market reform affect energy security and industrial competitiveness in Korea and the EU.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-practical-agenda-for-us-brazil-trade-and-investment-beyond-tariffs/",
+      "source_hash": "fd310ae2",
+      "identity_hash": "7990dc755821ecc3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied Atlantic Council issue brief; the page provides the full text, author list and 14 December 2026 date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-practical-agenda-for-us-brazil-trade-and-investment-beyond-tariffs/",
+            "title": "A practical agenda for US-Brazil trade and investment—beyond tariffs",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Atlantic Council page confirms the three authors and shows that the analysis is centred on US-Brazil trade and investment; the EU-Mercosur reference is a short example of Brazilian export growth."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The brief is principally a US-Brazil trade agenda; the EU-Mercosur agreement appears only as a brief example and is not the work’s substantive European subject."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "US-Brazil trade agenda, not a European economic-security study",
+      "reader_what": "The brief recommends ways to improve US-Brazil trade and investment, with a passing reference to EU-Mercosur trade.",
+      "reader_why": "",
+      "reader_more": "The issue brief draws on private roundtables, research and consultations to propose a renewed US-Brazil trade agenda. It discusses critical minerals, supply chains and sectoral cooperation between Washington and Brasília. The EU-Mercosur agreement appears only as an example of Brazil’s partner diversification, not as a central subject.",
+      "deep_analysis": {
+        "work_kind": "Think-tank policy brief",
+        "research_question": "",
+        "main_finding": "The brief recommends a more positive US-Brazil trade and investment agenda, including cooperation in strategic sectors.",
+        "method_or_basis": "Policy analysis based on private expert roundtables, research and individual consultations.",
+        "qualification": "The paper’s main subject is bilateral US-Brazil relations; its EU-Mercosur reference is incidental and does not provide substantive analysis of European exposure or policy.",
+        "radar_relevance": "It does not meet Strand A because the European connection is peripheral rather than a central economic-security relationship.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/19436149.2026.2770307",
+      "source_hash": "860166e0",
+      "identity_hash": "50b7290245eda9e3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied DOI URL did not open directly; the DOI lookup matched the cached OpenAlex PDF."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI matched the title, author Rasim Koç and Middle East Critique publication details in the cached PDF."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7249642054.pdf",
+            "title": "Cyprus at the Crossroads: Political Equality, Israeli Strategy, and the Securitization of the Eastern Mediterranean",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The cached article PDF identifies the title, author, journal, DOI and publication date and contains the article’s analysis of Cyprus’s division, EU accession, hydrocarbons and regional security alignments."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The article analyses Cyprus’s division, political equality and Eastern Mediterranean securitisation; it does not substantively examine European economic-security dependencies or policy tools."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Cyprus division and Eastern Mediterranean securitisation",
+      "reader_what": "The article argues that incompatible understandings of political equality and regional security alignments have entrenched Cyprus’s division.",
+      "reader_why": "",
+      "reader_more": "The article traces failed reunification efforts, competing political narratives and the effects of EU accession without settlement. It also discusses hydrocarbon discoveries and regional security alignments, but these are part of a broader political-security argument rather than an analysis of European economic security.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed political science article",
+        "research_question": "",
+        "main_finding": "The article argues that incompatible conceptions of political equality and competing regional alignments have reinforced the division of Cyprus.",
+        "method_or_basis": "Historical and political analysis of Cyprus’s division, failed negotiations and Eastern Mediterranean security developments.",
+        "qualification": "The paper’s central subject is the Cyprus settlement and regional securitisation; it does not analyse EU energy dependencies, strategic infrastructure, trade exposure or an economic-security policy instrument.",
+        "radar_relevance": "Its European connection is political and geopolitical, not a substantive European economic-security subject under Strand A.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1017/bhj.2026.10075",
+      "source_hash": "ffc385b1",
+      "identity_hash": "f0f629ea6a56e5d7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI resolves to Cambridge University Press’s open-access article page, matching the title and authors."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact-title search located the Cambridge publisher page and the full article text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.cambridge.org/core/journals/business-and-human-rights-journal/article/surveillance-for-sale-the-hidden-costs-of-privatised-ai-in-antitrafficking/2FF66303CBBD811DAC59B2EAA7268594",
+            "title": "Surveillance for Sale: The Hidden Costs of Privatised AI in Anti-Trafficking",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Cambridge University Press confirms the title, authors, journal and 14 December 2026 online date; the open-access article analyses private AI vendors in anti-trafficking enforcement and gaps in legal accountability."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The article is a human-rights and business-accountability analysis of AI in anti-trafficking enforcement, not a study of European economic security or strategic technology dependencies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Private AI and accountability in anti-trafficking",
+      "reader_what": "The article identifies accountability gaps when private vendors build AI systems used by public authorities in anti-trafficking enforcement.",
+      "reader_why": "",
+      "reader_more": "It compares deployments in the United States, India, Wales, Senegal and China and assesses legal routes under the UN Guiding Principles, EU AI Act, withdrawn AI Liability Directive and Council of Europe Convention. Its focus is corporate accountability and human rights, not European economic-security capacity.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed business-and-human-rights article",
+        "research_question": "",
+        "main_finding": "The article argues that private vendors and public authorities share responsibility for AI-enabled anti-trafficking surveillance, while existing legal routes leave accountability gaps.",
+        "method_or_basis": "Legal analysis of documented deployments and four potential accountability routes.",
+        "qualification": "The article’s central subject is human rights and corporate accountability in anti-trafficking enforcement; EU law is one part of the legal analysis, not a central economic-security mechanism.",
+        "radar_relevance": "It does not meet Strand A because it does not concern strategic European dependencies, industrial capacity, economic coercion or an EU economic-security policy toolbox.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.aprep.2026.100012",
+      "source_hash": "a7c28d77",
+      "identity_hash": "81767d67d5f1bd6e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the Elsevier article record for Acta Psychologica Reports, article 100012."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI and publisher record match the title and eight listed authors; the publisher page provides the full article text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://doi.org/10.1016/J.APREP.2026.100012",
+            "title": "Responsible AI adoption across industries: Ethical challenges, organisational readiness, and human-centric governance in finance, HR, and healthcare",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Elsevier article record confirms the title, authors, journal and DOI and provides the full qualitative cross-sector analysis, including its datasets and findings."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The study examines general organisational AI ethics and readiness across finance, HR and healthcare; it does not address strategic European technology control or economic-security policy."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Responsible AI adoption across three sectors",
+      "reader_what": "The study identifies organisational readiness, data governance, explainability and human oversight as central conditions for responsible AI adoption.",
+      "reader_why": "",
+      "reader_more": "It synthesises 67 published interviews and speeches from Italian financial institutions, five US healthcare interviews and HR ethics literature. It proposes a four-pillar governance framework. European banking and EU regulation are discussed, but the study is not centred on strategic economic-security dependencies or EU technology policy.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed qualitative cross-sector study",
+        "research_question": "",
+        "main_finding": "The study argues that organisational readiness and governance, rather than technical capability alone, determine responsible AI adoption across finance, HR and healthcare.",
+        "method_or_basis": "Qualitative synthesis of public interviews and speeches from Italian financial institutions, five US healthcare interviews and a critical review of HR AI literature.",
+        "qualification": "The study’s purpose is general responsible-AI governance; its EU AI Act and GDPR references do not make strategic technology security or European economic security the central subject.",
+        "radar_relevance": "It does not meet Strand A because it is a generic organisational AI-adoption study rather than a substantive economic-security work.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.cose.2026.105126",
+      "source_hash": "70875ab6",
+      "identity_hash": "b2880dc7f6460d64",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the open-access ScienceDirect article in Computers & Security, volume 171, article 105126."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact-title search returned the publisher article page with the same authors, DOI, abstract and empirical findings."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0167404826003020",
+            "title": "Operationalizing cybersecurity controls in defence procurement contracts: An empirical study and governance integration model",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7203828569.pdf",
+            "title": "Operationalizing cybersecurity controls in defence procurement contracts: An empirical study and governance integration model",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Elsevier publisher page and matching OpenAlex PDF confirm the article identity and provide its 368-contract content analysis, findings and proposed Contractual Cybersecurity Integration Model."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The empirical study examines cybersecurity gaps in a Member State’s defence procurement supply chain and proposes an enforceable contract-governance model aligned with NIS2 and other standards."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Cybersecurity clauses in Slovenian defence procurement",
+      "reader_what": "Only 4.3% of 368 Slovenian defence procurement contracts contain explicit information-security clauses; the study proposes a contract-based model.",
+      "reader_why": "Defence procurement contracts can translate cybersecurity standards into enforceable safeguards across a strategically important supply chain.",
+      "reader_more": "Only 4.3% of contracts contained explicit information-security clauses and 4.6% addressed malware protection, while 67% focused primarily on personnel vetting. The proposed model translates established cybersecurity controls into enforceable procurement clauses with monitoring and sanctions. The evidence is specific to Slovenian defence procurement and does not measure actual incident reduction.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical defence-supply-chain cybersecurity study",
+        "research_question": "",
+        "main_finding": "The study identifies weak contractual embedding of technical cybersecurity controls in Slovenian defence procurement and proposes a seven-domain contractual integration model.",
+        "method_or_basis": "Structured content analysis of 368 publicly available Slovenian Armed Forces procurement contracts, followed by development of the Contractual Cybersecurity Integration Model aligned with NIST, ISO/IEC and NIS2 frameworks.",
+        "qualification": "The study analyses 368 publicly available Slovenian Armed Forces procurement contracts; its findings describe contractual clauses, not observed cyber incidents or measured improvements in operational security.",
+        "radar_relevance": "It provides direct evidence about a Member State’s defence-supply-chain cybersecurity governance and a model for making security requirements enforceable in procurement contracts.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.supply_resilience",
+          "secondary_objects": [
+            "defence.production_capacity"
+          ],
+          "actor": {
+            "name": "Mihael Plevnik and Borut Jereb",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "contracts",
+          "status": "observation",
+          "status_date": "2026-08-20",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Slovenia"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "The study analyses 368 publicly available Slovenian Armed Forces procurement contracts; its findings describe contractual clauses, not observed cyber incidents or measured improvements in operational security.",
+          "text": "The study finds that only 4.3% of 368 Slovenian Armed Forces procurement contracts contain explicit information-security clauses.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.businesseurope.eu/publications/circular-economy-act-a-step-towards-streamlining-single-market-rules/",
+      "source_hash": "6ecc5275",
+      "identity_hash": "5665e98eeeeb5f5b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied BusinessEurope publication page; it contains the organisation’s reaction to the Commission’s newly published Circular Economy Act proposal."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_statement",
+            "url": "https://www.businesseurope.eu/publications/circular-economy-act-a-step-towards-streamlining-single-market-rules/",
+            "title": "Circular Economy Act: A step towards streamlining Single Market rules",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "BusinessEurope’s page confirms the organisation’s statement and the subject of the Commission proposal; the text is a brief stakeholder reaction rather than an analytical report."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The page is a short BusinessEurope reaction to a Commission proposal, not a completed evidence-led assessment of European economic security or industrial resilience."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "BusinessEurope reacts to the Circular Economy Act proposal",
+      "reader_what": "BusinessEurope welcomes proposed harmonisation of national extended-producer-responsibility rules and calls for predictable circular-economy rules.",
+      "reader_why": "",
+      "reader_more": "The statement says that the proposal could support a larger market for secondary raw materials, but it offers no independent evidence, assessment of supply dependencies or analysis of strategic material security. It is a stakeholder position rather than a completed research product.",
+      "deep_analysis": {
+        "work_kind": "Stakeholder reaction / advocacy statement",
+        "research_question": "",
+        "main_finding": "BusinessEurope welcomes the proposed Circular Economy Act and calls for harmonised, predictable rules to support circularity and secondary raw-material markets.",
+        "method_or_basis": "Short public statement by BusinessEurope Director General Markus J. Beyrer reacting to the Commission proposal.",
+        "qualification": "The page is a stakeholder reaction, not a completed evidence-led study or substantive assessment of an EU economic-security instrument; it does not itself establish policy effects or strategic-material outcomes.",
+        "radar_relevance": "It does not satisfy the evidence-product and central economic-security requirements for Strand A.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.businesseurope.eu/publications/quality-jobs-act-harmful-new-constraints-undermine-the-creation-of-quality-jobs-in-europe/",
+      "source_hash": "9e0e5d9c",
+      "identity_hash": "8165942a1fd42e27",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied BusinessEurope publication page; it contains the organisation’s statement responding to the Commission’s Quality Jobs Act proposal."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_statement",
+            "url": "https://www.businesseurope.eu/publications/quality-jobs-act-harmful-new-constraints-undermine-the-creation-of-quality-jobs-in-europe/",
+            "title": "Quality Jobs Act: harmful new constraints undermine the creation of quality jobs in Europe",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The BusinessEurope page confirms the proposal being criticised and the organisation’s statement; it is a stakeholder reaction, not an independent analysis."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The page is a short employer-association reaction to a proposed labour and algorithmic-management initiative, not an evidence-led study of economic security or strategic technology dependencies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "BusinessEurope criticises the proposed Quality Jobs Act",
+      "reader_what": "BusinessEurope argues that proposed subcontracting and algorithmic-management rules could increase burdens on employers.",
+      "reader_why": "",
+      "reader_more": "The statement objects to proposed constraints on subcontracting, HR-data processing and algorithmic management under the proposed Quality Jobs Act. It is an employer-association advocacy statement and does not provide empirical evidence of effects on productivity, investment or European resilience.",
+      "deep_analysis": {
+        "work_kind": "Stakeholder reaction / advocacy statement",
+        "research_question": "",
+        "main_finding": "BusinessEurope argues that the Commission’s proposal could increase business burdens and hamper technology deployment.",
+        "method_or_basis": "Short public statement by BusinessEurope President Maciej Witucki reacting to the Commission proposal.",
+        "qualification": "The page is a stakeholder position rather than a completed evidence-led assessment of economic security, technology dependence or industrial resilience.",
+        "radar_relevance": "It does not meet the substantive evidence and economic-security relevance threshold for Strand A.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://rhg.com/wp-content/uploads/2026/06/Solar-Manufacturing-in-Asia-at-a-Crossroads-1.pdf",
+      "source_hash": "223a2d3e",
+      "identity_hash": "8f1274307c4fd125",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied Rhodium Group PDF; the title, authors and 25 June 2026 date match the assigned report."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://rhg.com/wp-content/uploads/2026/06/Solar-Manufacturing-in-Asia-at-a-Crossroads-1.pdf",
+            "title": "Solar Manufacturing in Asia at a Crossroads",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Rhodium Group PDF identifies Hannah Pitt, Shweta Movalia and Khushi Jain and contains the full analysis of Chinese investment, Southeast Asian capacity and Indian solar manufacturing."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The report analyses solar manufacturing investment and trade measures in Asia and the United States; it does not substantively assess European supply dependencies or EU policy."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Solar manufacturing shifts in Asia",
+      "reader_what": "The report analyses Chinese investment, overcapacity and US trade measures affecting solar manufacturing in Southeast Asia and India.",
+      "reader_why": "",
+      "reader_more": "It uses Rhodium’s Clean Investment Monitor data to examine investment and manufacturing capacity across Asian solar supply chains. Europe is mentioned as one of the regions outside the report’s main focus, but the analysis does not assess EU exposure, policy or diversification choices.",
+      "deep_analysis": {
+        "work_kind": "Research / policy report",
+        "research_question": "",
+        "main_finding": "The report finds that US trade measures have shifted Chinese solar investment geographically rather than necessarily creating independent alternatives to Chinese supply.",
+        "method_or_basis": "Analysis of Clean Investment Monitor data and recent tariff and investment developments in Southeast Asia and India.",
+        "qualification": "The paper’s substantive focus is Asian and US solar manufacturing; it does not provide a central European economic-security analysis or assess EU supply-chain dependencies.",
+        "radar_relevance": "Its European reference is peripheral, so it does not qualify for Strand A.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.82088/iaicom2655",
+      "source_hash": "0c5ecbb6",
+      "identity_hash": "542b6973dc5d9c6b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI lookup matched the IAI publication page and its full text under the same title and author."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.iai.it/en/publications/c05/lower-tariffs-higher-carbon-costs-can-eu-india-trade-deal-and-cbam-coexist",
+            "title": "Lower Tariffs, Higher Carbon Costs: Can The EU-India Trade Deal and CBAM Coexist?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The IAI publication page and supplied text identify Gero Dasbach and provide the full model-based analysis of the EU-India FTA and CBAM across 22 sectors."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The IAI analysis directly models the interaction between the EU-India FTA and CBAM and quantifies the trade and emissions effects for both partners."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU-India FTA and CBAM: modelled effects",
+      "reader_what": "The model finds the FTA’s trade gains largely survive CBAM, while Indian steel bears most carbon-border costs.",
+      "reader_why": "It tests how EU trade and carbon-border rules interact with India’s industrial and supply-chain position.",
+      "reader_more": "Using country- and industry-level trade, tariff and emissions data across 22 sectors, the author models the FTA and CBAM together. The model estimates that India’s EU exports rise by $17 billion under the FTA, while CBAM alone reduces exports by $2.4 billion; it estimates a small additional emissions reduction when both policies operate together. The paper argues that the Commission should assess trade and climate measures jointly.",
+      "deep_analysis": {
+        "work_kind": "Policy research / quantitative modelling paper",
+        "research_question": "",
+        "main_finding": "The model finds that the EU-India FTA and CBAM are largely compatible in aggregate, but the CBAM cost is concentrated in Indian steel and depends on two implementation terms left open in the FTA.",
+        "method_or_basis": "Quantitative model using EU27-India trade, tariff and carbon-emissions data across 22 sectors, running the FTA and CBAM jointly.",
+        "qualification": "The results are model-based estimates, not observed post-implementation effects; the two CBAM implementation terms for Indian steel remained open.",
+        "radar_relevance": "It directly analyses the interaction of EU trade policy and carbon-border measures with a major external partner, including supply-chain and industrial effects.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [
+            "trade.market_access",
+            "green.circular_economy"
+          ],
+          "actor": {
+            "name": "Gero Dasbach",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The results are model-based estimates, not observed post-implementation effects; the two CBAM implementation terms for Indian steel remained open.",
+          "text": "The model finds that the EU-India FTA’s trade gains largely remain when CBAM is applied, while the carbon-border cost falls mainly on Indian steel.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.businesseurope.eu/wp-content/uploads/2026/12/2026-12-16-EU-India-Agreement-Towards-a-new-era.pdf",
+      "source_hash": "2581fe32",
+      "identity_hash": "d879d6587ddbd9a4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied BusinessEurope PDF; the six-page position paper matches the title and December 2026 date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_pdf",
+            "url": "https://www.businesseurope.eu/wp-content/uploads/2026/12/2026-12-16-EU-India-Agreement-Towards-a-new-era.pdf",
+            "title": "EU-India Agreement: Towards a New Era",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The BusinessEurope PDF provides a six-page position paper on the signed EU-India FTA, including trade shares, market-access provisions, economic projections and its stated geoeconomic rationale."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The substantive BusinessEurope position paper analyses the EU-India FTA as a geoeconomic partnership, linking market access, diversification, supply-chain resilience and strategic cooperation."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "BusinessEurope frames EU-India FTA as a geoeconomic pillar",
+      "reader_what": "The position paper presents the FTA as a tool for market access, partner diversification and more resilient value chains.",
+      "reader_why": "It assesses a major EU trade partnership through the lens of resilience, diversification and strategic cooperation.",
+      "reader_more": "BusinessEurope argues that the agreement can strengthen EU competitiveness and resilience amid protectionism and great-power competition. It highlights tariff liberalisation, expected export growth, critical raw materials, defence-industrial cooperation and complementary EU-India value chains. The paper also situates the FTA alongside the EU-India Security and Defence Partnership and other Indo-Pacific partnerships.",
+      "deep_analysis": {
+        "work_kind": "Employer-association policy position paper",
+        "research_question": "",
+        "main_finding": "BusinessEurope presents the FTA as a key pillar of EU diversification, market access and strategic partnership with India.",
+        "method_or_basis": "Six-page policy paper using trade statistics, cited economic projections and analysis of the agreement’s market-access, supply-chain and strategic-cooperation provisions.",
+        "qualification": "This is an employer-association position paper; its market and GDP projections are cited estimates and should not be treated as realised outcomes or independent evaluation.",
+        "radar_relevance": "It directly addresses a major EU external economic partnership and the business community’s assessment of its contribution to resilience, diversification and strategic cooperation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [
+            "partnership.like_minded_coordination"
+          ],
+          "actor": {
+            "name": "BusinessEurope",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "This is an employer-association position paper; its market and GDP projections are cited estimates and should not be treated as realised outcomes or independent evaluation.",
+          "text": "BusinessEurope argues that the EU-India FTA can support diversification, resilient value chains and wider strategic cooperation.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.businesseurope.eu/publications/eu-india-free-trade-agreement-business-welcomes-signature-and-calls-for-swift-ratification/",
+      "source_hash": "7d4f07cf",
+      "identity_hash": "b7a55405acb9b10a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied BusinessEurope statement; it contains a short reaction to the EU-India FTA signature and links to a separate position paper."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_statement",
+            "url": "https://www.businesseurope.eu/publications/eu-india-free-trade-agreement-business-welcomes-signature-and-calls-for-swift-ratification/",
+            "title": "EU-India Free Trade Agreement: business welcomes signature and calls for swift ratification",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The BusinessEurope page confirms the association’s reaction but is a short statement that repeats the FTA signature already documented in substantive reporting and the longer position paper."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NON_SUBSTANTIVE_REACTION",
+        "reason": "The page is a brief BusinessEurope welcome statement about the already-reported EU-India FTA signature and adds no substantive analysis or distinct development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "BusinessEurope welcomes EU-India FTA signature",
+      "reader_what": "BusinessEurope welcomes the agreement and calls for swift ratification and implementation.",
+      "reader_why": "",
+      "reader_more": "The statement says the FTA can support economic resilience and trade diversification and calls for implementation. It does not add new terms, evidence or a separate policy action beyond the agreement and the association’s longer position paper.",
+      "deep_analysis": {
+        "work_kind": "Stakeholder reaction / press statement",
+        "research_question": "",
+        "main_finding": "BusinessEurope welcomes the signed FTA and calls for swift ratification and effective implementation.",
+        "method_or_basis": "Short public statement by BusinessEurope President Maciej Witucki.",
+        "qualification": "This is a brief stakeholder reaction to the already-reported FTA signature and does not provide a separate substantive development or evidence product.",
+        "radar_relevance": "The core FTA development is covered by more substantive sources; this statement adds no distinct Radar signal.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.businesseurope.eu/wp-content/uploads/2026/12/2026-12-16-EU-India-Joint-statement.pdf",
+      "source_hash": "a4d83c1e",
+      "identity_hash": "773b235a9afef39b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied BusinessEurope joint-statement PDF; the text names all four signatories and is dated Brussels, 16 December 2026."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_pdf",
+            "url": "https://www.businesseurope.eu/wp-content/uploads/2026/12/2026-12-16-EU-India-Joint-statement.pdf",
+            "title": "European and Indian businesses welcome the signature of the EU-India Free Trade Agreement and call for its swift implementation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The joint statement names BusinessEurope, CII, FICCI and FEBI and records their shared call for swift ratification and implementation of the EU-India FTA."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "A dated joint statement by major European and Indian business associations is a new cross-border coordination signal urging ratification and implementation of the signed FTA."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European and Indian business groups coordinate on FTA rollout",
+      "reader_what": "BusinessEurope, CII, FICCI and FEBI jointly welcomed the EU-India FTA and urged swift ratification and implementation.",
+      "reader_why": "It demonstrates current cross-border business coordination around a major EU trade partnership and the implementation of its provisions.",
+      "reader_more": "The associations describe the agreement as a platform for trade, investment, supply-chain resilience and cooperation in public procurement, digital technologies, innovation, security and the green transition. They call for government-business engagement to help firms use the agreement. The statement is advocacy, not a binding commitment or an assessment of realised gains.",
+      "deep_analysis": {
+        "work_kind": "Joint cross-border business statement",
+        "research_question": "",
+        "main_finding": "Four European and Indian business associations jointly called for rapid ratification and effective implementation of the EU-India FTA.",
+        "method_or_basis": "One-page joint statement issued in Brussels on 16 December 2026 by BusinessEurope, CII, FICCI and FEBI.",
+        "qualification": "The statement is an advocacy signal from business associations, not a binding commitment or evidence that the agreement’s projected economic gains have been realised.",
+        "radar_relevance": "It demonstrates current cross-border business coordination around a major EU trade partnership and the implementation of its provisions.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "BusinessEurope, CII, FICCI and FEBI",
+            "class": "other"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "The statement is an advocacy signal from business associations, not a binding commitment or evidence that the agreement’s projected economic gains have been realised.",
+          "text": "Four European and Indian business associations issued a joint call for swift ratification and implementation of the EU-India FTA.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/17816858261487911",
+      "source_hash": "9ef4ddcd",
+      "identity_hash": "ca055eb4d5b1e678",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the open-access European View article PDF, which identifies Jan Růžička, the journal and 2026 publication details."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact-title search confirms the article title, author and European View publication."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7221753962.pdf",
+            "title": "The EU, artificial intelligence and the politics of more",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The PDF identifies the article, author, DOI and journal and provides the full essay, including its prioritisation framework for digital infrastructure, defence, industrial AI and semiconductors."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The European View essay directly analyses EU strategic autonomy in AI, semiconductors and digital infrastructure and argues for prioritising genuinely non-negotiable dependencies."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "The EU’s AI ambitions and strategic priorities",
+      "reader_what": "The essay argues that Europe should prioritise a short list of truly strategic dependencies rather than declaring every domain strategic.",
+      "reader_why": "It clarifies which digital dependencies matter most for EU strategic autonomy.",
+      "reader_more": "Jan Růžička contrasts EU announcements on chips, industrial AI and the AI Act with the investment and delivery gaps identified by Draghi and Letta. He proposes three tiers: non-negotiables such as digital infrastructure and defence; contested areas where European firms can lead, including industrial AI and semiconductors; and managed interdependence where dependence is negotiated rather than denied.",
+      "deep_analysis": {
+        "work_kind": "Policy essay",
+        "research_question": "",
+        "main_finding": "The author argues that European autonomy requires prioritisation and delivery rather than proliferating strategies and regulatory announcements.",
+        "method_or_basis": "Policy argument drawing on the Draghi and Letta reports, EU policy announcements and comparisons of investment in semiconductors and AI.",
+        "qualification": "This is an opinion essay and strategic prioritisation argument; it does not evaluate realised outcomes from the Chips Act, AI strategy or AI Act delay.",
+        "radar_relevance": "It directly addresses EU control of strategic digital infrastructure, semiconductors and industrial AI and the limits of regulatory ambition without investment and execution.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "goal.strategic_autonomy",
+          "secondary_objects": [
+            "digital.sovereignty",
+            "econsec.technology_security"
+          ],
+          "actor": {
+            "name": "Jan Růžička",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "becomes_conditional",
+          "status": "proposed",
+          "status_date": "2026-10-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "This is an opinion essay and strategic prioritisation argument; it does not evaluate realised outcomes from the Chips Act, AI strategy or AI Act delay.",
+          "text": "Jan Růžička argues that EU strategic autonomy requires prioritising digital infrastructure and defence while managing interdependence in other technologies.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/17480485261511809",
+      "source_hash": "4ef26b5e",
+      "identity_hash": "b410ce0c2cd3be47",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The package supplied this as stored-only with no reader-facing URL or substantive article text."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI 10.1177/17480485261511809 matches the article title, authors and International Communication Gazette record in indexed publication metadata."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located the article metadata and abstract under the same title and journal."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The title search with Giada F.P. Coleandro, Lorenza Villani and 2026 confirms the author pair and 14 December 2026 publication date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "The SAGE DOI landing route was inaccessible; a Zenodo record provides the underlying coded excerpts, but not the article manuscript."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Broader searches located the abstract and a Zenodo dataset describing the 37 coded excerpts; no lawful full-text article copy was found."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_dataset",
+            "url": "https://zenodo.org/records/22961010",
+            "title": "Underlying REPowerEU coded-excerpts dataset",
+            "evidence_used": false
+          },
+          {
+            "kind": "bibliographic_abstract",
+            "url": "https://jrnldaily.com/feed/?date_from=2026-10-19&lang=zh&page=8&scope=all&sort=date&subject_mode=any",
+            "title": "International Communication Gazette article metadata and abstract",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The indexed article metadata confirms the title, authors, journal and date. The Zenodo dataset describes the underlying corpus of 37 excerpts from eight Commission documents, but neither the dataset nor the abstract substitutes for the full article."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The article identity and abstract are confirmed, and its topic is directly relevant to EU energy security, but the full article could not be recovered."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1038/s41597-026-07852-6",
+      "source_hash": "57bc137c",
+      "identity_hash": "268ac2899d1edc37",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied Nature Scientific Data article; it provides the dataset description, methods and UK import records."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.nature.com/articles/s41597-026-07852-6",
+            "title": "A high-resolution species-level dataset of global marine ornamental imports into the United Kingdom",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Nature confirms the article and provides the dataset description, including 287 invoices, 1,664 taxa and the 2018–2019 UK import periods."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The dataset concerns UK imports of ornamental marine species and conservation traceability; it does not concern strategic European economic dependencies or economic-security policy."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "UK marine ornamental import dataset",
+      "reader_what": "The paper provides species-level data on marine ornamental imports into the UK during selected periods in 2018 and 2019.",
+      "reader_why": "",
+      "reader_more": "The authors digitised 287 Heathrow Border Control Post invoices, documenting 1,664 taxa, 82% identified to species level. The dataset supports research on vulnerable species, legal trade and sustainability in the marine aquarium trade.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed data descriptor",
+        "research_question": "",
+        "main_finding": "The work improves species-level traceability for the UK marine aquarium trade but does not examine strategic supply dependencies or economic-security policy.",
+        "method_or_basis": "Digitisation and standardisation of 287 import invoices from Heathrow Border Control Post, covering selected periods in 2018 and 2019.",
+        "qualification": "The dataset concerns ornamental wildlife trade and conservation; it does not address strategic European economic dependencies or economic-security policy.",
+        "radar_relevance": "It is a valuable biodiversity and trade-traceability dataset, but it is outside the economic-security scope of Strand A.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1787/ada964c8-en",
+      "source_hash": "d76097e1",
+      "identity_hash": "40c7d4ebf7180907",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the OECD 2026 Economic Survey and the cached full report PDF, which identifies June 2026 and Volume 2026/17."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-slovak-republic-2026_ada964c8-en.html",
+            "title": "OECD Economic Surveys: Slovak Republic 2026",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_pdf",
+            "url": "https://content.openalex.org/works/W7165517518.pdf",
+            "title": "OECD Economic Surveys: Slovak Republic 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The OECD report identifies its June 2026 publication date and includes a specific recommendation to diversify nuclear-fuel supply because existing Slovak nuclear plants use Russian fuel."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The OECD country survey identifies a concrete Slovak energy dependency on Russian nuclear fuel and recommends diversification as part of the low-carbon transition."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Slovakia’s Russian nuclear-fuel dependency",
+      "reader_what": "The OECD recommends diversifying nuclear-fuel supply because existing Slovak nuclear plants use Russian fuel.",
+      "reader_why": "It documents a specific Slovak dependency on Russian nuclear fuel.",
+      "reader_more": "The survey is a broad assessment of Slovakia’s macroeconomy, productivity, energy transition and public policy. Its energy recommendations include accelerating low-carbon power generation, simplifying deployment procedures and diversifying nuclear-fuel supply away from Russia.",
+      "deep_analysis": {
+        "work_kind": "OECD country economic survey",
+        "research_question": "",
+        "main_finding": "The report identifies Russian nuclear fuel as an existing input dependency for Slovak nuclear plants and recommends diversification, alongside wider energy-transition reforms.",
+        "method_or_basis": "OECD Economic and Development Review Committee country survey, with analysis of macroeconomic performance, energy and climate policy, skills and productivity.",
+        "qualification": "The survey is broad, but the relevant finding is a specific recommendation to diversify nuclear-fuel supply because existing Slovak nuclear plants use Russian fuel; it does not assess supplier alternatives.",
+        "radar_relevance": "It provides high-quality evidence of a Member State’s concrete energy-input dependency and a policy recommendation to reduce exposure to Russian supply.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "dependency.import_concentration",
+          "secondary_objects": [
+            "econsec.energy_transition"
+          ],
+          "actor": {
+            "name": "OECD",
+            "class": "other"
+          },
+          "mechanism": "advocates",
+          "direction": "contracts",
+          "status": "proposed",
+          "status_date": "2026-06-25",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Slovakia"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "The survey is broad, but the relevant finding is a specific recommendation to diversify nuclear-fuel supply because existing Slovak nuclear plants use Russian fuel; it does not assess supplier alternatives.",
+          "text": "The OECD recommends diversifying nuclear-fuel supply because existing Slovak nuclear plants use Russian fuel.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://institutdelors.eu/content/uploads/2026/12/Infographie_Roumania_competitivness_Eisl_A4_EN.pdf",
+      "source_hash": "147fb43a",
+      "identity_hash": "db420b072d34aebb",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied Institut Jacques Delors infographic PDF; its title, author and report framing match the full report screened under Worker B."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_pdf",
+            "url": "https://institutdelors.eu/content/uploads/2026/12/Infographie_Roumania_competitiveness_Eisl_A4_EN.pdf",
+            "title": "Assessing Romania’s Competitiveness: A 2027–2035 Strategic Outlook – infographic",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The infographic carries the same report title, 2027–2035 outlook and Institut Jacques Delors attribution as the full report already screened in Worker B."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "DUPLICATE_WORK",
+        "reason": "This infographic is a visual summary of the same Institut Jacques Delors Romania competitiveness report already screened under Worker B; it is not a separate research work."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "Derivative infographic of the full Romania competitiveness report screened under Worker B (historical:id:5753120beb1f6f24); treated as a separate artifact but dropped because it adds no independent evidence."
+      },
+      "reader_title": "Duplicate infographic for Romania competitiveness report",
+      "reader_what": "This PDF is a visual summary of the same Romania competitiveness report already screened in Worker B.",
+      "reader_why": "",
+      "reader_more": "It repeats the report’s baseline themes, sector map and key challenges, including low-cost competitiveness, fiscal deficits, energy prices and value-chain exposure. It adds no separate research question or evidence beyond the full report.",
+      "deep_analysis": {
+        "work_kind": "Infographic / visual summary",
+        "research_question": "",
+        "main_finding": "The infographic is a derivative summary of the full Institut Jacques Delors report, not a separate evidence product.",
+        "method_or_basis": "Visual condensation of the report’s baseline assessment and 2027–2035 strategic outlook.",
+        "qualification": "The source duplicates the same report title, author and analysis already screened under Worker B.",
+        "radar_relevance": "No separate admission is needed because the full report is already represented in the Worker B results.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.54648/eerr2026041",
+      "source_hash": "1ff88fe6",
+      "identity_hash": "12b226aa7867f472",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied DOI URL did not open directly in the browser."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "The DOI 10.54648/eerr2026041 matches the European Foreign Affairs Review article record and Luigi Lonardo’s title."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact-title publisher record returns the matching abstract on CFSP unanimity and veto costs."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "The publisher abstract identifies Luigi Lonardo and the 2026 European Foreign Affairs Review article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "The Kluwer publisher landing page provides the abstract, but the full article text is not accessible; no repository copy was located."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Broader searches for the title, author and DOI returned the same abstract and no lawful substantive full-text copy."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_abstract",
+            "url": "https://kluwerlawonline.com/journalarticle/European+Foreign+Affairs+Review/31.4/EERR2026041",
+            "title": "The Cost of Unanimity – publisher abstract",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The Kluwer record confirms Luigi Lonardo, title and journal and provides an abstract describing an empirical typology of vetoes and three costs of unanimity. The full article remains inaccessible."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The article identity and abstract are confirmed and the topic may inform EU sanctions capacity, but the full article could not be recovered after the recorded searches."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/13501763.2026.2774259",
+      "source_hash": "b1d46619",
+      "identity_hash": "9737684f5f3ea9ac",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the full Journal of European Public Policy article PDF and identifies Camilla Locatelli and the 14 December 2026 publication date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7250264076.pdf",
+            "title": "United we bargain divided we beg: the quiet politics of technocratic fiscal surveillance in the EMU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The article PDF confirms the title, author, journal, DOI and full comparative case study of France and Italy in EU fiscal surveillance."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The article analyses bargaining power and technocratic fiscal surveillance within EMU; it does not address external economic dependencies or an economic-security policy instrument."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Technocratic bargaining in EU fiscal surveillance",
+      "reader_what": "The article explains how differences in national technocratic capacity shape bargaining power in EU fiscal-rule negotiations.",
+      "reader_why": "",
+      "reader_more": "Using a comparative case study of France and Italy, it argues that low-salience fiscal negotiations reward cohesive technocratic capacity and bureaucratic expertise. The focus is internal EMU fiscal governance rather than strategic dependencies, external coercion or economic-security tools.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed EU governance article",
+        "research_question": "",
+        "main_finding": "The article finds that technocratic capacity is an important bargaining resource in fiscal surveillance, but its analysis is not about economic security.",
+        "method_or_basis": "Comparative case study of France and Italy, drawing on technocratic fiscal politics and quiet-politics frameworks.",
+        "qualification": "The article analyses internal fiscal governance and does not address external economic dependencies, strategic supply chains or an economic-security policy instrument.",
+        "radar_relevance": "It is relevant to EU institutional governance but outside the economic-security scope of this scan.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.ispionline.it/en/publication/when-does-aid-stop-being-developmental-the-geopolitics-of-aid-254193",
+      "source_hash": "e47b4955",
+      "identity_hash": "14ed52a4ba89c20e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied ISPI article page; it provides the full commentary by Stephan Klingebiel and Andy Sumner dated 16 December 2026."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.ispionline.it/en/publication/when-does-aid-stop-being-developmental-the-geopolitics-of-aid-254193",
+            "title": "When Does Aid Stop Being Developmental? The Geopolitics of Aid",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The ISPI page confirms the authors and date and discusses EU Global Gateway, critical-mineral deals, strategic interests and the risk that aid becomes a tool of geopolitical alignment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The ISPI commentary directly examines how geopolitical competition and EU Global Gateway interests are reshaping EU-Africa development cooperation and critical-minerals partnerships."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "When development aid becomes geoeconomic",
+      "reader_what": "The commentary argues that development cooperation is increasingly tied to strategic interests, investment and geopolitical alignment.",
+      "reader_why": "It examines EU-Africa aid and investment as tools of geopolitical partnership.",
+      "reader_more": "It compares the US shift towards bilateral health and trade-linked arrangements with broader donor strategies. It notes that the EU Global Gateway is explicitly linked to EU interests and asks whether critical-mineral deals represent mutual benefit or provider-led extraction. It argues that the EU, Member States and UK can shape standards through the OECD Development Assistance Committee.",
+      "deep_analysis": {
+        "work_kind": "Think-tank policy commentary",
+        "research_question": "",
+        "main_finding": "The authors argue that strategic partnerships can support transformation but may also reward geopolitical alignment or extractive projects at the expense of inclusive development.",
+        "method_or_basis": "Policy commentary on changing aid strategies, private investment, critical minerals, Global Gateway and African partner-country autonomy.",
+        "qualification": "This is a policy commentary on development cooperation; it does not evaluate the delivery or developmental outcomes of the Global Gateway or other investment projects.",
+        "radar_relevance": "It directly addresses the geoeconomic logic of EU-Africa partnerships and the use of development finance and critical-minerals cooperation in strategic competition.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "partnership.global_gateway",
+          "secondary_objects": [
+            "partnership.critical_minerals"
+          ],
+          "actor": {
+            "name": "Stephan Klingebiel and Andy Sumner",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "This is a policy commentary on development cooperation; it does not evaluate the delivery or developmental outcomes of the Global Gateway or other investment projects.",
+          "text": "The authors argue that EU Global Gateway and other aid partnerships increasingly combine development aims with strategic interests, creating risks of extractive or alignment-driven cooperation.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.ispionline.it/en/publication/eu-africa-and-private-investment-a-changing-mindset-254517",
+      "source_hash": "e9a0b4ed",
+      "identity_hash": "1f4cb7889c8b0a44",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied ISPI article page; it provides Domenico Rosa’s full commentary dated 16 December 2026."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.ispionline.it/en/publication/eu-africa-and-private-investment-a-changing-mindset-254517",
+            "title": "EU, Africa and Private Investment: a Changing Mindset",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The ISPI page confirms Domenico Rosa and the publication date and provides the full analysis of private investment, Global Gateway, critical minerals and EU-Africa value chains."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The ISPI article directly analyses the EU-Africa shift towards private investment, productive transformation and mutual strategic interests, including Global Gateway and supply-chain resilience."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU-Africa relations shift towards private investment",
+      "reader_what": "The article argues that EU-Africa relations are moving from aid dependence towards investment, productive transformation and mutual strategic interests.",
+      "reader_why": "It connects EU-Africa investment to local value chains and resilience.",
+      "reader_more": "It discusses the role of Global Gateway, blended finance and private capital in mobilising investment for infrastructure, critical minerals and manufacturing. It argues that projects must create jobs, strengthen local value chains and support resilience rather than simply mobilise capital or secure extraction.",
+      "deep_analysis": {
+        "work_kind": "Think-tank policy commentary",
+        "research_question": "",
+        "main_finding": "The author argues that private investment can strengthen EU-Africa partnerships only if projects generate local productive capacity, jobs and resilient value chains.",
+        "method_or_basis": "Policy analysis of EU-Africa investment relations, Global Gateway, private finance and the shift from donor-recipient to mutual-interest partnerships.",
+        "qualification": "The article is a policy analysis of changing partnership models; its financing examples and expected effects are not an evaluation of completed project outcomes.",
+        "radar_relevance": "It directly examines Europe’s external economic partnership with Africa and the use of private investment to diversify supply chains and support productive transformation.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [
+            "partnership.global_gateway",
+            "partnership.critical_minerals"
+          ],
+          "actor": {
+            "name": "Domenico Rosa",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The article is a policy analysis of changing partnership models; its financing examples and expected effects are not an evaluation of completed project outcomes.",
+          "text": "The article argues that EU-Africa cooperation is shifting towards private investment and productive transformation, but projects must create local capacity and resilient value chains.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://arxiv.org/abs/2612.24057",
+      "source_hash": "a605a30f",
+      "identity_hash": "67eea0e96097ca59",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied arXiv preprint; it provides the full abstract, methods and results for the Debian package-ecosystem study."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://arxiv.org/abs/2612.24057",
+            "title": "Beyond a Bill: Tracing, Mining and Assessing Packages in the Debian Ecosystem",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The arXiv page confirms the authors, date and full paper summary; the study develops software tools for package discovery, dependency tracing and assessment in Debian."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The paper is a software-engineering study of package tracing and risk in the Debian ecosystem; it does not analyse EU strategic technology dependencies or policy."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Tracing software packages in Debian",
+      "reader_what": "The paper develops methods to trace package dependencies and assess package-level properties in the Debian ecosystem.",
+      "reader_why": "",
+      "reader_more": "It introduces a package discovery and mining approach and evaluates dependency and metadata coverage within Debian. The work concerns open-source software engineering and does not examine European policy, critical digital infrastructure or strategic economic dependencies.",
+      "deep_analysis": {
+        "work_kind": "Technical research preprint",
+        "research_question": "",
+        "main_finding": "The paper proposes tooling for understanding Debian packages and their dependencies, not an EU economic-security framework.",
+        "method_or_basis": "Software-engineering methods and empirical evaluation of package metadata and dependency relations in Debian.",
+        "qualification": "The work does not analyse EU strategic technology dependencies, economic-security policy or a European cross-border supply-chain mechanism.",
+        "radar_relevance": "It is a technical software study without a substantive European economic-security connection.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.ispionline.it/en/publication/reshaping-development-cooperation-amid-shifting-agendas-254317",
+      "source_hash": "931c0fa7",
+      "identity_hash": "414c8333e42077d5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied ISPI dossier page; it aggregates multiple separate commentaries on development cooperation and Africa."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_landing_page",
+            "url": "https://www.ispionline.it/en/publication/reshaping-development-cooperation-amid-shifting-agendas-254317",
+            "title": "Reshaping Development Cooperation Amid Shifting Agendas",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The ISPI page identifies itself as a dossier and lists several separately authored commentaries, including the individual articles on aid geopolitics and EU-Africa private investment screened separately."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NON_SUBSTANTIVE_LANDING_PAGE",
+        "reason": "The ISPI page is a dossier landing page aggregating multiple separate commentaries, not a distinct research work; its relevant individual articles are screened separately."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "ISPI development-cooperation dossier page",
+      "reader_what": "The page aggregates several commentaries on aid cuts, private investment and geopolitical competition in development cooperation.",
+      "reader_why": "",
+      "reader_more": "The dossier landing page provides a short overview and links to individual commentaries by different authors. It does not itself constitute a distinct analytical work with a separate research question or findings.",
+      "deep_analysis": {
+        "work_kind": "Dossier / landing page",
+        "research_question": "",
+        "main_finding": "The page is an index for multiple individual commentaries rather than a standalone research product.",
+        "method_or_basis": "Publisher page aggregating multiple commentaries and summaries.",
+        "qualification": "The relevant individual commentaries are screened separately; this landing page adds no distinct evidence or analysis.",
+        "radar_relevance": "It is a navigation page rather than an independent work suitable for admission.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://data.consilium.europa.eu/doc/document/ST-15309-2026-INIT/en/pdf",
+      "source_hash": "882a0cff",
+      "identity_hash": "ab94cb244ba442a6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened the supplied Council Secretariat PDF ST-15309-2026-INIT, dated 6 November 2026; it is addressed to Coreper and guides further work on the IAA."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-15309-2026-INIT/en/pdf",
+            "title": "Council note 15309/26 – Industrial Accelerator Act: Guidance for further work",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The Council note states that the IAA aims to strengthen EU industrial capacity and reduce economic dependencies through harmonised public-funding conditions and low-carbon/Union-origin criteria; it records unresolved negotiations on partner origin and reciprocity."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "The Council working note documents live negotiations over the Industrial Accelerator Act’s Union-origin, partner-origin and low-carbon criteria, explicitly linking public funding to industrial capacity and reduced dependencies."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Proposal for a Regulation establishing a framework of measures for accelerating industrial capacity and decarbonisation in strategic sectors (Industrial Accelerator Act) – Guidance for further work",
+          "date": "2026-11-06",
+          "type": "Council Secretariat note"
+        },
+        "unset": [],
+        "reason": "The Council PDF cover page provides the formal document subject and date; the scanner had used a sentence from the body as the title and a later discovery date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Council negotiates Industrial Accelerator Act criteria",
+      "reader_what": "The Council records support for the IAA but unresolved Union-origin and low-carbon criteria.",
+      "reader_why": "It shows how public funding rules may shape EU industrial capacity and dependencies.",
+      "reader_more": "The 6 November note says the proposal would create EU lead markets for low-carbon steel, aluminium, cement, electric vehicles and net-zero technologies through public procurement and support schemes. It records debate over whether partner-origin rules should include GPA and FTA partners on a reciprocal basis and how economic-security considerations should apply.",
+      "deep_analysis": {
+        "work_kind": "Official Council working note / legislative negotiation",
+        "research_question": "",
+        "main_finding": "The note records broad Member State support for the objective but unresolved choices on partner-origin reciprocity, economic-security conditions and low-carbon methodology.",
+        "method_or_basis": "Council Secretariat guidance for Coreper on the proposed Industrial Accelerator Act, including the third Presidency compromise text and Member State positions.",
+        "qualification": "This is a Council working note guiding further work, not an adopted Industrial Accelerator Act; partner-origin and low-carbon methodologies remained unresolved.",
+        "radar_relevance": "It is a direct, current EU industrial-policy negotiation on using public funds to strengthen strategic production capacity and reduce economic dependencies.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industry.european_preference",
+          "secondary_objects": [
+            "industry.manufacturing_capacity",
+            "trade.market_access"
+          ],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "in_negotiation",
+          "status_date": "2026-11-06",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a Council working note guiding further work, not an adopted Industrial Accelerator Act; partner-origin and low-carbon methodologies remained unresolved.",
+          "text": "The Council note records negotiations over Union-origin and partner-origin criteria for public support and procurement under the proposed Industrial Accelerator Act.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1093/jel/eqag041",
+      "source_hash": "73393eab",
+      "identity_hash": "f35a26ad1722fc25",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the Journal of Environmental Law review essay, published 8 December 2026, and the OpenAlex PDF contains the full review."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7248839179.pdf",
+            "title": "Review essay: environmental leverage as an antidote against inaction",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The PDF identifies Pielpa Ollikainen, the Journal of Environmental Law and the 8 December publication date; it reviews a book on product standards, CBAM and preferential trade agreements."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The review essay directly examines EU and US use of trade-related environmental measures to influence third countries and actors in transnational supply chains."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Environmental standards as geoeconomic leverage",
+      "reader_what": "The review explains how the EU and US use trade-related environmental measures to influence third countries and transnational supply chains.",
+      "reader_why": "It analyses EU trade tools as leverage over external producers and supply chains.",
+      "reader_more": "It summarises Leonelli’s framework of environmental integrity and legitimacy and discusses product standards, carbon-border measures and preferential trade agreements as instruments of environmental leverage. It highlights the need to account for different implementation conditions in third countries.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed review essay",
+        "research_question": "",
+        "main_finding": "The review argues that environmental leverage can influence third-country conduct through market access and supply-chain rules, but must satisfy environmental-integrity and legitimacy requirements.",
+        "method_or_basis": "Critical review of Giulia Claudia Leonelli’s 2026 book, drawing out its conceptual framework and analysis of EU and US trade-related environmental measures.",
+        "qualification": "This is a peer-reviewed review essay of Leonelli’s book, not an original empirical study; it assesses the normative integrity and legitimacy of trade-related environmental leverage.",
+        "radar_relevance": "It analyses the EU’s use of market power and trade instruments to influence external producers and supply chains, a direct geoeconomic mechanism.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [
+            "green.circular_economy"
+          ],
+          "actor": {
+            "name": "Pielpa Ollikainen",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2026-12-08",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "This is a peer-reviewed review essay of Leonelli’s book, not an original empirical study; it assesses the normative integrity and legitimacy of trade-related environmental leverage.",
+          "text": "The review examines how EU product standards, carbon-border measures and preferential trade agreements can influence third-country conduct through market access.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/13501763.2026.2779323",
+      "source_hash": "6494c596",
+      "identity_hash": "79d5a28bf040739b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the Journal of European Public Policy article by Corneliu Bjola, published online 15 December 2026; the OpenAlex PDF contains the abstract and substantive analysis."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "The exact-title search confirms the author, DOI and publisher article record."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/13501763.2026.2779323",
+            "title": "Governing the unverifiable: infrastructural power and the limits of EU regulatory capacity in the quantum transition",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_pdf",
+            "url": "https://content.openalex.org/works/W7252616310.pdf",
+            "title": "Governing the unverifiable: infrastructural power and the limits of EU regulatory capacity in the quantum transition",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher metadata and PDF confirm the article and its theory-testing analysis of post-quantum cryptography migration, verifiability failure and infrastructural lock-in."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The peer-reviewed article directly analyses the gap between EU regulatory power and strategic autonomy in post-quantum cryptography, a critical digital-security transition."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU quantum security and infrastructural dependence",
+      "reader_what": "The article finds that EU rules cannot ensure autonomy when cryptographic implementations remain unverifiable.",
+      "reader_why": "It links post-quantum cryptography to EU digital sovereignty and control of infrastructure.",
+      "reader_more": "Corneliu Bjola develops the concept of infrastructural power and identifies verifiability failure, displacement and asymmetry as mechanisms of lock-in. A structured comparison of the GDPR, DMA, AI Act and post-quantum cryptography shows that regulatory capacity is harder to convert into autonomy when compliance and implementation are not independently observable.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed EU governance article",
+        "research_question": "",
+        "main_finding": "The author argues that post-quantum cryptography exposes a regulatory-infrastructural gap: Europe can set rules but may remain dependent on implementation substrates it cannot verify or readily exit.",
+        "method_or_basis": "Conceptual framework, structured comparison of EU regulatory regimes and theory-testing process tracing of the EU’s post-quantum cryptography transition.",
+        "qualification": "The article uses theory-testing process tracing of the EU post-quantum cryptography transition; its claims concern the verifiability of implementation, not all EU digital regulation.",
+        "radar_relevance": "It directly addresses EU strategic autonomy in a critical cryptographic technology and the limits of regulation without control over implementation infrastructure.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "digital.sovereignty",
+          "secondary_objects": [
+            "digital.infrastructure"
+          ],
+          "actor": {
+            "name": "Corneliu Bjola",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "observation",
+          "status_date": "2026-12-15",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The article uses theory-testing process tracing of the EU post-quantum cryptography transition; its claims concern the verifiability of implementation, not all EU digital regulation.",
+          "text": "The article argues that EU regulatory capacity in post-quantum cryptography is constrained by dependence on implementations whose security Europe cannot independently verify.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/20438869261498240",
+      "source_hash": "a7681b4a",
+      "identity_hash": "ffc36f376c614a7d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "The supplied DOI matches the SAGE teaching case and its full PDF, based on interviews with nine Finnish construction professionals."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://content.openalex.org/works/W7222158139.pdf",
+            "title": "Justifying investments in and navigating barriers to using novel technology: case drone utilization in construction industry",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The PDF confirms the title, authors, DOI and teaching-case methodology based on nine construction-professional interviews in Finland."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The teaching case examines business investment and implementation barriers for drones in construction; it does not address defence, critical infrastructure or strategic European drone capacity."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Drone adoption in the Finnish construction industry",
+      "reader_what": "The teaching case examines how construction firms can justify investment in drones and overcome implementation barriers.",
+      "reader_why": "",
+      "reader_more": "It discusses time and cost savings in construction tasks and organisational, regulatory and technological barriers. The case is based on a literature review and nine interviews with Finnish construction professionals. It does not concern defence drones, critical infrastructure or strategic European drone supply.",
+      "deep_analysis": {
+        "work_kind": "Teaching case",
+        "research_question": "",
+        "main_finding": "The case provides guidance for business investment decisions in construction technology, not a strategic-security assessment.",
+        "method_or_basis": "Literature review and in-depth interviews with nine construction professionals in Finland.",
+        "qualification": "The case concerns commercial construction applications and does not address defence, critical infrastructure or strategic European drone capacity.",
+        "radar_relevance": "It is a useful technology-adoption case but does not meet the economic-security scope.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkk4UE9KUER1VExiUkUtQmFLekVtaHI4RXROLU9xTEV1eVVZdllZa3plNDRzQXJZNS1pSzJSdmpKQTRGRGRHcDRjY1dWVTZkMks5NzhhMmdQX2YxTnBTeDF0R2YwLXFFeXdfQVFYUUdLbF9uMXBNVDJLSG1zZ2l1SG5uSjg3bHBZVmpobElWSko5ZHpqNWlDY09TR2xEUS1jeTlLZ3dUUGdEQnhJWmZWeFIwb0REQWNwNVU0?oc=5",
+      "source_hash": "cf45d277",
+      "identity_hash": "c65baf316b524616",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied Google News RSS URL returned no substantive story text and could not be opened."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "No DOI is identified for this news article."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "limited",
+            "note": "The exact headline is present in the Google News feed metadata, but an exact-title search did not locate accessible Table.Briefings article text."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "limited",
+            "note": "The feed identifies Table.Media and 16 December 2026, but no byline or independently accessible article record was found."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "The likely Table.Media article URL was inaccessible; no accessible publisher copy or official company statement confirming the reported collaboration was located."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Broader searches found Bharat Forge corporate information and its German subsidiary, but not the alleged collaboration or the story’s Russia-related claims."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "news_aggregator_metadata",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkk4UE9KUER1VExiUkUtQmFLekVtaHI4RXROLU9xTEV1eVVZdllZa3plNDRzQXJZNS1pSzJSdmpKQTRGRGRHcDRjY1dWVTZkMks5NzhhMmdQX2YxTnBTeDF0R2YwLXFFeXdfQVFYUUdLbF9uMXBNVDJLSG1zZ2l1SG5uSjg3bHBZVmpobElWSko5ZHpqNWlDY09TR2xEUS1jeTlLZ3dUUGdEQnhJWmZWeFIwb0REQWNwNVU0?oc=5",
+            "title": "Table.Briefings headline and feed metadata",
+            "evidence_used": false
+          },
+          {
+            "kind": "company_background",
+            "url": "https://www.bharatforge.com/AR2026/operational-highlights.html",
+            "title": "Bharat Forge FY2026 operational highlights – company background only",
+            "evidence_used": false
+          }
+        ],
+        "verification_note": "The Google News feed identifies the headline, Table.Media as source and 16 December 2026 as date. The Table.Media article URL is inaccessible, and searches of company and independent sources did not verify the reported collaboration or Russia-related allegations."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "C",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "The Google News feed confirms a Table.Briefings headline and date, but the publisher story and any independent corroboration of the alleged collaboration remain inaccessible."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmtKREk3VkhCbHpYMGI2NFFSQ1pEcGRnZ3JJRVQtUXhnb1ZHWmNFVWdHblNlRnByR3hkQ3Z5VHFGdllxZEpIaWFtR1JFWGpMN3E2WDVuVEh5RHdGdzZTcXZ0NzNLYXhWamI1OGdMc0JHdF82SlY4ZjBFTG1UNlBIWTQ5bHpnazk5RTVfdnBudlN1OXBlX0pCSElfUWtJWTZmcjhXUVpSSG1wTjBqdVNOUGFGUGZIM1E?oc=5",
+      "source_hash": "2f86418f",
+      "identity_hash": "52f5aa9a16cff998",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied Google News RSS URL returned no substantive Reuters story text."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located Reuters’ 15 December 2026 article and a full syndication of the report, confirming the infrastructure and launch timeline."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article",
+            "url": "https://www.reuters.com/business/finance/italian-data-centre-prepares-hackers-europe-builds-digital-euro-2026-12-15/",
+            "title": "Italian data centre prepares for hackers as Europe builds digital euro",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_syndication",
+            "url": "https://www.streetinsider.com/Reuters/Italian%2Bdata%2Bcentre%2Bprepares%2Bfor%2Bhackers%2Bas%2BEurope%2Bbuilds%2Bdigital%2Beuro/27474664.html",
+            "title": "Reuters full-text syndication – Italian data centre prepares for hackers as Europe builds digital euro",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Reuters reports on the Bank of Italy’s Donato Menichella data centre, the ECB payment systems it supports, preparations for digital-euro issuance and the cybersecurity measures being developed."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Reuters reports concrete preparations for digital-euro infrastructure and cybersecurity at the Bank of Italy, linking payment-system resilience to European financial sovereignty."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Digital euro infrastructure prepares for cyber threats",
+      "reader_what": "The Bank of Italy’s data centre is building and securing digital-euro infrastructure as Europe prepares for the 2027 pilot.",
+      "reader_why": "It documents a current EU financial-sovereignty project and the cybersecurity resilience of critical payment infrastructure.",
+      "reader_more": "The centre supports ECB payment systems and TARGET instant transfers. The article highlights reliance on Visa and Mastercard for much of euro-area card payments and describes resilience measures including multiple data-centre regions, backup power, disaster planning, monitoring and cryptoagility.",
+      "deep_analysis": {
+        "work_kind": "Current financial-infrastructure and digital-euro development",
+        "research_question": "",
+        "main_finding": "The article describes ongoing infrastructure and cybersecurity preparation for the digital euro, which is intended to reduce dependence on US payment providers and maintain payments during outages.",
+        "method_or_basis": "Reuters reporting based on visits and interviews at the Bank of Italy’s Donato Menichella centre and ECB/Bank of Italy officials.",
+        "qualification": "The digital euro is not yet live: the article reports that legislation has been agreed, a pilot is planned for September 2027 and launch is targeted for 2029.",
+        "radar_relevance": "It documents a current EU financial-sovereignty project and the cybersecurity resilience of critical payment infrastructure.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "finance.euro_international_role",
+          "secondary_objects": [
+            "digital.sovereignty",
+            "econsec.financial_resilience"
+          ],
+          "actor": {
+            "name": "European Central Bank",
+            "class": "eu_body"
+          },
+          "mechanism": "builds",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-15",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The digital euro is not yet live: the article reports that legislation has been agreed, a pilot is planned for September 2027 and launch is targeted for 2029.",
+          "text": "The ECB and national central banks are preparing digital-euro infrastructure and cybersecurity; the pilot is planned for 2027 and launch for 2029.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
+      "source_hash": "8424df8f",
+      "identity_hash": "b49cc1d7da76c5da",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failure",
+            "note": "The supplied Google News RSS URL returned no substantive Bloomberg story text."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "An exact-title search located Bloomberg’s 14 December 2026 report and Bloomberg Law syndication, confirming the company and export-control removal."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain",
+            "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_syndication",
+            "url": "https://news.bloomberglaw.com/international-trade/china-lifts-sanctions-on-german-company-in-asml-supply-chain-1",
+            "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Bloomberg confirms China’s Ministry of Commerce removed Sindlhauser Materials GmbH from its export-control list; the report links the July restriction to EU Russia sanctions and identifies the company’s role in ASML’s supply chain."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Bloomberg reports that China lifted export restrictions on a German precision-manufacturing supplier in ASML’s semiconductor supply chain, reversing a prior restriction."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "China lifts restrictions on German ASML supplier",
+      "reader_what": "China removed German supplier Sindlhauser from its export-control list, reversing July restrictions affecting ASML’s supply chain.",
+      "reader_why": "It is a concrete change in Chinese export controls affecting a European supplier embedded in a critical semiconductor supply chain.",
+      "reader_more": "The company supplies precision manufacturing and advanced coating technologies used in chipmaking. Bloomberg reports that the July restriction followed EU Russia sanctions and that Sindlhauser was removed after it took unspecified mitigation actions and met commitments. The report does not disclose the specific concessions.",
+      "deep_analysis": {
+        "work_kind": "Current export-control and supply-chain development",
+        "research_question": "",
+        "main_finding": "The lifting removes a restriction on a German supplier in a strategically important semiconductor supply chain, signalling a limited de-escalation in China-EU tensions.",
+        "method_or_basis": "Bloomberg reporting on a Chinese Ministry of Commerce decision and the company’s position in ASML’s supply chain.",
+        "qualification": "Bloomberg reports the company was removed after unspecified mitigation actions; the story does not detail the concessions or establish a broader policy reversal.",
+        "radar_relevance": "It is a concrete change in Chinese export controls affecting a European supplier embedded in a critical semiconductor supply chain.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "sanctions.package",
+          "secondary_objects": [
+            "supply_chain.diversification"
+          ],
+          "actor": {
+            "name": "Ministry of Commerce of China",
+            "class": "third_country"
+          },
+          "mechanism": "exempts",
+          "direction": "contracts",
+          "status": "delivered",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "europe",
+            "countries": [
+              "Germany"
+            ]
+          },
+          "kind": "action",
+          "qualification": "Bloomberg reports the company was removed after unspecified mitigation actions; the story does not detail the concessions or establish a broader policy reversal.",
+          "text": "China removed Sindlhauser Materials from its export-control list, reversing a July restriction on a German supplier in ASML’s supply chain.",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}
