@@ -1,7 +1,7 @@
 {
   "version": 3,
   "profile": "deep-reader-v2-authoritative",
-  "generated_at": "2026-12-17T11:09:20Z",
+  "generated_at": "2026-12-18T14:09:45Z",
   "records": {
     "link:https://ecipe.org/publications/from-periphery-to-power/#_ftnref1": {
       "profile": "deep-reader-v2-authoritative",
@@ -312209,8 +312209,3219 @@
         }
       ],
       "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=caac45fc-f7cd-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "fe4711bd",
+      "identity_hash": "944fa204690513d3",
+      "reader_title": "EU monitors first Mercosur preferential imports",
+      "reader_what": "Commission found no apparent serious injury to EU producers in the first reporting period.",
+      "reader_why": "Monitoring provides the evidence base for possible use of bilateral safeguards when imports threaten EU producers.",
+      "reader_more": "The interim trade deal applied provisionally from 1 May 2026. Most sensitive-product quotas were not filled; rice and starch derivatives reached available volumes. The Commission will continue monitoring because evidence remains preliminary.",
+      "deep_analysis": {
+        "work_kind": "official statutory market monitoring report",
+        "research_question": "",
+        "main_finding": "Available preferential-import data did not indicate serious injury or threat of injury.",
+        "method_or_basis": "Read matching five-page Commission report COM(2026)667 in official Council register and supplied PDF; monitored imports, quotas and market indicators.",
+        "qualification": "Early monitoring assessment; limited production/price data for some goods and no causal inference.",
+        "radar_relevance": "Route 1/2: completed official evidence of trade-agreement implementation and agricultural trade safeguard exposure.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=caac45fc-f7cd-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-INIT/en/pdf — Read matching five-page Commission report COM(2026)667 in official Council register and supplied PDF; monitored imports, quotas and market indicators."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-INIT/en/pdf",
+            "title": "REPORT FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL pursuant to Article 4 of Regulation (EU) 2026/687 implementing the bilateral safeguard clauses of the EU-Mercosur Partnership Agreement and the EU-Mercosur Interim Trade Agreement for agricultural products - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read matching five-page Commission report COM(2026)667 in official Council register and supplied PDF; monitored imports, quotas and market indicators."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "Route 1/2: completed official evidence of trade-agreement implementation and agricultural trade safeguard exposure."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:31Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade_defence.safeguard",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Early monitoring assessment; limited production/price data for some goods and no causal inference.",
+          "text": "Commission found no apparent serious injury or threat from preferential Mercosur imports during initial monitoring.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=caac45fc-f7cd-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:944fa204690513d3:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=b4443b0e-f7ce-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "e1ac52c8",
+      "identity_hash": "4804ea9d344ad3b6",
+      "reader_title": "Detailed Mercosur agricultural import monitoring",
+      "reader_what": "Commission staff assessed preferential imports and domestic market trends for sensitive agricultural products.",
+      "reader_why": "Detailed import and market data inform whether preferential trade requires safeguards.",
+      "reader_more": "The assessment uses trade data, quota utilisation and available EU prices and production. Beef imports rose against tight European supply but did not appear destabilising. Data coverage and comparability vary by product.",
+      "deep_analysis": {
+        "work_kind": "staff working document",
+        "research_question": "",
+        "main_finding": "Product-level data show heterogeneous import patterns and no established market injury in the assessed period.",
+        "method_or_basis": "Read official Council register SWD(2026)365, 37-page PDF and matching supplied excerpt, including beef and citrus sections.",
+        "qualification": "Commission’s preliminary monitoring; not a causal evaluation and some data unavailable.",
+        "radar_relevance": "Route 2: accompanying data-rich official monitoring assessment of import exposure, quota use and domestic price/production evidence; distinct detailed document.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=b4443b0e-f7ce-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-ADD-1/en/pdf — Read official Council register SWD(2026)365, 37-page PDF and matching supplied excerpt, including beef and citrus sections."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-ADD-1/en/pdf",
+            "title": "COMMISSION STAFF WORKING DOCUMENT Accompanying the document Report from the Commission to the European Parliament and to the Council pursuant to Article 4 of Regulation (EU) 2026/687 implementing the bilateral safeguard clauses of the EU-Mercosur Partnership Agreement and the EU-Mercosur Interim Trade Agreement for agricultural products - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read official Council register SWD(2026)365, 37-page PDF and matching supplied excerpt, including beef and citrus sections."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "Route 2: accompanying data-rich official monitoring assessment of import exposure, quota use and domestic price/production evidence; distinct detailed document."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:31Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade_defence.safeguard",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "measures",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Commission’s preliminary monitoring; not a causal evaluation and some data unavailable.",
+          "text": "Commission staff monitored agricultural preferential import volumes, market prices and production, finding no destabilising role for beef imports.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=b4443b0e-f7ce-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:4804ea9d344ad3b6:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.onehlt.2026.101705": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "bcca7842",
+      "identity_hash": "9f7fa6aec61969cd",
+      "reader_title": "Aflatoxin limits and international agricultural trade",
+      "reader_what": "The review compares food safety limits and their unevenly quantified costs for exporters and consumers.",
+      "reader_why": "Compliance costs and differing food safety limits can affect exporters’ access to European markets.",
+      "reader_more": "It contrasts EU, US, Chinese, Iranian and African regulatory regimes. Estimates of lost African exports range from non-significant observed effects to large counterfactual reductions. The authors recommend more consistent standards, testing capacity and technology transfer.",
+      "deep_analysis": {
+        "work_kind": "comparative narrative review",
+        "research_question": "",
+        "main_finding": "Different toxin limits and testing capacity can segment agricultural markets; estimates of actual EU trade effects differ by design.",
+        "method_or_basis": "Read substantive supplied Elsevier journal pre-proof from OpenAlex, matching exact title, DOI, authors and acceptance date. Direct DOI and ScienceDirect PII web opens inaccessible; supplied pre-proof has methods, findings and detailed caveats.",
+        "qualification": "Heterogeneous evidence; counterfactual losses are not observed trade declines.",
+        "radar_relevance": "Route 1/2 borderline: comparative food safety rules substantively address EU trade barriers and exporters’ market access, though not specifically economic-security strategy.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.onehlt.2026.101705 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W7252411741.pdf — Read substantive supplied Elsevier journal pre-proof from OpenAlex, matching exact title, DOI, authors and acceptance date. Direct DOI and ScienceDirect PII web opens inaccessible; supplied pre-proof has methods, findings and detailed caveats."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "supplied_publisher_preproof_excerpt",
+            "url": "https://content.openalex.org/works/W7252411741.pdf",
+            "title": "Economic and trade impacts of aflatoxin regulations: A comparative analysis of EU, US, China, Iran, and African standards",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read substantive supplied Elsevier journal pre-proof from OpenAlex, matching exact title, DOI, authors and acceptance date. Direct DOI and ScienceDirect PII web opens inaccessible; supplied pre-proof has methods, findings and detailed caveats."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "Route 1/2 borderline: comparative food safety rules substantively address EU trade barriers and exporters’ market access, though not specifically economic-security strategy."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:32Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Sadegh Zomorodimanesh; Seyed Hadi Razavi; Parivash Zomorodimanesh",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-12-15",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Heterogeneous evidence; counterfactual losses are not observed trade declines.",
+          "text": "The review finds that differing aflatoxin limits and testing capability condition agricultural exporters’ access to EU markets.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.1016/j.onehlt.2026.101705",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:9f7fa6aec61969cd:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1007/s10842-026-00491-y": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "5b63f9fc",
+      "identity_hash": "9a8bc993cde127dd",
+      "reader_title": "State aid flexibility under the European Chips Act",
+      "reader_what": "The authors argue the Commission enabled semiconductor subsidies through reinterpretation of existing competition law.",
+      "reader_why": "Interpretive flexibility in state-aid rules allows targeted investment support for strategically important manufacturing.",
+      "reader_more": "The case focuses on first-of-a-kind semiconductor manufacturing. It argues that Article 107(3)(c) permits targeted subsidies without Treaty amendment. The study considers interpretive flexibility, not measured production outcomes.",
+      "deep_analysis": {
+        "work_kind": "legal and institutional analysis",
+        "research_question": "",
+        "main_finding": "Existing treaty state-aid rules were interpreted to permit targeted semiconductor manufacturing support.",
+        "method_or_basis": "Matching Springer article page, authors/DOI/date, substantive abstract and supplied publisher notes/references; full body subscription restricted.",
+        "qualification": "Legal interpretation of this sector; no generated dataset or empirical assessment of manufacturing outcomes.",
+        "radar_relevance": "Route 3: analytical legal study directly examines EU state-aid toolbox for strategic semiconductor manufacturing.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1007/s10842-026-00491-y — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://link.springer.com/article/10.1007/s10842-026-00491-y — Matching Springer article page, authors/DOI/date, substantive abstract and supplied publisher notes/references; full body subscription restricted."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://link.springer.com/article/10.1007/s10842-026-00491-y",
+            "title": "Reinterpreting EU State Aid Rules: Lessons from the EU Chips Act for Industrial Policy in Strategic Industries",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching Springer article page, authors/DOI/date, substantive abstract and supplied publisher notes/references; full body subscription restricted."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "Route 3: analytical legal study directly examines EU state-aid toolbox for strategic semiconductor manufacturing."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:32Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.toolbox_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "governs",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Legal interpretation of this sector; no generated dataset or empirical assessment of manufacturing outcomes.",
+          "text": "The authors argue Commission interpretation of state-aid compatibility enabled selective aid for first-of-a-kind semiconductor facilities under unchanged Treaty law.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.1007/s10842-026-00491-y",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:9a8bc993cde127dd:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=0b776eb5-f8a3-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "c807a576",
+      "identity_hash": "1dfa23b2603baa6f",
+      "reader_title": "EU–UK battery origin rule flexibility",
+      "reader_what": "Council text sets out proposed EU position allowing temporary accounting flexibility for batteries and electric vehicle components.",
+      "reader_why": "Easier origin accounting may preserve preferential market access while European battery capacity catches up.",
+      "reader_more": "The document cites delayed European battery capacity and risk of tariffs on UK-bound exports. The proposed flexibility permits origin accounting across production rather than tracing every component separately. It also provides for continued validity of certain origin statements. The Partnership Council decision is not established by this text alone.",
+      "deep_analysis": {
+        "work_kind": "Council legislative instrument",
+        "research_question": "",
+        "main_finding": "Council text provides for temporary accounting segregation under EU–UK rules of origin.",
+        "method_or_basis": "Read Council document 16496/26 (15 December) and matching supplied official text; the document retains blank adoption date/number.",
+        "qualification": "Draft decision text establishing EU position; not proof of final Partnership Council adoption.",
+        "radar_relevance": "C: dated Council legislative text establishing a proposed EU negotiating position to facilitate battery and EV preferential trade as supply chains develop.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=0b776eb5-f8a3-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://data.consilium.europa.eu/doc/document/ST-16496-2026-INIT/en/pdf — Read Council document 16496/26 (15 December) and matching supplied official text; the document retains blank adoption date/number."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-16496-2026-INIT/en/pdf",
+            "title": "COUNCIL DECISION on the position to be taken on behalf of the European Union within the Partnership Council established by the Trade and Cooperation Agreement between the European Union and the European Atomic Energy Community, of the one part, and the United Kingdom of Great Britain and Northern Ireland, of the other part, on the application of accounting segregation to batteries for electrified vehicles and battery cells, battery modules and battery packs, and their main components, and on origin documents - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read Council document 16496/26 (15 December) and matching supplied official text; the document retains blank adoption date/number."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "C: dated Council legislative text establishing a proposed EU negotiating position to facilitate battery and EV preferential trade as supply chains develop."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:33Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-15",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Draft decision text establishing EU position; not proof of final Partnership Council adoption.",
+          "text": "Council legislative text provides for temporary accounting segregation of EV batteries and key components under EU–UK preferential origin rules.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=0b776eb5-f8a3-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:1dfa23b2603baa6f:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://egmontinstitute.be/putting-politics-back-into-geoeconomics/": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "c0052743",
+      "identity_hash": "d8768628b8b395d5",
+      "reader_title": "Who bears the costs of European economic security?",
+      "reader_what": "Egmont argues that trade protection and openness involve conflicting distributional choices for Europe.",
+      "reader_why": "Different trade and investment strategies create conflicting costs for industry, consumers and public finances.",
+      "reader_more": "Chinese industrial expansion creates both competitive pressure and affordable imports. The author contrasts trade protection with attracting Chinese investment and discusses uneven fiscal capacity among EU countries. He calls for open political debate over the costs of economic-security responses.",
+      "deep_analysis": {
+        "work_kind": "policy commentary",
+        "research_question": "",
+        "main_finding": "Europe faces contested choices over dependency, competitiveness, fiscal costs and consumer prices.",
+        "method_or_basis": "Read full Egmont commentary by Victor De Decker dated 17 December, including comparison of leaders’ approaches and policy trade-offs.",
+        "qualification": "Argumentative commentary, not causal evidence of the impact of specific policy choices.",
+        "radar_relevance": "Route 1 and 3: substantive economic-security commentary on Chinese production surpluses and competing EU responses, with concrete trade-offs in policy instruments.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://egmontinstitute.be/putting-politics-back-into-geoeconomics/ — opened underlying matching primary source."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://egmontinstitute.be/putting-politics-back-into-geoeconomics/",
+            "title": "Putting Politics Back into Geoeconomics - Egmont Institute",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read full Egmont commentary by Victor De Decker dated 17 December, including comparison of leaders’ approaches and policy trade-offs."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "Route 1 and 3: substantive economic-security commentary on Chinese production surpluses and competing EU responses, with concrete trade-offs in policy instruments."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:33Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.strategy",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Victor De Decker",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Argumentative commentary, not causal evidence of the impact of specific policy choices.",
+          "text": "The commentary identifies competing European strategies of trade protection versus access to affordable Chinese imports and investment.",
+          "confidence": "medium",
+          "record_key": "link:https://egmontinstitute.be/putting-politics-back-into-geoeconomics/",
+          "merit": 66,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:d8768628b8b395d5:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1186/s13731-026-00687-w": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "7050686b",
+      "identity_hash": "a2b1f5a593b5453a",
+      "reader_title": "Macro conditions and innovation in Southeast Europe",
+      "reader_what": "The study associates inflation and internet use negatively with a composite innovation measure across eleven economies.",
+      "reader_more": "The authors analyse 76 country-year observations from 2014 to 2023 using panel regressions. They find robust associations for inflation and internet use, with other estimates generally weaker. These results concern general innovation performance and do not estimate strategic economic dependencies.",
+      "deep_analysis": {
+        "work_kind": "cross-country econometric research",
+        "research_question": "",
+        "main_finding": "Inflation and internet use were negatively associated with the composite innovation index.",
+        "method_or_basis": "Opened matching Springer article and full 20-page article-in-press PDF, verified authors and date, examined substantive methods and result summary.",
+        "qualification": "Small observational panel; associations are not causal.",
+        "radar_relevance": "A routes 1–3 fail: a general macroeconomic study of innovation indicators, not strategic technology, trade exposure, security of supply or economic-security policy.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1186/s13731-026-00687-w — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://link.springer.com/content/pdf/10.1186/s13731-026-00687-w_reference.pdf — Opened matching Springer article and full 20-page article-in-press PDF, verified authors and date, examined substantive methods and result summary."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://link.springer.com/content/pdf/10.1186/s13731-026-00687-w_reference.pdf",
+            "title": "Macro drivers of national innovation in Southeast Europe: a cross-country panel analysis",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Opened matching Springer article and full 20-page article-in-press PDF, verified authors and date, examined substantive methods and result summary."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "A routes 1–3 fail: a general macroeconomic study of innovation indicators, not strategic technology, trade exposure, security of supply or economic-security policy."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:33Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1007/s44498-026-00202-0": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "10b1f2d5",
+      "identity_hash": "c8888c7696625fa5",
+      "reader_title": "Material flows and technological complexity in EU–Mercosur trade",
+      "reader_what": "EU countries have higher software complexity but are net material importers, unlike the Mercosur bloc.",
+      "reader_why": "Aggregate material balances show that technological sophistication does not necessarily reduce reliance on external material flows.",
+      "reader_more": "The authors combine sequence analysis and panel regressions. EU-27 net material imports averaged 6 tonnes per person against Mercosur net exports of 6.4 tonnes per person. Technology indicators lose statistical significance when income is controlled for. The analysis cannot identify causality or specific critical-material shortages.",
+      "deep_analysis": {
+        "work_kind": "comparative panel research",
+        "research_question": "",
+        "main_finding": "The two blocs have contrasting material balances and technological sophistication; technology does not independently explain material footprint in the main specifications.",
+        "method_or_basis": "Read matching Springer page, detailed abstract and substantive supplied publisher text including analyses and limitations.",
+        "qualification": "Aggregate material-flow indicator; no disaggregated strategic-material import concentration or causal identification.",
+        "radar_relevance": "Route 2 borderline: comparative empirical material-flow evidence with substantive EU import reliance, but primary question is ecological dematerialisation rather than specific strategic supply security.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1007/s44498-026-00202-0 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://link.springer.com/article/10.1007/s44498-026-00202-0 — Read matching Springer page, detailed abstract and substantive supplied publisher text including analyses and limitations."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://link.springer.com/article/10.1007/s44498-026-00202-0",
+            "title": "Does technology drive dematerialisation? Software complexity, income, and material footprint across EU-27 and MERCOSUR-4",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read matching Springer page, detailed abstract and substantive supplied publisher text including analyses and limitations."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "Route 2 borderline: comparative empirical material-flow evidence with substantive EU import reliance, but primary question is ecological dematerialisation rather than specific strategic supply security."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:34Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.supply_resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Raimundo Elías Gómez; María Gabriela Miño",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "unchanged",
+          "status": "delivered",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Aggregate material-flow indicator; no disaggregated strategic-material import concentration or causal identification.",
+          "text": "The comparative study identifies net material imports in EU-27 and net exports in MERCOSUR-4, despite higher EU technology indicators.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.1007/s44498-026-00202-0",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:c8888c7696625fa5:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.jval.2026.09.1766": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "da836f53",
+      "identity_hash": "3ab674b29606e4e7",
+      "reader_title": "Chinese cancer medicines enter European markets",
+      "reader_what": "Conference research identifies four China-originated inhibitors approved in Europe and varying reimbursement and pricing outcomes.",
+      "reader_why": "Different US and European regulatory and pricing conditions may redirect Chinese pharmaceutical firms toward European markets.",
+      "reader_more": "The authors reviewed regulators and health technology assessments across Germany, France and England, with four drugs across 18 indications. They found notable variation in access and pricing, including discounted German prices for some drugs. They argue tighter US barriers could make Europe more important to Chinese firms.",
+      "deep_analysis": {
+        "work_kind": "conference poster analysis",
+        "research_question": "",
+        "main_finding": "European regulatory approvals are established; potential US policy-driven redirection remains an interpretation.",
+        "method_or_basis": "Matching ISPOR Europe 2026 HTA13 conference abstract and linked full one-page research poster; verified authors, data and methods.",
+        "qualification": "Industry consultancy poster rather than causal study; regulatory approval does not mean reimbursement or realised market penetration.",
+        "radar_relevance": "Route 1: conference research specifically assesses China-originated medicines’ European market access under tightening US biotechnology rules; basis sufficiently specific, causality unproven.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.jval.2026.09.1766 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://www.ispor.org/docs/default-source/cti-meeting-21555-documents/d6c2c9fe-dfbe-484c-b780-1a90f58dc5ea.pdf — Matching ISPOR Europe 2026 HTA13 conference abstract and linked full one-page research poster; verified authors, data and methods."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://www.ispor.org/docs/default-source/cti-meeting-21555-documents/d6c2c9fe-dfbe-484c-b780-1a90f58dc5ea.pdf",
+            "title": "HTA13 THE BIOSECURE EFFECT: EU MARKET ACCESS IMPLICATIONS FOR CHINA-ORIGINATED PD-(L)1 INHIBITORS",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching ISPOR Europe 2026 HTA13 conference abstract and linked full one-page research poster; verified authors, data and methods."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "Route 1: conference research specifically assesses China-originated medicines’ European market access under tightening US biotechnology rules; basis sufficiently specific, causality unproven."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:34Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Alistair Blair; Anwen Tay; Richard Macaulay",
+            "class": "company"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Industry consultancy poster rather than causal study; regulatory approval does not mean reimbursement or realised market penetration.",
+          "text": "Four China-originated PD-(L)1 inhibitors had EMA authorisations in 18 indication-drug pairs by May 2026; pricing and reimbursement varied.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.1016/j.jval.2026.09.1766",
+          "merit": 66,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:3ab674b29606e4e7:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/en/publication-detail/-/publication/8e55d6b6-f7d9-11f1-a9c0-01aa75ed71a1/language-en": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "acb4ef6c",
+      "identity_hash": "d0d3e9181cacbaaf",
+      "reader_title": "Czech semiconductor cluster presents Chips Act proposals",
+      "reader_what": "Czech industry stakeholders presented policy suggestions and semiconductor infrastructure proposals to a Council working party.",
+      "reader_more": "The slides include advanced packaging capabilities and a proposal for a Czech advanced packaging open lab. They argue that pilot lines should bridge technology readiness and production. The Council note explicitly states that the presentation does not represent its official position.",
+      "deep_analysis": {
+        "work_kind": "stakeholder presentation",
+        "research_question": "",
+        "main_finding": "The external stakeholder supports pilot lines and advanced packaging infrastructure in the Chips Act context.",
+        "method_or_basis": "Recovered Council document 17229/26 via Austrian Parliament official register; opened 32-page PDF and inspected image-only slides 2, 6, 16, 30 and 31 plus cover.",
+        "qualification": "Stakeholder proposal and advocacy, not adopted EU decision or independent capability assessment.",
+        "radar_relevance": "Routes 1–3: industry stakeholder presentation offers advocacy and project concepts rather than a completed evidence-led assessment; C: sharing slides at a meeting does not demonstrate adoption or a new commitment.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/en/publication-detail/-/publication/8e55d6b6-f7d9-11f1-a9c0-01aa75ed71a1/language-en — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://www.parlament.gv.at/dokument/XXVIII/EU/110131/imfname_11719999.pdf — Recovered Council document 17229/26 via Austrian Parliament official register; opened 32-page PDF and inspected image-only slides 2, 6, 16, 30 and 31 plus cover."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/110131/imfname_11719999.pdf",
+            "title": "Presentation by Czech National Semiconductor Cluster, z.s. (agenda item 3) at the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Recovered Council document 17229/26 via Austrian Parliament official register; opened 32-page PDF and inspected image-only slides 2, 6, 16, 30 and 31 plus cover."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Routes 1–3: industry stakeholder presentation offers advocacy and project concepts rather than a completed evidence-led assessment; C: sharing slides at a meeting does not demonstrate adoption or a new commitment."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:34Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1016/j.polgeo.2026.103713": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "b605fa40",
+      "identity_hash": "93a3158c29746bfa",
+      "reader_title": "Greater Copenhagen cross-border governance",
+      "reader_what": "The study examines how regional Danish and Swedish actors established cooperation despite opposition from central government.",
+      "reader_more": "It uses a case study and theories of territorial power and multilevel governance. Regional actors leveraged EU cooperation mechanisms to navigate Swedish resistance. Its central issue is regional political agency, not strategic supply, trade exposure or control of critical industries.",
+      "deep_analysis": {
+        "work_kind": "qualitative political geography research",
+        "research_question": "",
+        "main_finding": "Regional actors bypassed national government resistance using multilevel governance arrangements.",
+        "method_or_basis": "Matching supplied Political Geography PDF excerpt with author and title; independent article index Paperzzz confirmed DOI, source, date and authors. Direct DOI blocked.",
+        "qualification": "Single regional case; no economic-security outcome assessment.",
+        "radar_relevance": "Routes 1–3: regional governance analysis of cross-border cooperation and state resistance, not an economic-security topic or relevant EU policy-toolbox analysis.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.polgeo.2026.103713 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W7252398018.pdf — Matching supplied Political Geography PDF excerpt with author and title; independent article index Paperzzz confirmed DOI, source, date and authors. Direct DOI blocked."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "supplied_publisher_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W7252398018.pdf",
+            "title": "Power dynamics in cross-border regionalisation: A topological analysis of the Greater Copenhagen region",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching supplied Political Geography PDF excerpt with author and title; independent article index Paperzzz confirmed DOI, source, date and authors. Direct DOI blocked."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Routes 1–3: regional governance analysis of cross-border cooperation and state resistance, not an economic-security topic or relevant EU policy-toolbox analysis."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:34Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=3abd2487-fa14-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "535a9b9b",
+      "identity_hash": "5665290189d8b8b4",
+      "reader_title": "Commission proposes signing the EU–Australia FTA",
+      "reader_what": "The European Commission proposed a Council decision authorising signature of the EU–Australia free trade agreement.",
+      "reader_why": "The proposed agreement gives EU importers a route to more favourable access to Australian critical raw materials.",
+      "reader_more": "The proposal describes tariff reductions covering well over 99% of EU exports, and reduced tariffs on critical raw materials and related products. The signature decision is separate from conclusion of the agreement. The proposal was transmitted to the Council on 17 December.",
+      "deep_analysis": {
+        "work_kind": "official legislative proposal",
+        "research_question": "",
+        "main_finding": "The Commission proposed authorising signature of the negotiated FTA.",
+        "method_or_basis": "Inspected matching Commission proposal COM(2026) 693 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text.",
+        "qualification": "This is a proposal to authorise signature; not signature, conclusion, entry into force or realised duty savings.",
+        "radar_relevance": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=3abd2487-fa14-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= live URL could not be opened."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://data.consilium.europa.eu/doc/document/ST-17423-2026-INIT/en/pdf#page=1 — Inspected matching Commission proposal COM(2026) 693 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_proposal_pdf",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-17423-2026-INIT/en/pdf#page=1",
+            "title": "Proposal for a COUNCIL DECISION on the signing of the Free Trade Agreement between the European Union and Australia - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Inspected matching Commission proposal COM(2026) 693 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:35Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "This is a proposal to authorise signature; not signature, conclusion, entry into force or realised duty savings.",
+          "text": "The Commission proposed Council authorisation to sign the EU–Australia FTA.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=3abd2487-fa14-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:5665290189d8b8b4:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=0c2eaaf1-fa18-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "a48fbb4d",
+      "identity_hash": "0d0d9b561d938e2a",
+      "reader_title": "Commission proposes agricultural safeguards for EU–Australia FTA",
+      "reader_what": "The Commission proposed a regulation to implement bilateral agricultural safeguards under the proposed EU–Australia FTA.",
+      "reader_why": "The proposal defines the conditions under which tariff preferences could be temporarily withdrawn.",
+      "reader_more": "The regulation would establish procedures for withdrawing tariff preferences temporarily if increased imports cause or threaten serious injury. It includes procedures for sensitive agricultural products and rapid protective action. The legislative proposal must still be adopted.",
+      "deep_analysis": {
+        "work_kind": "official legislative proposal",
+        "research_question": "",
+        "main_finding": "Proposal establishes operational procedures for the agricultural safeguard.",
+        "method_or_basis": "Inspected matching Commission proposal COM(2026) 692 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text.",
+        "qualification": "Proposed implementing regulation; neither the regulation nor individual safeguard measures are in force on this evidence.",
+        "radar_relevance": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=0c2eaaf1-fa18-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= — matching official PDF material already retrieved by package transport and substantively inspected; direct live refresh unavailable."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_proposal_pdf",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=0c2eaaf1-fa18-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL implementing the bilateral safeguard clause of the EU-Australia Free Trade Agreement for agricultural goods - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Inspected matching Commission proposal COM(2026) 692 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:35Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade_defence.safeguard",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "becomes_conditional",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Proposed implementing regulation; neither the regulation nor individual safeguard measures are in force on this evidence.",
+          "text": "The Commission proposed EU procedures for agricultural safeguard measures in the EU–Australia FTA.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=0c2eaaf1-fa18-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:0d0d9b561d938e2a:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=4ae1d883-fa18-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "2b2f3056",
+      "identity_hash": "f6a516ad6be53d16",
+      "reader_title": "Sensitive agricultural goods in the proposed Australia FTA safeguard",
+      "reader_what": "The annex lists the sensitive goods covered by the proposed agricultural safeguard regulation, using 2026 customs nomenclature.",
+      "reader_why": "The product list defines which sensitive agricultural trade flows would receive particular protection.",
+      "reader_more": "The schedule enumerates beef, sheepmeat, sugar and rice codes. It accompanies the Commission’s substantive regulation proposal and sets the proposed product scope. It does not independently enact protective measures.",
+      "deep_analysis": {
+        "work_kind": "official legislative proposal",
+        "research_question": "",
+        "main_finding": "Annex specifies four sensitive categories for the proposed safeguard regulation.",
+        "method_or_basis": "Inspected matching Commission proposal COM(2026) 692 annex in supplied official PDF, including cover metadata, explanatory memorandum and operative text.",
+        "qualification": "Annex to a legislative proposal; no legal measure in force or safeguard action initiated.",
+        "radar_relevance": "Specific legally proposed list of goods central to trade defence procedure; distinct technical annex rather than duplicate publication.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=4ae1d883-fa18-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= — matching official PDF material already retrieved by package transport and substantively inspected; direct live refresh unavailable."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_proposal_pdf",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=4ae1d883-fa18-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "ANNEX to the Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL implementing the bilateral safeguard clause of the EU-Australia Free Trade Agreement for agricultural goods - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Inspected matching Commission proposal COM(2026) 692 annex in supplied official PDF, including cover metadata, explanatory memorandum and operative text."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Specific legally proposed list of goods central to trade defence procedure; distinct technical annex rather than duplicate publication."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:35Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade_defence.safeguard",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "becomes_conditional",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Annex to a legislative proposal; no legal measure in force or safeguard action initiated.",
+          "text": "The Commission proposed classifying beef, sheepmeat, sugar and rice as sensitive products under the agricultural safeguard regulation.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=4ae1d883-fa18-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:f6a516ad6be53d16:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=aca591a2-f9fd-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "5d2b31a7",
+      "identity_hash": "168144b1baeadf6d",
+      "reader_title": "Commission proposes conclusion of EU–Australia FTA",
+      "reader_what": "The Commission proposed a Council decision concluding the negotiated free trade agreement with Australia.",
+      "reader_why": "The prospective agreement would support trade diversification and access to Australian mineral inputs.",
+      "reader_more": "The accompanying memorandum discusses trade and investment links and anticipated benefits from removing tariff barriers including on critical raw materials. The decision concerns conclusion rather than signature. Council document 17424/26 transmits the proposal.",
+      "deep_analysis": {
+        "work_kind": "official legislative proposal",
+        "research_question": "",
+        "main_finding": "The Commission proposed the legal instrument for approving the FTA.",
+        "method_or_basis": "Recovered matching Council document 17424/26 containing Commission proposal COM(2026) 691 final, dated 16 December, and compared its operative text.",
+        "qualification": "Council approval and other applicable procedures are still required; no demonstrated entry into force or realised trade flows.",
+        "radar_relevance": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=aca591a2-f9fd-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= live URL could not be opened."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://data.consilium.europa.eu/doc/document/ST-17424-2026-INIT/en/pdf — Recovered matching Council document 17424/26 containing Commission proposal COM(2026) 691 final, dated 16 December, and compared its operative text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_proposal_pdf",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-17424-2026-INIT/en/pdf",
+            "title": "Proposal for a COUNCIL DECISION on the conclusion of the Free Trade Agreement between the European Union and Australia - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Recovered matching Council document 17424/26 containing Commission proposal COM(2026) 691 final, dated 16 December, and compared its operative text."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:36Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Council approval and other applicable procedures are still required; no demonstrated entry into force or realised trade flows.",
+          "text": "The Commission proposed Council conclusion of the EU–Australia free trade agreement.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=aca591a2-f9fd-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:168144b1baeadf6d:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=982965ad-fa0b-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "8f762c18",
+      "identity_hash": "51d0ec60eb8bcc3f",
+      "reader_title": "Commission proposes conclusion of EU–Bangladesh partnership agreement",
+      "reader_what": "The Commission proposed a Council decision concluding the Comprehensive Partnership and Cooperation Agreement with Bangladesh.",
+      "reader_why": "Strategic partnership arrangements include trade and investment diversification and raw-materials cooperation.",
+      "reader_more": "The text envisages diversified bilateral trade and investment, cooperation on energy, raw materials and digital activity, and market access under WTO rules. A joint committee would oversee cooperation. Despite a reference to signing in the introductory memorandum, the operative Article 1 concerns approval of the agreement.",
+      "deep_analysis": {
+        "work_kind": "official legislative proposal",
+        "research_question": "",
+        "main_finding": "The Commission proposed approving a broader EU–Bangladesh partnership.",
+        "method_or_basis": "Inspected matching Commission proposal COM(2026) 689 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text.",
+        "qualification": "Proposal to conclude; not an enacted agreement, binding trade concession or achieved diversification.",
+        "radar_relevance": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=982965ad-fa0b-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= — matching official PDF material already retrieved by package transport and substantively inspected; direct live refresh unavailable."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_proposal_pdf",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=982965ad-fa0b-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "Proposal for a COUNCIL DECISION on the conclusion of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Inspected matching Commission proposal COM(2026) 689 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:36Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Proposal to conclude; not an enacted agreement, binding trade concession or achieved diversification.",
+          "text": "The Commission proposed Council approval of the EU–Bangladesh Comprehensive Partnership and Cooperation Agreement.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=982965ad-fa0b-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:51d0ec60eb8bcc3f:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=b7008efb-fa0a-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "b2b773dc",
+      "identity_hash": "fcb4397569d32c4c",
+      "reader_title": "Commission proposes signing EU–Bangladesh partnership agreement",
+      "reader_what": "The Commission submitted a separate proposal for Council authorisation to sign the Comprehensive Partnership and Cooperation Agreement with Bangladesh.",
+      "reader_why": "The partnership would create a framework for broader economic cooperation with a significant Indo-Pacific partner.",
+      "reader_more": "The negotiated partnership covers trade, investment, connectivity and sectoral cooperation. It builds on the EU’s Indo-Pacific strategy and seeks diversified economic ties. Article 1 authorises signature subject to later conclusion if adopted.",
+      "deep_analysis": {
+        "work_kind": "official legislative proposal",
+        "research_question": "",
+        "main_finding": "The Commission proposed authorisation for signature of the EU–Bangladesh partnership.",
+        "method_or_basis": "Inspected matching Commission proposal COM(2026) 688 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text.",
+        "qualification": "Proposed signature decision only; separate from agreement conclusion and implementation.",
+        "radar_relevance": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=b7008efb-fa0a-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= — matching official PDF material already retrieved by package transport and substantively inspected; direct live refresh unavailable."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_proposal_pdf",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=b7008efb-fa0a-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "Proposal for a COUNCIL DECISION on the signing of the Framework Agreement on Comprehensive Partnership and Cooperation between the European Union, of the one part, and the People's Republic of Bangladesh, of the other part - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Inspected matching Commission proposal COM(2026) 688 final in supplied official PDF, including cover metadata, explanatory memorandum and operative text."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Concrete legislative proposal with direct economic-security consequences for external trade or partnerships; not a completed study."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:37Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Proposed signature decision only; separate from agreement conclusion and implementation.",
+          "text": "The Commission proposed authorisation to sign the EU–Bangladesh Comprehensive Partnership and Cooperation Agreement.",
+          "confidence": "medium",
+          "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=b7008efb-fa0a-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+          "merit": 99,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:fcb4397569d32c4c:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1093/oxrep/grag013": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "c440a249",
+      "identity_hash": "cfe034f4a244dae3",
+      "reader_title": "When should Europe open critical mineral mines?",
+      "reader_what": "A real-options model finds that geopolitical price jumps create opposing incentives for opening European mines.",
+      "reader_why": "European resilience planning must consider both investment risk and the value of domestic critical-material capacity under price disruption.",
+      "reader_more": "In the model, uncertain future prices raise the value of waiting, while the prospect of higher prices raises expected returns from an operating mine. Recycling changes the calculus without settling which timing is socially preferable. The model studies strategic extraction decisions rather than observed project outcomes.",
+      "deep_analysis": {
+        "work_kind": "theoretical real-options model",
+        "research_question": "",
+        "main_finding": "The effects of geoeconomic fragmentation on optimal European mine-opening timing are ambiguous.",
+        "method_or_basis": "Matching Oxford Review of Economic Policy publisher abstract confirms DOI, date and authors; read substantive supplied HAL manuscript hal-05717731 and model discussion.",
+        "qualification": "Model-based theoretical results, not estimated schedules or observed mining project decisions.",
+        "radar_relevance": "A Route 2: formal model directly examines timing of European critical raw material investment under geoeconomic fragmentation.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1093/oxrep/grag013 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W7172396311.pdf — Matching Oxford Review of Economic Policy publisher abstract confirms DOI, date and authors; read substantive supplied HAL manuscript hal-05717731 and model discussion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "supplied_hal_repository_pdf",
+            "url": "https://content.openalex.org/works/W7172396311.pdf",
+            "title": "Opening mines under the risk of geoeconomic fragmentation: a real-option approach",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_abstract",
+            "url": "https://academic.oup.com/oxrep/article-abstract/42/1/131/8750853",
+            "title": "Opening mines under the risk of geoeconomic fragmentation: a real-option approach",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching Oxford Review of Economic Policy publisher abstract confirms DOI, date and authors; read substantive supplied HAL manuscript hal-05717731 and model discussion."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "A Route 2: formal model directly examines timing of European critical raw material investment under geoeconomic fragmentation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:37Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.supply_resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Mouez Fodha; Aude Pommeret; Francesco Ricci",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "delivered",
+          "status_date": "2026-08-04",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Model-based theoretical results, not estimated schedules or observed mining project decisions.",
+          "text": "The model finds offsetting incentives for opening European critical raw material mines under geoeconomic fragmentation risk.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.1093/oxrep/grag013",
+          "merit": 68,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:cfe034f4a244dae3:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://link.epo.org/web/publications/studies/en-europes-technology-transfer-landscape-executive-summary.pdf": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "39c3fbca",
+      "identity_hash": "3c1306d76b387352",
+      "reader_title": "European technology transfer capacity and strategic technologies",
+      "reader_what": "EPO finds wide variations in technology transfer capacity, with public research contributing substantially to strategic technology patenting.",
+      "reader_why": "Public research contributes materially to biotechnology, quantum and pharmaceutical patents; transfer capacity affects whether Europe can develop those technologies commercially.",
+      "reader_more": "Using patent data, 809 offices’ survey responses and practitioner interviews, the study finds 90.5% are small or mid-scale. Their patent or licensing conversion rates can be comparable to large offices once inventions enter the pipeline. European university-owned patents also lapse more often than comparable US patents.",
+      "deep_analysis": {
+        "work_kind": "institutional empirical study executive summary",
+        "research_question": "",
+        "main_finding": "European transfer offices face capacity gaps in sustaining and commercialising strategically important inventions.",
+        "method_or_basis": "Read official 14-page executive summary, EPO Digital Library record and supporting EPO release dated 22 October.",
+        "qualification": "Patent and survey indicators are not direct estimates of geopolitical dependence, commercialisation success or causal effects.",
+        "radar_relevance": "A Route 2: substantial evidence on European research-to-market capacity in critical biotechnology, quantum and pharmaceuticals, explicit economic-security implications.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://link.epo.org/web/publications/studies/en-europes-technology-transfer-landscape-executive-summary.pdf — opened underlying matching primary source."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://link.epo.org/web/publications/studies/en-europes-technology-transfer-landscape-executive-summary.pdf",
+            "title": "Europe’s technology transfer landscape - Executive summary",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read official 14-page executive summary, EPO Digital Library record and supporting EPO release dated 22 October."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "A Route 2: substantial evidence on European research-to-market capacity in critical biotechnology, quantum and pharmaceuticals, explicit economic-security implications."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:38Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.technology_security",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Patent Office",
+            "class": "other"
+          },
+          "mechanism": "measures",
+          "direction": "mixed",
+          "status": "delivered",
+          "status_date": "2026-10-22",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Patent and survey indicators are not direct estimates of geopolitical dependence, commercialisation success or causal effects.",
+          "text": "The EPO study found that European public research institutions account for substantial patent activity across strategic technologies while technology transfer offices have uneven capacity.",
+          "confidence": "medium",
+          "record_key": "link:https://link.epo.org/web/publications/studies/en-europes-technology-transfer-landscape-executive-summary.pdf",
+          "merit": 66,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:3c1306d76b387352:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.56461/zr_26.euwar.201r": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "be4cc018",
+      "identity_hash": "7f92fcb008ef8b9f",
+      "reader_title": "EU legal frameworks and hybrid conflict",
+      "reader_what": "The chapter argues that EU security law is oriented toward discrete armed conflicts while hybrid threats exploit ambiguous legal thresholds.",
+      "reader_why": "The analysis identifies legal coordination challenges for sanctions and resilience responses to sustained coercion.",
+      "reader_more": "Comparing legal frameworks and the Ukraine response, the authors examine sanctions, financing mechanisms, defence cooperation and institutional fragmentation. They argue existing tools operate in different legal regimes, creating coordination difficulties in responding to cumulative non-military coercion.",
+      "deep_analysis": {
+        "work_kind": "legal doctrinal analysis chapter",
+        "research_question": "",
+        "main_finding": "The authors identify a structural mismatch between hybrid threats and EU security-law competences.",
+        "method_or_basis": "Recovered full chapter pages 201–224 in European Union and War: A Dialogue Between Law, History and Politics, verified chapter authors Valentina Ranaldi and Simone Rinaldi, read abstract, legal analysis and conclusion.",
+        "qualification": "Doctrinal and interpretive argument, not an empirical assessment of sanctions or economic resilience outcomes.",
+        "radar_relevance": "A Route 3 borderline: substantive legal analysis of EU sanctions and resilience instruments within a wider hybrid conflict and defence law study; economic-security toolbox is significant but not its sole subject.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.56461/zr_26.euwar.201r — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://iup.rs/wp-content/uploads/2026/11/2026-European-Union-and-War.pdf — Recovered full chapter pages 201–224 in European Union and War: A Dialogue Between Law, History and Politics, verified chapter authors Valentina Ranaldi and Simone Rinaldi, read abstract, legal analysis and conclusion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://iup.rs/wp-content/uploads/2026/11/2026-European-Union-and-War.pdf",
+            "title": "What War Are We Expecting? The Dichotomy Between the Evolution of Contemporary Warfare and European Law",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Recovered full chapter pages 201–224 in European Union and War: A Dialogue Between Law, History and Politics, verified chapter authors Valentina Ranaldi and Simone Rinaldi, read abstract, legal analysis and conclusion."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "A Route 3 borderline: substantive legal analysis of EU sanctions and resilience instruments within a wider hybrid conflict and defence law study; economic-security toolbox is significant but not its sole subject."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:39Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.toolbox_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Simone Rinaldi; Valentina Ranaldi",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "delivered",
+          "status_date": "2026-11-23",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Doctrinal and interpretive argument, not an empirical assessment of sanctions or economic resilience outcomes.",
+          "text": "The authors argue that separate EU legal regimes for sanctions, cybersecurity and resilience complicate coherent responses to hybrid threats.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.56461/zr_26.euwar.201r",
+          "merit": 66,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:7f92fcb008ef8b9f:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.82088/iaicom2636": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "4dd31650",
+      "identity_hash": "c19da39ca6d31267",
+      "reader_title": "Arctic routes and European supply resilience",
+      "reader_what": "IAI argues that new Arctic shipping routes can diversify connectivity but risk replacing southern chokepoints with dependence on Russian-controlled routes.",
+      "reader_why": "Trade and infrastructure resilience depends on avoiding concentration in routes controlled by a single geopolitical actor.",
+      "reader_more": "The analysis identifies shipping, energy and data infrastructure as interconnected strategic assets. It cites developing seasonal Arctic shipping services and examines the limits of Russia’s northern corridor. For Europe, it recommends complementary corridors instead of exclusive reliance on either north or south.",
+      "deep_analysis": {
+        "work_kind": "think-tank commentary",
+        "research_question": "",
+        "main_finding": "Arctic connectivity may create alternatives but also new concentrated geopolitical exposure.",
+        "method_or_basis": "Read matching full IAI commentary by Mohammad Hassan Sangtarash dated 31 August, including commercial shipping examples and Europe-focused policy discussion.",
+        "qualification": "Strategic commentary and examples, not a quantified comparative risk model or proof of permanent traffic shifts.",
+        "radar_relevance": "A Route 1: direct analysis of European vulnerability to maritime chokepoints and geopolitical implications of reliance on Arctic routes.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.82088/iaicom2636 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://www.iai.it/it/pubblicazioni/c05/beyond-chokepoints-arctic-and-making-networked-heartland — Read matching full IAI commentary by Mohammad Hassan Sangtarash dated 31 August, including commercial shipping examples and Europe-focused policy discussion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://www.iai.it/it/pubblicazioni/c05/beyond-chokepoints-arctic-and-making-networked-heartland",
+            "title": "Beyond the Chokepoints: The Arctic and the Making of a Networked Heartland",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read matching full IAI commentary by Mohammad Hassan Sangtarash dated 31 August, including commercial shipping examples and Europe-focused policy discussion."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_ECONSEC",
+        "reason": "A Route 1: direct analysis of European vulnerability to maritime chokepoints and geopolitical implications of reliance on Arctic routes."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:39Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "supply_chain.diversification",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Mohammad Hassan Sangtarash",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "delivered",
+          "status_date": "2026-08-31",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Strategic commentary and examples, not a quantified comparative risk model or proof of permanent traffic shifts.",
+          "text": "The IAI commentary identifies potential diversification from Arctic routes alongside new Russian-controlled infrastructure dependencies.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.82088/iaicom2636",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:c19da39ca6d31267:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "7f81a9ba",
+      "identity_hash": "8802bfc85de544ca",
+      "reader_title": "EU launches Ukraine defence cooperation knowledge hub",
+      "reader_what": "The Commission launched an online hub covering EU–Ukraine defence industrial opportunities and export-control authorities.",
+      "reader_why": "The hub reduces information barriers for cross-border defence industry collaboration and compliance navigation.",
+      "reader_more": "The hub follows signature of the defence industrial partnership on 17 December. It provides information about EU programmes, Ukrainian opportunities and procurement, with an export control navigator to competent authorities. The Commission says further improvements will follow.",
+      "deep_analysis": {
+        "work_kind": "official platform launch",
+        "research_question": "",
+        "main_finding": "Commission launched an export and industrial cooperation information hub.",
+        "method_or_basis": "Read matching primary DG DEFIS news article dated 17 December with platform launch and explicit functions.",
+        "qualification": "Platform launch does not prove increased trade, completed procurement or changed export-licensing rules.",
+        "radar_relevance": "Page reports an actual new platform launch enabling cross-border industry cooperation and export control navigation; not merely an institutional landing page.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en — opened underlying matching primary source."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en",
+            "title": "EU–Ukraine Export and Defence Cooperation Knowledge Hub",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read matching primary DG DEFIS news article dated 17 December with platform launch and explicit functions."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Page reports an actual new platform launch enabling cross-border industry cooperation and export control navigation; not merely an institutional landing page."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:40Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "launches",
+          "direction": "expands",
+          "status": "operating",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Platform launch does not prove increased trade, completed procurement or changed export-licensing rules.",
+          "text": "The Commission launched the EU–Ukraine Export and Defence Industrial Cooperation Knowledge Hub.",
+          "confidence": "medium",
+          "record_key": "link:https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en",
+          "merit": 100,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:8802bfc85de544ca:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://defence-industry-space.ec.europa.eu/slovakia-receives-first-eur3475-million-payment-under-safe-defence-instrument-2026-12-17_en": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "5e41362c",
+      "identity_hash": "5a8c71ef065d3c4a",
+      "reader_title": "Slovakia receives €347.5 million in SAFE pre-financing",
+      "reader_what": "The Commission confirmed payment of the first 15% tranche of Slovakia’s €2.3 billion SAFE loan allocation.",
+      "reader_why": "Financing directly supports procurement capacity and cross-border defence industrial cooperation.",
+      "reader_more": "The Commission reports the transfer on 17 December after completion of required procedures. SAFE supports joint procurement and finances loans through EU borrowing. Subsequent instalments depend on agreed milestones and implementation.",
+      "deep_analysis": {
+        "work_kind": "official disbursement",
+        "research_question": "",
+        "main_finding": "Slovakia received €347.5 million in pre-financing.",
+        "method_or_basis": "Read matching Commission DG DEFIS article and independently retrieved same dated official page.",
+        "qualification": "Loan pre-financing, not proof of completed procurement or increased industrial output.",
+        "radar_relevance": "Actual disbursement under joint defence procurement instrument; current European defence industrial financing event.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://defence-industry-space.ec.europa.eu/slovakia-receives-first-eur3475-million-payment-under-safe-defence-instrument-2026-12-17_en — opened underlying matching primary source."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://defence-industry-space.ec.europa.eu/slovakia-receives-first-eur3475-million-payment-under-safe-defence-instrument-2026-12-17_en",
+            "title": "Slovakia receives first €347,5 million payment under SAFE defence instrument",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read matching Commission DG DEFIS article and independently retrieved same dated official page."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Actual disbursement under joint defence procurement instrument; current European defence industrial financing event."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:40Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.defence_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "funds",
+          "direction": "expands",
+          "status": "delivered",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "SK"
+            ]
+          },
+          "kind": "action",
+          "qualification": "Loan pre-financing, not proof of completed procurement or increased industrial output.",
+          "text": "The Commission disbursed €347.5 million in SAFE pre-financing to Slovakia.",
+          "confidence": "medium",
+          "record_key": "link:https://defence-industry-space.ec.europa.eu/slovakia-receives-first-eur3475-million-payment-under-safe-defence-instrument-2026-12-17_en",
+          "merit": 100,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:5a8c71ef065d3c4a:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "c23a5fe8",
+      "identity_hash": "c48545fa96021081",
+      "reader_title": "Commission tentatively allocates €12.7 billion in SAFE loans",
+      "reader_what": "Ten Member States requested nearly €12.7 billion under the second SAFE call; the Commission adopted tentative allocations.",
+      "reader_why": "Extends the prospective financing available for European joint procurement and industrial capacity.",
+      "reader_more": "The Commission says more than €141 billion has now been taken up across 21 Member States. Member States intend to mobilise nearly €3.2 billion of the new allocation for cooperation with Ukraine. Investment plans are due by 15 February 2027, followed by Commission assessment and Council procedures.",
+      "deep_analysis": {
+        "work_kind": "official allocation",
+        "research_question": "",
+        "main_finding": "Second-call tentative allocations were adopted.",
+        "method_or_basis": "Read the substantive DG DEFIS official release, including loan terms, allocation table and procedural next steps.",
+        "qualification": "Tentative allocation, not approved national investment plans, binding procurement contracts or disbursements.",
+        "radar_relevance": "New tentative SAFE loan allocation adopted by the Commission; economically substantive procurement financing development.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en — opened underlying matching primary source."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+            "title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read the substantive DG DEFIS official release, including loan terms, allocation table and procedural next steps."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "New tentative SAFE loan allocation adopted by the Commission; economically substantive procurement financing development."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:40Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.defence_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "allocates",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Tentative allocation, not approved national investment plans, binding procurement contracts or disbursements.",
+          "text": "The Commission adopted tentative second-call SAFE allocations of nearly €12.7 billion for ten Member States.",
+          "confidence": "medium",
+          "record_key": "link:https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+          "merit": 97,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:c48545fa96021081:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiuAJBVV95cUxORWpuN3huQl9hUTFuTFA1cGhCUXFOYjBiZHl5SW10b3lHMXh2bFNRSEFqR3c2aExSNjFhOXcwekJPb2F4eVNIS1VXM1JuTl90UVR0Wk5UQUpjQjA1Ym1aaVh3WElqc2x4M2JxOFBuWDdCYUFuQ0VRd1FkbmxJZHkxM3lMZXdxY29POFNEVlBhaUZzMGZickxoRjc3YlJGLVpkVmR3OFg5eTRKQWRFeEtvMzd5UTdLc25acDllYlFocnJYT3lKaHlyNUdaMXhMMWR0dS1FVmYzVkNMTDI3LVdMRWdqemVYeGdUUlNIYWgyYzdSZjNEMC1OdmdvNDhTRzVvNUNzTDBYZjdWTXhReGdjMWVha002bWladTBLRGsxQ0VxTGVYZVU1NGh2RExjUjlGM0xjVlVidkU?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "a3d0309a",
+      "identity_hash": "03f428f8a5d148af",
+      "reader_title": "EU adopts 22nd sanctions package against Russia",
+      "reader_what": "The Council extended sanctions for three years and imposed further restrictions targeting Russian financial networks and revenue streams.",
+      "reader_why": "The package alters legal constraints and compliance exposures for cross-border finance and trade.",
+      "reader_more": "The measures cover finance, cryptoasset channels, energy and trade, and seek to limit circumvention. The Council announced the adopted package on 17 December, including extension to the end of 2029. Specific legal provisions determine application.",
+      "deep_analysis": {
+        "work_kind": "official sanctions decision",
+        "research_question": "",
+        "main_finding": "The EU extended sanctions and added restrictions in its 22nd package.",
+        "method_or_basis": "Google News RSS could not be opened; recovered full matching Council press release by exact title and date.",
+        "qualification": "Adopted sanctions do not establish achieved reductions in Russian revenues or evasion.",
+        "radar_relevance": "Council adopted a substantive new sanctions package extending and widening European economic restrictions.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORWpuN3huQl9hUTFuTFA1cGhCUXFOYjBiZHl5SW10b3lHMXh2bFNRSEFqR3c2aExSNjFhOXcwekJPb2F4eVNIS1VXM1JuTl90UVR0Wk5UQUpjQjA1Ym1aaVh3WElqc2x4M2JxOFBuWDdCYUFuQ0VRd1FkbmxJZHkxM3lMZXdxY29POFNEVlBhaUZzMGZickxoRjc3YlJGLVpkVmR3OFg5eTRKQWRFeEtvMzd5UTdLc25acDllYlFocnJYT3lKaHlyNUdaMXhMMWR0dS1FVmYzVkNMTDI3LVdMRWdqemVYeGdUUlNIYWgyYzdSZjNEMC1OdmdvNDhTRzVvNUNzTDBYZjdWTXhReGdjMWVha002bWladTBLRGsxQ0VxTGVYZVU1NGh2RExjUjlGM0xjVlVidkU?oc=5 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/ — Google News RSS could not be opened; recovered full matching Council press release by exact title and date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+            "title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU - Council, European Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Google News RSS could not be opened; recovered full matching Council press release by exact title and date."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Council adopted a substantive new sanctions package extending and widening European economic restrictions."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:41Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "sanctions.package",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "sanctions",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Adopted sanctions do not establish achieved reductions in Russian revenues or evasion.",
+          "text": "The Council adopted the 22nd Russia sanctions package and extended sanctions through the end of 2029.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMiuAJBVV95cUxORWpuN3huQl9hUTFuTFA1cGhCUXFOYjBiZHl5SW10b3lHMXh2bFNRSEFqR3c2aExSNjFhOXcwekJPb2F4eVNIS1VXM1JuTl90UVR0Wk5UQUpjQjA1Ym1aaVh3WElqc2x4M2JxOFBuWDdCYUFuQ0VRd1FkbmxJZHkxM3lMZXdxY29POFNEVlBhaUZzMGZickxoRjc3YlJGLVpkVmR3OFg5eTRKQWRFeEtvMzd5UTdLc25acDllYlFocnJYT3lKaHlyNUdaMXhMMWR0dS1FVmYzVkNMTDI3LVdMRWdqemVYeGdUUlNIYWgyYzdSZjNEMC1OdmdvNDhTRzVvNUNzTDBYZjdWTXhReGdjMWVha002bWladTBLRGsxQ0VxTGVYZVU1NGh2RExjUjlGM0xjVlVidkU?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:03f428f8a5d148af:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnVFSDdwcEppdWVDMTZXbEo0YUQxQTA1OENSbUwtcGJYNGRpbU9HUFhUa2NiTDVPaDdwSW5JVWZzb09nUnNqTkt5b0xiTGw3UEd6SURhOWNXVlB4UjFWSG0ydjNWLWdLUFFfd3lpT3pzQU53SU9VVFpTZ0JPcS1SZllMaUR1ME5KbDl3NjFLNjNKZWZUcnhNWnM1b2lkOWEwUEplUUxJOWRiVl9kNzVWUWtRODZudDJudl92bkFpRUU4TGM?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "29e3fb1e",
+      "identity_hash": "44a797c80eb18196",
+      "reader_title": "Reuters explains the EU’s 22nd Russia sanctions package",
+      "reader_what": "Reuters reports the measures adopted in the EU’s latest Russia sanctions package, including new financial and trade restrictions.",
+      "reader_why": "The detailed coverage clarifies cross-border restrictions and possible compliance implications.",
+      "reader_more": "The factbox details measures targeting financial networks and revenue streams, including restrictions on cryptocurrency-related activity and trade. It reports the same package as the Council release of 17 December. It is not a second sanctions decision.",
+      "deep_analysis": {
+        "work_kind": "independent news factbox",
+        "research_question": "",
+        "main_finding": "The factbox explains the scope of the adopted package.",
+        "method_or_basis": "Recovered the matching Reuters factbox from ThePrint syndication dated 17 December after supplied RSS blocked.",
+        "qualification": "Reporting on the same legal event as the Council release; implementation effects are not demonstrated.",
+        "radar_relevance": "Independent substantive Reuters factbox details the newly adopted sanctions package; same underlying event as Council release, not independent policy action.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnVFSDdwcEppdWVDMTZXbEo0YUQxQTA1OENSbUwtcGJYNGRpbU9HUFhUa2NiTDVPaDdwSW5JVWZzb09nUnNqTkt5b0xiTGw3UEd6SURhOWNXVlB4UjFWSG0ydjNWLWdLUFFfd3lpT3pzQU53SU9VVFpTZ0JPcS1SZllMaUR1ME5KbDl3NjFLNjNKZWZUcnhNWnM1b2lkOWEwUEplUUxJOWRiVl9kNzVWUWtRODZudDJudl92bkFpRUU4TGM?oc=5 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://theprint.in/world/factbox-whats-in-the-eus-22nd-package-of-sanctions-against-russia-2/3129655/ — Recovered the matching Reuters factbox from ThePrint syndication dated 17 December after supplied RSS blocked."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_reuters_full_text",
+            "url": "https://theprint.in/world/factbox-whats-in-the-eus-22nd-package-of-sanctions-against-russia-2/3129655/",
+            "title": "What's in the EU's 22nd package of sanctions against Russia?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Recovered the matching Reuters factbox from ThePrint syndication dated 17 December after supplied RSS blocked."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Independent substantive Reuters factbox details the newly adopted sanctions package; same underlying event as Council release, not independent policy action."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:41Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "sanctions.package",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "sanctions",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Reporting on the same legal event as the Council release; implementation effects are not demonstrated.",
+          "text": "Reuters reports the Council’s adoption of new sanctions targeting finance, trade and Russian revenue streams.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnVFSDdwcEppdWVDMTZXbEo0YUQxQTA1OENSbUwtcGJYNGRpbU9HUFhUa2NiTDVPaDdwSW5JVWZzb09nUnNqTkt5b0xiTGw3UEd6SURhOWNXVlB4UjFWSG0ydjNWLWdLUFFfd3lpT3pzQU53SU9VVFpTZ0JPcS1SZllMaUR1ME5KbDl3NjFLNjNKZWZUcnhNWnM1b2lkOWEwUEplUUxJOWRiVl9kNzVWUWtRODZudDJudl92bkFpRUU4TGM?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:44a797c80eb18196:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMixAFBVV95cUxQLU54SDVYdS1QWWl4ZWxkX3JSZndheUZob0MwcTd3NUFIcmVCcHhTbHNrMXhhTXE1OENjdkpSeWZsdFBSeGh0cjQ4dWdEYUJlM1RfOEhjakN2ZlU0dXA3VnFNVHlkLWlxU212OVY3ZW1KeEdMLVRHNjZKRUI1RXpHQ3FJMmM1MlJlY3B2Y05RTDA2ZDVGdzFMWUJ1LTRmWHdIWUJpcUVBZzM4N0R0ZFA0aHpLSFI5aFNYSUFqY1dQdUhnMEtk?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "ec79b4fe",
+      "identity_hash": "371b1af4b915503f",
+      "reader_title": "EU and India deepen strategic trade and technology cooperation",
+      "reader_what": "EU and Indian leaders confirmed signature of the trade agreement and agreed to upgrade strategic technology cooperation.",
+      "reader_why": "Trade and technology collaboration creates new opportunities to diversify strategic economic relationships.",
+      "reader_more": "The statement also welcomes signed Horizon Europe association and climate support agreements. The FTA envisages liberalisation of more than 96% of EU exports and more than 99% of Indian exports. Investment protection negotiations remain separate and unfinished.",
+      "deep_analysis": {
+        "work_kind": "joint official declaration",
+        "research_question": "",
+        "main_finding": "Trade agreement signed and leaders agreed on upgraded strategic technology cooperation.",
+        "method_or_basis": "Read matching official Council joint press release dated 16 December (English text on Council language variant).",
+        "qualification": "Treaty signature and coordination commitments are not ratification, market opening in force or achieved trade diversification.",
+        "radar_relevance": "Joint leadership statement announces concrete partnership measures including trade and technology coordination.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLU54SDVYdS1QWWl4ZWxkX3JSZndheUZob0MwcTd3NUFIcmVCcHhTbHNrMXhhTXE1OENjdkpSeWZsdFBSeGh0cjQ4dWdEYUJlM1RfOEhjakN2ZlU0dXA3VnFNVHlkLWlxU212OVY3ZW1KeEdMLVRHNjZKRUI1RXpHQ3FJMmM1MlJlY3B2Y05RTDA2ZDVGdzFMWUJ1LTRmWHdIWUJpcUVBZzM4N0R0ZFA0aHpLSFI5aFNYSUFqY1dQdUhnMEtk?oc=5 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://www.consilium.europa.eu/sk/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/ — Read matching official Council joint press release dated 16 December (English text on Council language variant)."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://www.consilium.europa.eu/sk/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
+            "title": "Joint press release following the EU-India Leaders' meeting - Council, European Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read matching official Council joint press release dated 16 December (English text on Council language variant)."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Joint leadership statement announces concrete partnership measures including trade and technology coordination."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:42Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union and India",
+            "class": "other"
+          },
+          "mechanism": "coordinates",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Treaty signature and coordination commitments are not ratification, market opening in force or achieved trade diversification.",
+          "text": "EU and India agreed to upgrade the Trade and Technology Council with a focus on strategic value chains.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMixAFBVV95cUxQLU54SDVYdS1QWWl4ZWxkX3JSZndheUZob0MwcTd3NUFIcmVCcHhTbHNrMXhhTXE1OENjdkpSeWZsdFBSeGh0cjQ4dWdEYUJlM1RfOEhjakN2ZlU0dXA3VnFNVHlkLWlxU212OVY3ZW1KeEdMLVRHNjZKRUI1RXpHQ3FJMmM1MlJlY3B2Y05RTDA2ZDVGdzFMWUJ1LTRmWHdIWUJpcUVBZzM4N0R0ZFA0aHpLSFI5aFNYSUFqY1dQdUhnMEtk?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:371b1af4b915503f:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "fcd4be7c",
+      "identity_hash": "1cb3aacc3b73a30d",
+      "reader_title": "EU and India sign free trade agreement",
+      "reader_what": "Reuters confirms the EU–India signing on 16 December after negotiations concluded in January.",
+      "reader_why": "The trade pact is intended to provide alternative market access and diversify bilateral economic ties.",
+      "reader_more": "The report places the agreement in the context of both sides seeking diversified trading relationships. The Commission projects higher EU exports by 2037. India’s commerce secretary expected implementation by mid-2027, following ratification.",
+      "deep_analysis": {
+        "work_kind": "independent news report",
+        "research_question": "",
+        "main_finding": "The EU–India FTA was signed, with ratification still required.",
+        "method_or_basis": "Exact Reuters article and full matching syndication on Euronext; RSS unavailable.",
+        "qualification": "Signature is confirmed; projected trade benefits and expected ratification timing are not realised outcomes.",
+        "radar_relevance": "Reports a signed FTA with direct trade and dependency implications; same signature as joint press release, not a second signing.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://live.euronext.com/en/financial-news/eu-and-india-sign-free-trade-agreement — Exact Reuters article and full matching syndication on Euronext; RSS unavailable."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_reuters_full_text",
+            "url": "https://live.euronext.com/en/financial-news/eu-and-india-sign-free-trade-agreement",
+            "title": "EU and India sign free trade agreement",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact Reuters article and full matching syndication on Euronext; RSS unavailable."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Reports a signed FTA with direct trade and dependency implications; same signature as joint press release, not a second signing."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:42Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union and India",
+            "class": "other"
+          },
+          "mechanism": "partners",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Signature is confirmed; projected trade benefits and expected ratification timing are not realised outcomes.",
+          "text": "The EU and India signed their free trade agreement on 16 December 2026.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5",
+          "merit": 64,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:1cb3aacc3b73a30d:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRmx3Smh2dU1aOHVHZjVvcWdvVlBIYkJQZjhYYjFob0dxZjUyckxXbEVTdVFvTWxRdnFrRjRCaThfckVOLTZGWXB3b3FDaUdtOGVFTVhJcVM5a1ZvSkJTM0V2TTI5RWV4b3hXdHM0UER3dF9hSVdGYW5sNWo2WFhOWG1pQjhIaGZDX0ctS0E2VUFmQ1lNVHluSFpNTGtjdEc3MzRGaE41VkttdXNGQmo4enBjZ0hlQ2hGTF9oZm1VTG1HZ21CYlloRGNZVVp2T3BjVmdQMGtuQldrTXZVX2l3?oc=5": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "02739f6b",
+      "identity_hash": "735feabc5b6825a0",
+      "reader_title": "Costa confirms EU–India trade and maritime agreements",
+      "reader_what": "Costa confirmed the trade signing and a cooperation agreement between the EU naval operation and Indian Navy.",
+      "reader_why": "Maritime security coordination relates to the resilience of trade routes linking Europe and India.",
+      "reader_more": "The remarks describe these as part of the strategic partnership established earlier in the year. Maritime cooperation is intended to protect freedom of navigation. The FTA signing is the same event reported in the joint release and Reuters coverage.",
+      "deep_analysis": {
+        "work_kind": "official speech reporting events",
+        "research_question": "",
+        "main_finding": "Costa confirmed the FTA and a new naval cooperation framework.",
+        "method_or_basis": "Recovered matching official Council speech dated 16 December, including specific references to both agreements.",
+        "qualification": "The maritime agreement is a cooperation framework, not evidence that navigation risks have decreased.",
+        "radar_relevance": "Official remarks report concrete signed agreements, including maritime cooperation relevant to secure trade routes, not merely diplomatic aspirations.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRmx3Smh2dU1aOHVHZjVvcWdvVlBIYkJQZjhYYjFob0dxZjUyckxXbEVTdVFvTWxRdnFrRjRCaThfckVOLTZGWXB3b3FDaUdtOGVFTVhJcVM5a1ZvSkJTM0V2TTI5RWV4b3hXdHM0UER3dF9hSVdGYW5sNWo2WFhOWG1pQjhIaGZDX0ctS0E2VUFmQ1lNVHluSFpNTGtjdEc3MzRGaE41VkttdXNGQmo4enBjZ0hlQ2hGTF9oZm1VTG1HZ21CYlloRGNZVVp2T3BjVmdQMGtuQldrTXZVX2l3?oc=5 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://www.consilium.europa.eu/bg/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/ — Recovered matching official Council speech dated 16 December, including specific references to both agreements."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://www.consilium.europa.eu/bg/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/",
+            "title": "Press remarks by President António Costa ahead of the EU-India Leaders’ meeting - Council, European Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Recovered matching official Council speech dated 16 December, including specific references to both agreements."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Official remarks report concrete signed agreements, including maritime cooperation relevant to secure trade routes, not merely diplomatic aspirations."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:43Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "partnership.like_minded_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union and India",
+            "class": "other"
+          },
+          "mechanism": "collaborates",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "The maritime agreement is a cooperation framework, not evidence that navigation risks have decreased.",
+          "text": "Costa confirmed an agreement between Operation ATALANTA and the Indian Navy to cooperate on maritime security.",
+          "confidence": "medium",
+          "record_key": "link:https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRmx3Smh2dU1aOHVHZjVvcWdvVlBIYkJQZjhYYjFob0dxZjUyckxXbEVTdVFvTWxRdnFrRjRCaThfckVOLTZGWXB3b3FDaUdtOGVFTVhJcVM5a1ZvSkJTM0V2TTI5RWV4b3hXdHM0UER3dF9hSVdGYW5sNWo2WFhOWG1pQjhIaGZDX0ctS0E2VUFmQ1lNVHluSFpNTGtjdEc3MzRGaE41VkttdXNGQmo4enBjZ0hlQ2hGTF9oZm1VTG1HZ21CYlloRGNZVVp2T3BjVmdQMGtuQldrTXZVX2l3?oc=5",
+          "merit": 61,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:735feabc5b6825a0:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0015": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "023143dd",
+      "identity_hash": "f699840b11b4b2ac",
+      "reader_title": "General Court annuls Nvidia merger-referral decision",
+      "reader_what": "The General Court annulled the Commission’s acceptance of Italy’s Nvidia–Run:ai merger referral because it was late.",
+      "reader_why": "Clarifies procedural limits on EU scrutiny of acquisitions of strategically relevant technology companies.",
+      "reader_more": "The judgment concerns Article 22 of the EU Merger Regulation and the national authority’s call-in powers. The Court did not generally rule out referral by authorities with valid call-in powers. The underlying transaction had already been cleared.",
+      "deep_analysis": {
+        "work_kind": "court judgment",
+        "research_question": "",
+        "main_finding": "The acceptance of Italy’s referral was annulled as time-barred.",
+        "method_or_basis": "Inspected supplied substantive judgment text from the official Cellar route and matching Court press release CJEU 182/26 confirming the disposition.",
+        "qualification": "Judgment concerns merger referral timing, not a general exemption from merger or investment screening.",
+        "radar_relevance": "Court ruling changes how the merger referral deadline operates for an acquisition of technology capability; concrete legal development.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0015 web anti-robot gate."
+          },
+          {
+            "step": "scanner_validation_route",
+            "outcome": "success",
+            "note": "Inspected matching official Cellar judgment text in package for CELEX 62025TJ0015 at http://publications.europa.eu/resource/cellar/663f3fcb-f935-11f1-b38b-01aa75ed71a1.0001.05/DOC_1"
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Court of Justice press release 182/26 confirms disposition and reasoning."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
+            "title": "Judgment of the General Court (Seventh Chamber, sitting with five Judges) of 16 December 2026.#Nvidia Corp. v European Commission.#Competition – Mergers – Information and communication technology sector – Article 22(1) of Regulation (EC) No 139/2004 – Referral request to the Commission from a national authority competent to examine the concentration based on call-in powers – Time limit for submitting the referral request – Concept of ‘made known’ – Commission decision to examine the concentration – Call-in powers of Member State competition authorities.#Case T-15/25.",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_judgment_excerpt",
+            "url": "http://publications.europa.eu/resource/cellar/663f3fcb-f935-11f1-b38b-01aa75ed71a1.0001.05/DOC_1",
+            "title": "Nvidia Corp. v European Commission, T-15/25",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Inspected supplied substantive judgment text from the official Cellar route and matching Court press release CJEU 182/26 confirming the disposition."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Court ruling changes how the merger referral deadline operates for an acquisition of technology capability; concrete legal development."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:43Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "econsec.investment_security",
+          "secondary_objects": [],
+          "actor": {
+            "name": "General Court of the European Union",
+            "class": "court"
+          },
+          "mechanism": "governs",
+          "direction": "becomes_conditional",
+          "status": "delivered",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Judgment concerns merger referral timing, not a general exemption from merger or investment screening.",
+          "text": "The General Court annulled the Commission decision accepting Italy’s referral of Nvidia’s Run:ai acquisition as time-barred.",
+          "confidence": "medium",
+          "record_key": "link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TJ0015",
+          "merit": 97,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:f699840b11b4b2ac:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=298faefc-fa17-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "aed6f070",
+      "identity_hash": "91a74075252f29cc",
+      "reader_title": "EU–Australia FTA conclusion proposal",
+      "reader_what": "Council document 17424/26 transmits Commission proposal COM(2026) 691 final on conclusion of the EU–Australia FTA.",
+      "reader_more": "The cover is dated 17 December and the Commission proposal is dated 16 December. This is the same underlying proposal represented by the supplied canonical record. It is not a separate Council adoption or implementation decision.",
+      "deep_analysis": {
+        "work_kind": "official legislative proposal",
+        "research_question": "",
+        "main_finding": "Council transmission of the Commission’s conclusion proposal.",
+        "method_or_basis": "Inspected official supplied PDF with Council cover and Commission document number; document counterpart verified by exact title and COM number.",
+        "qualification": "Proposal only; no Council decision concluding the FTA has been established.",
+        "radar_relevance": "Same exact-title Commission conclusion proposal as supplied canonical job; Council cover transmits the identical COM(2026) 691 final, not separate legislative development.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=298faefc-fa17-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://data.consilium.europa.eu/doc/document/ST-17424-2026-INIT/en/pdf — Inspected official supplied PDF with Council cover and Commission document number; document counterpart verified by exact title and COM number."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-17424-2026-INIT/en/pdf",
+            "title": "Proposal for a COUNCIL DECISION on the conclusion of the Free Trade Agreement between the European Union and Australia - Publications Office of the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Inspected official supplied PDF with Council cover and Commission document number; document counterpart verified by exact title and COM number."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "DUPLICATE",
+        "reason": "Same exact-title Commission conclusion proposal as supplied canonical job; Council cover transmits the identical COM(2026) 691 final, not separate legislative development."
+      },
+      "duplicate": {
+        "status": "duplicate",
+        "duplicate_of": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=aca591a2-f9fd-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+        "reason": "Exact normalized title and identical COM(2026) 691 final proposal transmitted via different Publications Office document record."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:43Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_c",
+      "corpus_scope": "main",
+      "source_hash": "a327898b",
+      "identity_hash": "0a4331d1a77b0a7a",
+      "reader_title": "EU and Ukraine sign defence industrial partnership",
+      "reader_what": "The Commission and Ukraine signed a strategic defence industrial partnership memorandum, alongside €2.9 billion disbursed to Ukraine.",
+      "reader_why": "The framework is designed to deepen joint industrial production, standards and procurement coordination.",
+      "reader_more": "The memorandum establishes common coordination for existing bilateral arrangements and supports industrial integration, procurement and standards alignment. The Commission announced plans to transfer €1 billion between support instruments. Concrete partnership implementation work is expected in 2027.",
+      "deep_analysis": {
+        "work_kind": "official partnership announcement",
+        "research_question": "",
+        "main_finding": "EU and Ukraine signed an industrial cooperation memorandum; the Commission separately disbursed €2.9 billion.",
+        "method_or_basis": "Read full matching DG DEFIS dated press article including the two separate actions and implementation paragraphs.",
+        "qualification": "Signed memorandum is a framework; the payment is Ukraine Facility support, not all defence industrial funding. No achieved industrial capacity increase is established.",
+        "radar_relevance": "Signed strategic defence industrial partnership and disbursement are verified substantive developments affecting European industrial cooperation.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en — opened underlying matching primary source."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_source",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+            "title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read full matching DG DEFIS dated press article including the two separate actions and implementation paragraphs."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Signed strategic defence industrial partnership and disbursement are verified substantive developments affecting European industrial cooperation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:44Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [
+        {
+          "object": "defence.production_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union and Ukraine",
+            "class": "other"
+          },
+          "mechanism": "partners",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-17",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Signed memorandum is a framework; the payment is Ukraine Facility support, not all defence industrial funding. No achieved industrial capacity increase is established.",
+          "text": "EU and Ukraine signed a memorandum establishing the Strategic Defence Industrial Partnership.",
+          "confidence": "medium",
+          "record_key": "link:https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+          "merit": 97,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:0a4331d1a77b0a7a:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:4948662651ed9d28": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "9a86eb4d",
+      "identity_hash": "5d156d505d72d874",
+      "reader_title": "Australian export adjustment to Chinese import sanctions",
+      "reader_what": "The authors find that market adjustments moderated effects of Chinese restrictions on nine Australian export industries in 2020–21.",
+      "reader_more": "They distinguish finding alternative buyers, indirect market routing and adapting products. Adjustment opportunities varied with market characteristics and commodity types. The study examines Australia and China, without directly establishing European exposure or response.",
+      "deep_analysis": {
+        "work_kind": "historical empirical study",
+        "research_question": "",
+        "main_finding": "Autonomous market adjustment moderated the economic and political effects of restrictions on Australian exports.",
+        "method_or_basis": "DOI unavailable in live retrieval; inspected substantive matching publisher PDF excerpt in package; ANU research repository independently confirms authors, title and abstract.",
+        "qualification": "The findings concern the Australian case; they cannot establish effects of comparable restrictions on Europe.",
+        "radar_relevance": "Historical study provides substantive sanctions evidence for Australia but does not examine Europe’s dependencies, policies or outcomes; transferable analogy alone fails European relevance.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1080/09692290.2022.2090019 — web retrieval inaccessible; see recovery route."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://content.openalex.org/works/W4284703936.pdf — DOI unavailable in live retrieval; inspected substantive matching publisher PDF excerpt in package; ANU research repository independently confirms authors, title and abstract."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "supplied_publisher_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W4284703936.pdf",
+            "title": "Market adjustments to import sanctions: lessons from Chinese restrictions on Australian trade, 2020–21",
+            "evidence_used": true
+          },
+          {
+            "kind": "author_institutional_research_record",
+            "url": "https://researchportalplus.anu.edu.au/en/publications/market-adjustments-to-import-sanctions-lessons-from-chinese-restr/",
+            "title": "Market adjustments to import sanctions: lessons from Chinese restrictions on Australian trade, 2020–21",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "DOI unavailable in live retrieval; inspected substantive matching publisher PDF excerpt in package; ANU research repository independently confirms authors, title and abstract."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "OUT_OF_SCOPE",
+        "reason": "Historical study provides substantive sanctions evidence for Australia but does not examine Europe’s dependencies, policies or outcomes; transferable analogy alone fails European relevance."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:44Z",
+      "deep_scan_package_id": "worker-a-20261218T122720Z-d301afe79567",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:12a21c7753f6a9c0": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "9c49c4f3",
+      "identity_hash": "1b88a30b19dd60cb",
+      "reader_title": "EU pandemic recovery finance changed the approach to crisis support",
+      "reader_what": "The author argues that the pandemic reforms established more preventive fiscal support than the euro-area crisis response.",
+      "reader_why": "Shared financing can help member states absorb severe shocks without relying exclusively on after-the-fact rescues.",
+      "reader_more": "The study compares the Recovery and Resilience Facility, SURE and the ESM pandemic credit line with the earlier euro-area crisis. It argues that these instruments extend risk-sharing without establishing a permanent fiscal federation. The realised economic-security effects are not demonstrated.",
+      "deep_analysis": {
+        "work_kind": "historical institutionalist political economy study",
+        "research_question": "How far did pandemic-era EU fiscal reforms depart from the earlier crisis response?",
+        "main_finding": "The author argues that pandemic-era instruments shift the EU toward preventive risk-sharing rather than relying solely on conditional rescue support after a crisis.",
+        "method_or_basis": "Historical institutionalist analysis of institutional reforms and political leaders’ public statements, comparing EU pandemic and euro-area crisis responses.",
+        "qualification": "The work interprets institutional design and political agreements, not measured economic-security effects or causal impacts on supply resilience.",
+        "radar_relevance": "Historical evidence on financial shock absorption and EU solidarity; economic-security admission is borderline because the main research objective is fiscal integration.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1111/jcms.13246 returned inaccessible via web open."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact article title and author recovered a complete matching open-access PMC journal copy, PMC8657515; verified DOI, author, journal and publication date."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Read the matching PMC article body and supplied first-party PDF text, including discussion of the ESM, SURE and Recovery and Resilience Facility."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_full_text",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8657515/",
+            "title": "Fiscal Integration in an Experimental Union: How Path-Breaking Was the EU’s Response to the COVID-19 Pandemic?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The complete repository article matches DOI 10.1111/jcms.13246 and original author; article dated 5 September 2021. Primary conclusions concern fiscal reforms, not supply-security outcomes."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_FINANCIAL_RESILIENCE_BOUNDARY",
+        "reason": "The work examines concrete EU capacities for responding to an external systemic shock and preserving economic interdependence (Route 2), but its central question is fiscal integration rather than strategic economic exposure. Its treatment of disrupted supply chains and medical export controls is contextual, not the primary research object. Human judgement is appropriate on the boundary with ordinary macroeconomics."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied canonical duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:44Z",
+      "deep_scan_package_id": "worker-b-20261218T122728Z-a1f4c525a341",
+      "claims": [
+        {
+          "object": "econsec.financial_resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "supports",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2021-09-05",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The work interprets institutional design and political agreements, not measured economic-security effects or causal impacts on supply resilience.",
+          "text": "The author identifies new preventive risk-sharing capacity in the EU pandemic response, particularly common fiscal support for member states hit by systemic shocks.",
+          "confidence": "medium",
+          "record_key": "historical:id:12a21c7753f6a9c0",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:1b88a30b19dd60cb:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.1177/17480485261511809": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "4ef26b5e",
+      "identity_hash": "b410ce0c2cd3be47",
+      "reader_title": "REPowerEU reframes clean energy as a security imperative",
+      "reader_what": "The authors find that REPowerEU presents reducing Russian fossil-fuel dependence and climate action as mutually reinforcing security priorities.",
+      "reader_why": "The framing links European energy independence with the rationale for accelerating the transition.",
+      "reader_more": "The study traces Commission discourse framing Russian fossil-fuel dependence as a threat. It argues that climate neutrality is recast as a condition of the security-oriented energy transition, rather than its sole driving purpose. The authors analyse official communications, not physical energy-system outcomes.",
+      "deep_analysis": {
+        "work_kind": "qualitative discourse analysis",
+        "research_question": "How does the EU construct and justify the energy transition through REPowerEU?",
+        "main_finding": "The authors argue that REPowerEU’s security framing intertwines climate policy and energy independence, repositioning climate neutrality within the policy rationale.",
+        "method_or_basis": "Author-deposited corpus description identifies 37 excerpts from eight Commission documents from 2022 and 2025, qualitative coding with seven thematic codes and independent coding reconciliation.",
+        "qualification": "The available abstract and author data description support conclusions about discourse; actual changes in energy supply, prices or emissions are not assessed.",
+        "radar_relevance": "Direct EU energy security, dependence on Russian fossil fuels and securitization of transition policy.",
+        "confidence": "medium",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1177/17480485261511809 returned inaccessible via web open."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title plus authors recovered matching published author abstract at SciLit (DOI 10.1177/17480485261511809, first published 14 December 2026). SAGE listing confirms title and authors."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Author-deposited Zenodo record 22961010 matches the paper title and both creators and supplies substantive details about corpus construction, coding and inter-coder checks. Direct SAGE article body inaccessible."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_abstract_reproduced",
+            "url": "https://www.scilit.com/sources/019f25dfa0ff70e2b726c09a11fb82d0",
+            "title": "Constructing Green Security: REPowerEU and the Securitization of EU Energy Transition Discourse",
+            "evidence_used": true
+          },
+          {
+            "kind": "author_data_repository",
+            "url": "https://zenodo.org/records/22961010",
+            "title": "Constructing Green Security: REPowerEU and the Securitization of EU Energy Transition Discourse — research data",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The reproduced author abstract and the matching author-deposited research material jointly establish the research question, finding and methods. Full paper body not accessed."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_ENERGY_DEPENDENCE_AND_SECURITY",
+        "reason": "Routes 1 and 3: a completed discourse study of REPowerEU explicitly examines how dependence on Russian fossil fuels and energy security reframe the EU energy transition and its policy rationale."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied canonical duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:45Z",
+      "deep_scan_package_id": "worker-b-20261218T122728Z-a1f4c525a341",
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "shapes",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The available abstract and author data description support conclusions about discourse; actual changes in energy supply, prices or emissions are not assessed.",
+          "text": "The authors find that REPowerEU Commission discourse links climate neutrality and energy independence, framing Russian fossil-fuel dependence as a security threat.",
+          "confidence": "medium",
+          "record_key": "link:https://doi.org/10.1177/17480485261511809",
+          "merit": 77,
+          "origin": "deep_scan",
+          "era": "current",
+          "provisional": false,
+          "claim_id": "c:b410ce0c2cd3be47:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
+    },
+    "link:https://doi.org/10.54648/eerr2026041": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "strand_a",
+      "corpus_scope": "main",
+      "source_hash": "1ff88fe6",
+      "identity_hash": "12b226aa7867f472",
+      "reader_title": "The costs of unanimity in EU foreign policy",
+      "reader_what": "The author distinguishes veto-related costs to EU foreign policy efficiency, effectiveness and credibility.",
+      "reader_more": "The paper develops a typology of vetoes, discusses compromises and underused legal alternatives, and considers the costs of replacing unanimity. Its focus is the general foreign and security policy decision process. The available material does not identify a particular economic-security instrument or effect.",
+      "deep_analysis": {
+        "work_kind": "EU legal and institutional analysis",
+        "research_question": "What distinct costs does the unanimity rule impose on EU foreign policy and how might they be reduced?",
+        "main_finding": "Vetoes can delay or prevent decisions, dilute policy and impair EU credibility; alternative decision mechanisms also involve trade-offs.",
+        "method_or_basis": "Legal and conceptual analysis of Article 31(1) TEU, veto typology and procedural alternatives.",
+        "qualification": "Publisher and author abstracts support the analytical framework, but detailed examples and the article body were not recovered.",
+        "radar_relevance": "General CFSP governance is adjacent to economic security but the available primary evidence does not establish a substantive economic-security mechanism.",
+        "confidence": "medium",
+        "why_supported": false
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.54648/eerr2026041 returned inaccessible via web open."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Exact title and author recovered matching ECPR author conference-paper abstract, which independently confirms the typology and central argument of the matching publisher abstract supplied in the package."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Examined the matching Kluwer article abstract reproduced in package source material, DOI/article number EERR2026041, and cross-checked against ECPR author abstract. Direct Kluwer full article body inaccessible."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_retrieved_publisher_abstract",
+            "url": "https://kluwerlawonline.com/journalarticle/European+Foreign+Affairs+Review/31.1/EERR2026041",
+            "title": "The Cost of Unanimity",
+            "evidence_used": true
+          },
+          {
+            "kind": "author_conference_abstract",
+            "url": "https://events.ecpr.eu/Events/Event/PaperDetails/86770",
+            "title": "The Cost of Unanimity",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive matching publisher abstract in the package and author conference precursor support the central legal analysis. Conference abstract is corroboration, not the assigned journal article itself; specific applications to sanctions or economic-security policies are not established."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_SUBJECT",
+        "reason": "Route 1 lacks a substantiated geoeconomic relationship or specific sanctions decision; Route 2 lacks evidence on European economic-security exposures or outcomes; Route 3 centres on general CFSP unanimity and veto costs rather than economic-security instruments. The institutional topic is adjacent, but the available work does not establish a central economic-security subject."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied canonical duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:45Z",
+      "deep_scan_package_id": "worker-b-20261218T122728Z-a1f4c525a341",
+      "claims": [],
+      "claims_profile": "radar-claims-v1"
+    },
+    "historical:id:ce1f07bca35aac07": {
+      "profile": "deep-reader-v2-authoritative",
+      "strand": "A",
+      "corpus_scope": "historical",
+      "source_hash": "bef34839",
+      "identity_hash": "93188f80eb1e371e",
+      "reader_title": "Britain’s pre-Brexit economic exposure to EU partners",
+      "reader_what": "The 2014 economic-interdependence index put Britain’s links with the other EU countries almost twice as high as with America.",
+      "reader_why": "Potential new trade and investment barriers threatened particularly important cross-border economic relationships.",
+      "reader_more": "Elcano’s index combines goods and services trade, direct investment and cross-border bank flows with a separate partner-risk assessment. The EU-27 collectively scored 30 on the interdependence index, compared with 16 for the United States. The study argues that withdrawal could put these ties at risk, not that those projected effects had already occurred.",
+      "deep_analysis": {
+        "work_kind": "strategic economic exposure analysis",
+        "research_question": "How economically interdependent was the United Kingdom with its partners before a possible Brexit?",
+        "main_finding": "In 2014 the other EU countries collectively were by far Britain’s largest economic partner on the authors’ interdependence index; the authors warn that withdrawal could weaken cross-border links.",
+        "method_or_basis": "Elcano strategic opportunity and risk index using trade in goods and services, FDI stocks and flows, cross-border bank flows and country risk; data for 2014.",
+        "qualification": "This is a pre-referendum baseline using a composite index, not observed Brexit effects or a causal prediction of their magnitude.",
+        "radar_relevance": "Historical baseline of EU–UK trade and investment exposure and the economic implications of possible market-access restrictions.",
+        "confidence": "high",
+        "why_supported": true
+      },
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.realinstitutoelcano.org/en/analyses/the-interdependence-of-the-british-economy-a-contribution-to-the-brexit-debate/ returned inaccessible via web open."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact English title recovered Elcano’s 2016 annual report entry for ARI 29/2016, by Alfredo Arahuetes and Federico Steinberg, dated 17 March 2016."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Elcano’s own January–February 2016 magazine, pp110–119, contains the complete matching Spanish-language original ARI 18/2016 by the same authors, with methodology, tables and conclusions; the English web page could not be opened."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text_original_language",
+            "url": "https://media.realinstitutoelcano.org/wp-content/uploads/2022/01/revista-elcano-ene-feb-2016.pdf#page=110",
+            "title": "La interdependencia de la economía británica: una contribución al debate sobre Brexit",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_bibliographic_record",
+            "url": "https://media.realinstitutoelcano.org/wp-content/uploads/2021/12/memoria-elcano-2016.pdf#page=54",
+            "title": "Memoria Elcano 2016 — English ARI publication listing",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "The publisher’s own Spanish-language original is the substantive source, and its annual report verifies the English edition title, authors and date. The analysis uses 2014 data; it precedes the referendum and is not an ex-post Brexit assessment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_TRADE_INVESTMENT_EXPOSURE",
+        "reason": "Routes 1 and 2: original pre-Brexit research quantifies the United Kingdom’s cross-border trade and financial interdependence with major partners and explicitly relates this exposure to possible barriers after EU withdrawal."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": "No supplied canonical duplicate candidate."
+      },
+      "deep_read_mode": "offline_llm_package_v2",
+      "reader_text_model": "user-provided-llm-subscription",
+      "reader_text_written_at": "2026-12-18T14:09:45Z",
+      "deep_scan_package_id": "worker-b-20261218T122728Z-a1f4c525a341",
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [
+            "fdi.inbound_flows",
+            "econsec.investment_security"
+          ],
+          "actor": {
+            "name": "Elcano Royal Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2016-03-17",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "GB"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "This is a pre-referendum baseline using a composite index, not observed Brexit effects or a causal prediction of their magnitude.",
+          "text": "The study finds that the United Kingdom was substantially more economically interdependent with the EU-27 collectively than with the United States in 2014 and identifies risks from possible withdrawal.",
+          "confidence": "high",
+          "record_key": "historical:id:ce1f07bca35aac07",
+          "merit": 57,
+          "origin": "deep_scan",
+          "era": "historical",
+          "provisional": false,
+          "claim_id": "c:93188f80eb1e371e:1",
+          "attributes": {}
+        }
+      ],
+      "claims_profile": "radar-claims-v1"
     }
   },
   "claims_profile": "radar-claims-v1",
-  "claims_updated_at": "2026-12-17T11:09:20Z"
+  "claims_updated_at": "2026-12-18T14:09:45Z"
 }
