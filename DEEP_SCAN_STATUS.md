@@ -8,39 +8,39 @@ A validated unsuccessful recovery is one pass; packaging alone is not a pass. Af
 
 - Authoritative V2 verified: **3993** (Main **1847** + Historical **2146**)
 - Automatic queue still needing V2 verification: **137** (Main **82** + Historical **55**)
-- Currently assigned to workers: **65** (Main **55** + Historical **10**)
+- Currently assigned to workers: **72** (Main **27** + Historical **45**)
 - Bounded access-recovery retries still eligible: **34**
 - Dropped after three failed recovery passes (archived): **216**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **72**
+- Automatic queue pending and not yet assigned: **65**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261220T090415Z-11822dd2b4aa`
+- Current package: `worker-a-20261220T095013Z-8346fc61cc10`
 - Assigned unresolved records: **36**
-  1. `link:https://data.consilium.europa.eu/doc/document/WK-18171-2026-INIT/en/pdf` — Handling and further distribution are under the sole responsibility of community members.
-  2. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=e6cf5c4a-fac0-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Commission Implementing Regulation (EU) 2026/2819 of 17 December 2026 on the distribution of tariff quotas opened under Regulation (EU) 2026/1384 of the European Parliament and of the Council addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170, amending Commission Implementing Regulation (EU) 2026/1930 and repealing Commission Implementing Regulation (EU) 2026/1457 - Publications Office of the EU
-  3. `link:https://doi.org/10.1177/18681026261504469` — Narrating Digital Sovereignty: Strategic Narrative Contestation Between China's Digital Silk Road and the EU's De–risking AI Governance (2020–2025)
-  4. `link:https://doi.org/10.1515/cjss-2026-0017` — The 10th Anniversary of the China-Poland Comprehensive Strategic Partnership: Achievements, Challenges, and Prospects
-  5. `link:https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/` — Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China – European Council on Foreign Relations
-  6. `link:https://doi.org/10.1080/19436149.2026.2772685` — Recolonization Risks in Critical Minerals: China, Central Asia, and the Global South’s Responses
-  7. `link:https://doi.org/10.1080/13563467.2026.2773450` — Transnational infrastructure projects and derisking in the Black Sea–Caspian region
-  8. `link:https://doi.org/10.1080/26889277.2026.2764444` — Accelerated development of high-strength steels with a focus on supply chain resilience and global warming potential
+  1. `historical:id:af5c7c33ac2a7766` — Export Controls and Outbound Investment Screening | CELIS
+  2. `historical:id:97ae4d20a7eb210d` — Economic Security in OECD Countries: CFIS 24 Panel | CELIS
+  3. `historical:id:58858116b9c8094e` — EU Foreign Subsidies Regulation: First Year in Practice
+  4. `historical:id:2d78f61145668874` — An Economic Assessment of the EU–Japan Economic Partnership Agreement with Realistic Preference Utilization Rates
+  5. `historical:id:ff017ccca02ffb22` — Harbours of innovation: unlocking the circular opportunities of EU ports
+  6. `historical:id:e9b76e6623cfac70` — Foreign Investment Attraction and EU Membership
+  7. `historical:id:18f64c0404e934d7` — CFIS 24: Paris Insights – FDI and EU Strategic Autonomy - CELIS Institute
+  8. `historical:id:348e029c0be59361` — Implications of EU Economic and Financial Sanctions against Russian Federation
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261220T090424Z-05e70bddfe25`
-- Assigned unresolved records: **29**
-  1. `link:https://data.consilium.europa.eu/doc/document/ST-15418-2026-INIT/en/pdf` — Changes in comparison to the third Presidency compromise text included in document 14387/26 are marked in bold for additions and in strikethrough for deletions.
-  2. `link:https://doi.org/10.1016/j.ecmx.2026.102552` — Techno-economic assessment of green hydrogen production based on renewable energy: a comparative study of North Africa, North America, and Europe
-  3. `link:https://doi.org/10.1177/0308518x261499187` — Safe bonds, risky debt? Covered bonds and the financialisation of housing in Sweden
-  4. `link:https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5` — Former German chancellor Schroeder leaves Russian company board after EU sanctions
-  5. `link:https://borderlex.net/2026/12/18/perspectives-theres-fresh-thinking-on-global-trade-rules-but-wheres-europe/` — Perspectives: There’s fresh thinking on global trade rules - but where’s Europe? - Borderlex - European trade policy
-  6. `link:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XG06671` — Notice for the attention of the data subjects to whom the restrictive measures provided for in Council Decision 2012/642/CFSP and Council Regulation (EC) No 765/2006 concerning restrictive measures in view of the situation in Belarus and the involvement of Belarus in the Russian aggression against Ukraine apply
-  7. `link:https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWkxS3hiR2Z4ZWRmUWNyNE1PaVpQZDNyNDZsbHcyZ1NrTlc0a0s2ZEJwaGJCNHNHR0NobUhjNV9jTkNxV3lXSS1yLVMtSk14M2pNNFFzTmxCdy0tcFQ5WDVobTYzellVeUJJRkJsNVhodUdlUTJTXzg1RENLTGtrRDlZZExRREdxQ1hSV04tNElIaVZpUjZMS2ZUVFNtTFF2VXFDR2MxS2JmaENrd3pVUG1pajJSUkVDMlEtb2p6YU9hZw?oc=5` — EU lifts sanctions on Georgian oil refinery after it halted Russian imports
-  8. `link:https://borderlex.net/2026/12/16/eu-india-sign-trade-deal-aim-for-summer-2027-start/` — EU, India sign trade deal, aim for summer 2027 start - Borderlex - European trade policy
-  - … plus 21 more in the package manifest
+- Current package: `worker-b-20261220T095019Z-53adb3b02231`
+- Assigned unresolved records: **36**
+  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
+  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
+  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
+  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
+  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
+  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
+  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
+  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
+  - … plus 28 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
