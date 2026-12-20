@@ -6,28 +6,26 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **3993** (Main **1847** + Historical **2146**)
-- Automatic queue still needing V2 verification: **137** (Main **82** + Historical **55**)
-- Currently assigned to workers: **72** (Main **27** + Historical **45**)
-- Bounded access-recovery retries still eligible: **34**
+- Authoritative V2 verified: **4051** (Main **1895** + Historical **2156**)
+- Automatic queue still needing V2 verification: **79** (Main **34** + Historical **45**)
+- Currently assigned to workers: **43** (Main **31** + Historical **12**)
+- Bounded access-recovery retries still eligible: **38**
 - Dropped after three failed recovery passes (archived): **216**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **65**
+- Automatic queue pending and not yet assigned: **36**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261220T095013Z-8346fc61cc10`
-- Assigned unresolved records: **36**
-  1. `historical:id:af5c7c33ac2a7766` — Export Controls and Outbound Investment Screening | CELIS
-  2. `historical:id:97ae4d20a7eb210d` — Economic Security in OECD Countries: CFIS 24 Panel | CELIS
-  3. `historical:id:58858116b9c8094e` — EU Foreign Subsidies Regulation: First Year in Practice
-  4. `historical:id:2d78f61145668874` — An Economic Assessment of the EU–Japan Economic Partnership Agreement with Realistic Preference Utilization Rates
-  5. `historical:id:ff017ccca02ffb22` — Harbours of innovation: unlocking the circular opportunities of EU ports
-  6. `historical:id:e9b76e6623cfac70` — Foreign Investment Attraction and EU Membership
-  7. `historical:id:18f64c0404e934d7` — CFIS 24: Paris Insights – FDI and EU Strategic Autonomy - CELIS Institute
-  8. `historical:id:348e029c0be59361` — Implications of EU Economic and Financial Sanctions against Russian Federation
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261220T095514Z-1cc1a663e2b6`
+- Assigned unresolved records: **7**
+  1. `link:https://doi.org/10.1177/18681026261504469` — Narrating Digital Sovereignty: Strategic Narrative Contestation Between China's Digital Silk Road and the EU's De–risking AI Governance (2020–2025) — recovery attempt 2/3
+  2. `link:https://doi.org/10.1515/cjss-2026-0017` — The 10th Anniversary of the China-Poland Comprehensive Strategic Partnership: Achievements, Challenges, and Prospects — recovery attempt 2/3
+  3. `link:https://doi.org/10.1080/19436149.2026.2772685` — Recolonization Risks in Critical Minerals: China, Central Asia, and the Global South’s Responses — recovery attempt 2/3
+  4. `link:https://doi.org/10.1080/23745118.2026.2778019` — The realist-normative divide: analyzing the geopolitical, economic, and security vectors of European Union-Pakistan relations amid domestic human rights regression — recovery attempt 2/3
+  5. `link:https://doi.org/10.1163/22134514-bja10130` — Cybersecurity and Data Protection in the Age of IoT: A Comparative Legal Analysis in Jordan and the European Union — recovery attempt 2/3
+  6. `link:https://doi.org/10.1162/asep.a.1020` — South Korea's Economic Security Strategy — recovery attempt 3/3
+  7. `link:https://doi.org/10.1016/j.enpol.2026.115769` — Energy solidarity and third-party access: EU gas and LNG security amid the geopolitics of the energy transition — recovery attempt 3/3
 
 ### Worker B
 - Current package: `worker-b-20261220T095019Z-53adb3b02231`
