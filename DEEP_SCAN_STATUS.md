@@ -6,41 +6,41 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **4051** (Main **1895** + Historical **2156**)
-- Automatic queue still needing V2 verification: **113** (Main **64** + Historical **49**)
-- Currently assigned to workers: **70** (Main **33** + Historical **37**)
-- Bounded access-recovery retries still eligible: **38**
-- Dropped after three failed recovery passes (archived): **216**
+- Authoritative V2 verified: **4114** (Main **1921** + Historical **2193**)
+- Automatic queue still needing V2 verification: **47** (Main **35** + Historical **12**)
+- Currently assigned to workers: **47** (Main **35** + Historical **12**)
+- Bounded access-recovery retries still eligible: **39**
+- Dropped after three failed recovery passes (archived): **219**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **43**
+- Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261222T102728Z-029a07e343b0`
+- Current package: `worker-a-20261222T142549Z-5291e62485b4`
 - Assigned unresolved records: **36**
-  1. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=c4097591-f8d6-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — WORKING PARTY ON COMPETITIVENESS AND GROWTH (Industry) (Chips Act 2.0) - Publications Office of the EU
-  2. `link:https://doi.org/10.65864/xbjfdouah3` — Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking
-  3. `link:https://op.europa.eu/en/publication-detail/-/publication/dead2e91-f836-11f1-a9c0-01aa75ed71a1/language-en` — CORDIS results pack on enhancing critical infrastructure resilience - Publications Office of the EU
-  4. `link:https://doi.org/10.2478/raft-2026-0037` — From Geographical Position to Strategic Influence: The Role of Central and Eastern Europe in the Evolving Transatlantic Security Architecture
-  5. `link:https://onebillionresilient.org/2026/11/16/antalyas-chief-heat-officers-cop31/` — Antalya’s two new Chief Heat Officers join the Atlantic Council’s Climate Resilience Center global network at COP31
-  6. `link:https://doi.org/10.1016/j.iref.2026.106271` — Does the Belt and Road Initiative Integrate and Sustain Development?
-  7. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=2b443679-f901-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Study on exploring dual-use infrastructure and military communities in Europe’s regions - Publications Office of the EU
-  8. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=c5260af4-f4a2-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw material for 2030 pursuant to Article 44(1) of the Critical Raw Materials Act - Publications Office of the EU
+  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
+  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
+  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
+  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
+  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
+  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
+  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
+  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
   - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261222T102743Z-ad0971626286`
-- Assigned unresolved records: **34**
-  1. `historical:id:58858116b9c8094e` — EU Foreign Subsidies Regulation: First Year in Practice
-  2. `historical:id:2d78f61145668874` — An Economic Assessment of the EU–Japan Economic Partnership Agreement with Realistic Preference Utilization Rates
-  3. `historical:id:ff017ccca02ffb22` — Harbours of innovation: unlocking the circular opportunities of EU ports
-  4. `historical:id:e9b76e6623cfac70` — Foreign Investment Attraction and EU Membership
-  5. `historical:id:18f64c0404e934d7` — CFIS 24: Paris Insights – FDI and EU Strategic Autonomy - CELIS Institute
-  6. `historical:id:348e029c0be59361` — Implications of EU Economic and Financial Sanctions against Russian Federation
-  7. `historical:id:4f9d424e6fd9cf1c` — Frames and Issue Linkage: EU Trade Policy in the Geoeconomic Turn
-  8. `historical:id:39e6277eb52fd207` — Electricity grids and geopolitics: A game-theoretic analysis of the synchronization of the Baltic States’ electricity networks with Continental Europe
-  - … plus 26 more in the package manifest
+- Current package: `worker-b-20261222T142554Z-9fdbc59fd82e`
+- Assigned unresolved records: **11**
+  1. `link:https://doi.org/10.1162/asep.a.1020` — South Korea's Economic Security Strategy — recovery attempt 3/3
+  2. `link:https://doi.org/10.1016/j.enpol.2026.115769` — Energy solidarity and third-party access: EU gas and LNG security amid the geopolitics of the energy transition — recovery attempt 3/3
+  3. `link:https://doi.org/10.1177/18681026261504469` — Narrating Digital Sovereignty: Strategic Narrative Contestation Between China's Digital Silk Road and the EU's De–risking AI Governance (2020–2025) — recovery attempt 2/3
+  4. `link:https://doi.org/10.1515/cjss-2026-0017` — The 10th Anniversary of the China-Poland Comprehensive Strategic Partnership: Achievements, Challenges, and Prospects — recovery attempt 2/3
+  5. `link:https://doi.org/10.1080/19436149.2026.2772685` — Recolonization Risks in Critical Minerals: China, Central Asia, and the Global South’s Responses — recovery attempt 2/3
+  6. `link:https://doi.org/10.1080/23745118.2026.2778019` — The realist-normative divide: analyzing the geopolitical, economic, and security vectors of European Union-Pakistan relations amid domestic human rights regression — recovery attempt 2/3
+  7. `link:https://doi.org/10.1163/22134514-bja10130` — Cybersecurity and Data Protection in the Age of IoT: A Comparative Legal Analysis in Jordan and the European Union — recovery attempt 2/3
+  8. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=6776a2be-f7b7-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2) Proposal for a Directive of the Europan Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the [Proposal for the Cybersecurity Act] - Information Note - Publications Office of the EU — recovery attempt 2/3
+  - … plus 3 more in the package manifest
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`

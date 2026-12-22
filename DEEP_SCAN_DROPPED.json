@@ -2,7 +2,7 @@
   "profile": "radar-deep-scan-dropped-index-v1",
   "rule": "After 3 recorded failed research passes, close as dropped; no hands-on queue. Package issuance alone is not a research pass.",
   "note": "The full retrieval notes and available recovery history remain in deep_scan_work_state.json. Some legacy records have fewer retained history entries than the recorded attempt counter; no missing attempts are invented.",
-  "count": 216,
+  "count": 219,
   "records": [
     {
       "record_key": "historical:id:02d0446b10283c5c",
@@ -1461,6 +1461,21 @@
       "reason": "Substantive document not independently recoverable after completed source-verification ladder; retain original bibliographic and scanner evidence in the historical audit."
     },
     {
+      "record_key": "link:https://doi.org/10.1080/08039410.2026.2772318",
+      "title": "Global Gateway and Green Hydrogen in Latin America and the Caribbean: Between Green De-Risking and Industrial Cooperation",
+      "source": "Forum for Development Studies",
+      "url": "https://doi.org/10.1080/08039410.2026.2772318",
+      "recovery_attempts_recorded": 3,
+      "recovery_history_entries_retained": 3,
+      "history_package_ids": [
+        "worker-a-20261205T112846Z-1ea2b9c47b12",
+        "worker-a-20261207T083217Z-5745f35a7d9a",
+        "worker-b-20261222T102743Z-ad0971626286"
+      ],
+      "closed_at": "2026-12-22T14:23:21Z",
+      "reason": "Publication identity is established, but the currently available reproduced abstract cannot establish the full evidence and case details required for authoritative admission."
+    },
+    {
       "record_key": "link:https://doi.org/10.1080/08911916.2026.2743824",
       "title": "Beyond the European Chips Act: Mobilizing Public Banks to Solve Europe’s Semiconductor Supply Chain Paradox",
       "source": "International Journal of Political Economy",
@@ -1622,6 +1637,21 @@
       ],
       "closed_at": "2026-11-19T12:40:58Z",
       "reason": "Third-attempt hard-final pass: publisher title/DOI and author university identity match; publisher full-text access returned 403 and the university page exposes an abstract only. Separate DOI/title, author/university, and policy-instrument queries did not recover a full legitimate copy."
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/23745118.2026.2762325",
+      "title": "Resource security and the European Union’s geopolitical strategy: energy diversification and critical raw materials",
+      "source": "European Politics and Society",
+      "url": "https://doi.org/10.1080/23745118.2026.2762325",
+      "recovery_attempts_recorded": 3,
+      "recovery_history_entries_retained": 3,
+      "history_package_ids": [
+        "worker-a-20261205T112846Z-1ea2b9c47b12",
+        "worker-a-20261207T083217Z-5745f35a7d9a",
+        "worker-b-20261222T102743Z-ad0971626286"
+      ],
+      "closed_at": "2026-12-22T14:23:25Z",
+      "reason": "Publication identity is established, but the inaccessible exact text and absent substantive package evidence preclude a supported admission judgement even after the hard-final recovery ladder."
     },
     {
       "record_key": "link:https://doi.org/10.1093/jeclap/lpag053",
@@ -1908,6 +1938,21 @@
       ],
       "closed_at": "2026-10-04T09:21:45Z",
       "reason": "Deep Scan return rejected: defer must not contain substantive deep_analysis claims"
+    },
+    {
+      "record_key": "link:https://doi.org/10.15407/ingedu2026.59.219",
+      "title": "Building a war economy and military capability potential: historical parallels, contemporary global challenges and lessons from the war in Ukraine",
+      "source": "European Commission",
+      "url": "https://doi.org/10.15407/ingedu2026.59.219",
+      "recovery_attempts_recorded": 3,
+      "recovery_history_entries_retained": 3,
+      "history_package_ids": [
+        "worker-a-20261205T112846Z-1ea2b9c47b12",
+        "worker-a-20261207T083217Z-5745f35a7d9a",
+        "worker-b-20261222T102743Z-ad0971626286"
+      ],
+      "closed_at": "2026-12-22T14:23:16Z",
+      "reason": "The claimed article could not be substantiated, and the recovered package PDF is a different work. Do not retain its findings without an identifiable matching publication."
     },
     {
       "record_key": "link:https://doi.org/10.15407/ingedu2026.59.336",
