@@ -7,27 +7,27 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **4114** (Main **1921** + Historical **2193**)
-- Automatic queue still needing V2 verification: **47** (Main **35** + Historical **12**)
-- Currently assigned to workers: **47** (Main **35** + Historical **12**)
+- Automatic queue still needing V2 verification: **82** (Main **63** + Historical **19**)
+- Currently assigned to workers: **46** (Main **39** + Historical **7**)
 - Bounded access-recovery retries still eligible: **39**
 - Dropped after three failed recovery passes (archived): **219**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **0**
+- Automatic queue pending and not yet assigned: **36**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261222T142549Z-5291e62485b4`
-- Assigned unresolved records: **36**
-  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
-  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
-  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
-  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
-  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
-  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
-  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
-  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261224T120924Z-929ec56768f7`
+- Assigned unresolved records: **35**
+  1. `link:https://defence-industry-space.ec.europa.eu/eu-defence-industry/eu-ukraine-export-and-defence-industrial-cooperation-knowledge-hub_en` — EU-Ukraine Export and Defence Industrial Cooperation Knowledge Hub
+  2. `link:https://www.ispionline.it/en/publication/tradeai-a-global-upgrade-underway-255213` — Trade&AI: A Global Upgrade Underway | ISPI
+  3. `link:https://doi.org/10.82088/iaicom2648` — Why Economic Security Must Be at the Heart of EU Enlargement
+  4. `link:https://doi.org/10.1111/ecpo.70085` — Expansion Versus Diversion in Global Green Markets: Evidence From Green Industrial Policy Announcements
+  5. `link:https://international-partnerships.ec.europa.eu/publications-library/final-evaluation-promove-comercio-unido-programme_en` — Final evaluation of the Promove Comercio Unido programme
+  6. `link:https://doi.org/10.1111/soin.70076` — Assessing How European Women View Abortion Access Relative to Other Supports for Addressing Gender‐Based Violence
+  7. `link:https://www.ispionline.it/en/publication/how-italians-see-the-world-findings-from-the-new-ispi-ipsos-doxa-survey-255811` — How Italians See the World: Findings from the New ISPI-IPSOS DOXA Survey | ISPI
+  8. `link:https://doi.org/10.1002/sd.72045` — Russian Gas Dependence and Industrial Gas Price Adjustment After Europe's 2022 Energy Crisis: Evidence and Sustainability Trade‐Offs Across 24 EU Countries
+  - … plus 27 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261222T142554Z-9fdbc59fd82e`
