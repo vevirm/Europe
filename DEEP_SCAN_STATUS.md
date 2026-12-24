@@ -6,41 +6,35 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **4114** (Main **1921** + Historical **2193**)
-- Automatic queue still needing V2 verification: **82** (Main **63** + Historical **19**)
-- Currently assigned to workers: **46** (Main **39** + Historical **7**)
-- Bounded access-recovery retries still eligible: **39**
+- Authoritative V2 verified: **4146** (Main **1946** + Historical **2200**)
+- Automatic queue still needing V2 verification: **50** (Main **38** + Historical **12**)
+- Currently assigned to workers: **39** (Main **27** + Historical **12**)
+- Bounded access-recovery retries still eligible: **42**
 - Dropped after three failed recovery passes (archived): **219**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **36**
+- Automatic queue pending and not yet assigned: **11**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261224T120924Z-929ec56768f7`
-- Assigned unresolved records: **35**
-  1. `link:https://defence-industry-space.ec.europa.eu/eu-defence-industry/eu-ukraine-export-and-defence-industrial-cooperation-knowledge-hub_en` — EU-Ukraine Export and Defence Industrial Cooperation Knowledge Hub
-  2. `link:https://www.ispionline.it/en/publication/tradeai-a-global-upgrade-underway-255213` — Trade&AI: A Global Upgrade Underway | ISPI
-  3. `link:https://doi.org/10.82088/iaicom2648` — Why Economic Security Must Be at the Heart of EU Enlargement
-  4. `link:https://doi.org/10.1111/ecpo.70085` — Expansion Versus Diversion in Global Green Markets: Evidence From Green Industrial Policy Announcements
-  5. `link:https://international-partnerships.ec.europa.eu/publications-library/final-evaluation-promove-comercio-unido-programme_en` — Final evaluation of the Promove Comercio Unido programme
-  6. `link:https://doi.org/10.1111/soin.70076` — Assessing How European Women View Abortion Access Relative to Other Supports for Addressing Gender‐Based Violence
-  7. `link:https://www.ispionline.it/en/publication/how-italians-see-the-world-findings-from-the-new-ispi-ipsos-doxa-survey-255811` — How Italians See the World: Findings from the New ISPI-IPSOS DOXA Survey | ISPI
-  8. `link:https://doi.org/10.1002/sd.72045` — Russian Gas Dependence and Industrial Gas Price Adjustment After Europe's 2022 Energy Crisis: Evidence and Sustainability Trade‐Offs Across 24 EU Countries
-  - … plus 27 more in the package manifest
+- Current package: `worker-a-20261224T123626Z-5291e62485b4`
+- Assigned unresolved records: **36**
+  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
+  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
+  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
+  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
+  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
+  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
+  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
+  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
+  - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261222T142554Z-9fdbc59fd82e`
-- Assigned unresolved records: **11**
-  1. `link:https://doi.org/10.1162/asep.a.1020` — South Korea's Economic Security Strategy — recovery attempt 3/3
-  2. `link:https://doi.org/10.1016/j.enpol.2026.115769` — Energy solidarity and third-party access: EU gas and LNG security amid the geopolitics of the energy transition — recovery attempt 3/3
-  3. `link:https://doi.org/10.1177/18681026261504469` — Narrating Digital Sovereignty: Strategic Narrative Contestation Between China's Digital Silk Road and the EU's De–risking AI Governance (2020–2025) — recovery attempt 2/3
-  4. `link:https://doi.org/10.1515/cjss-2026-0017` — The 10th Anniversary of the China-Poland Comprehensive Strategic Partnership: Achievements, Challenges, and Prospects — recovery attempt 2/3
-  5. `link:https://doi.org/10.1080/19436149.2026.2772685` — Recolonization Risks in Critical Minerals: China, Central Asia, and the Global South’s Responses — recovery attempt 2/3
-  6. `link:https://doi.org/10.1080/23745118.2026.2778019` — The realist-normative divide: analyzing the geopolitical, economic, and security vectors of European Union-Pakistan relations amid domestic human rights regression — recovery attempt 2/3
-  7. `link:https://doi.org/10.1163/22134514-bja10130` — Cybersecurity and Data Protection in the Age of IoT: A Comparative Legal Analysis in Jordan and the European Union — recovery attempt 2/3
-  8. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=6776a2be-f7b7-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2) Proposal for a Directive of the Europan Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the [Proposal for the Cybersecurity Act] - Information Note - Publications Office of the EU — recovery attempt 2/3
-  - … plus 3 more in the package manifest
+- Current package: `worker-b-20261224T123631Z-6ce38b88db8a`
+- Assigned unresolved records: **3**
+  1. `link:https://doi.org/10.1002/sd.72045` — Russian Gas Dependence and Industrial Gas Price Adjustment After Europe's 2022 Energy Crisis: Evidence and Sustainability Trade‐Offs Across 24 EU Countries — recovery attempt 2/3
+  2. `link:https://doi.org/10.1111/eulj.70034` — Towards a Security‐Oriented EU Energy Law: Strategic Autonomy in a Geopolitical Energy Order — recovery attempt 2/3
+  3. `link:https://doi.org/10.1111/twec.70186` — Reshaping Trade After Brexit: Firms' Adjustment to Uncertainty and Non‐Tariff Barriers — recovery attempt 2/3
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
