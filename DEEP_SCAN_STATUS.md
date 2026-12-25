@@ -7,27 +7,27 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **4146** (Main **1946** + Historical **2200**)
-- Automatic queue still needing V2 verification: **50** (Main **38** + Historical **12**)
-- Currently assigned to workers: **39** (Main **27** + Historical **12**)
+- Automatic queue still needing V2 verification: **63** (Main **49** + Historical **14**)
+- Currently assigned to workers: **27** (Main **25** + Historical **2**)
 - Bounded access-recovery retries still eligible: **42**
 - Dropped after three failed recovery passes (archived): **219**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **11**
+- Automatic queue pending and not yet assigned: **36**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261224T123626Z-5291e62485b4`
-- Assigned unresolved records: **36**
-  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
-  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
-  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
-  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
-  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
-  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
-  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
-  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261225T094636Z-a22a4976f02a`
+- Assigned unresolved records: **24**
+  1. `link:https://doi.org/10.1016/j.tre.2026.105460` — Geopolitical stress testing of dual maritime chokepoint shocks in container shipping networks
+  2. `link:https://doi.org/10.54648/eerr2026044` — The Progressive Framing of a Common Defence Policy by Other Means
+  3. `link:https://doi.org/10.48550/arxiv.2612.37369` — European shortage risks in critical medicine supply chains
+  4. `link:https://doi.org/10.1177/01956574261512982` — The Impact of CBAM on the International Competitiveness of Manufacturing Across Countries: Evidence from the Global Input-Output Price Model
+  5. `link:https://data.consilium.europa.eu/doc/document/ST-15816-2026-INIT/en/pdf` — Changes in comparison to the Commission proposal (doc.
+  6. `link:https://doi.org/10.1016/j.finr.2026.100179` — Spillovers between socially responsible investments and European conventional markets
+  7. `link:https://www.atlanticcouncil.org/issue/digital-sovereignty/` — Digital Sovereignty
+  8. `link:https://www.atlanticcouncil.org/issue/security-partnerships/` — Security Partnerships
+  - … plus 16 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261224T123631Z-6ce38b88db8a`
