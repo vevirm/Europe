@@ -6,35 +6,34 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **4146** (Main **1946** + Historical **2200**)
-- Automatic queue still needing V2 verification: **63** (Main **49** + Historical **14**)
-- Currently assigned to workers: **27** (Main **25** + Historical **2**)
-- Bounded access-recovery retries still eligible: **42**
-- Dropped after three failed recovery passes (archived): **219**
+- Authoritative V2 verified: **4167** (Main **1965** + Historical **2202**)
+- Automatic queue still needing V2 verification: **41** (Main **29** + Historical **12**)
+- Currently assigned to workers: **38** (Main **26** + Historical **12**)
+- Bounded access-recovery retries still eligible: **33**
+- Dropped after three failed recovery passes (archived): **220**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **36**
+- Automatic queue pending and not yet assigned: **3**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261225T094636Z-a22a4976f02a`
-- Assigned unresolved records: **24**
-  1. `link:https://doi.org/10.1016/j.tre.2026.105460` — Geopolitical stress testing of dual maritime chokepoint shocks in container shipping networks
-  2. `link:https://doi.org/10.54648/eerr2026044` — The Progressive Framing of a Common Defence Policy by Other Means
-  3. `link:https://doi.org/10.48550/arxiv.2612.37369` — European shortage risks in critical medicine supply chains
-  4. `link:https://doi.org/10.1177/01956574261512982` — The Impact of CBAM on the International Competitiveness of Manufacturing Across Countries: Evidence from the Global Input-Output Price Model
-  5. `link:https://data.consilium.europa.eu/doc/document/ST-15816-2026-INIT/en/pdf` — Changes in comparison to the Commission proposal (doc.
-  6. `link:https://doi.org/10.1016/j.finr.2026.100179` — Spillovers between socially responsible investments and European conventional markets
-  7. `link:https://www.atlanticcouncil.org/issue/digital-sovereignty/` — Digital Sovereignty
-  8. `link:https://www.atlanticcouncil.org/issue/security-partnerships/` — Security Partnerships
-  - … plus 16 more in the package manifest
+- Current package: `worker-a-20261225T100721Z-5291e62485b4`
+- Assigned unresolved records: **36**
+  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
+  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
+  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
+  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
+  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
+  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
+  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
+  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
+  - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261224T123631Z-6ce38b88db8a`
-- Assigned unresolved records: **3**
-  1. `link:https://doi.org/10.1002/sd.72045` — Russian Gas Dependence and Industrial Gas Price Adjustment After Europe's 2022 Energy Crisis: Evidence and Sustainability Trade‐Offs Across 24 EU Countries — recovery attempt 2/3
-  2. `link:https://doi.org/10.1111/eulj.70034` — Towards a Security‐Oriented EU Energy Law: Strategic Autonomy in a Geopolitical Energy Order — recovery attempt 2/3
-  3. `link:https://doi.org/10.1111/twec.70186` — Reshaping Trade After Brexit: Firms' Adjustment to Uncertainty and Non‐Tariff Barriers — recovery attempt 2/3
+- Current package: `worker-b-20261225T100726Z-6de291857ecf`
+- Assigned unresolved records: **2**
+  1. `link:https://doi.org/10.1080/23745118.2026.2778019` — The realist-normative divide: analyzing the geopolitical, economic, and security vectors of European Union-Pakistan relations amid domestic human rights regression — recovery attempt 3/3
+  2. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=6776a2be-f7b7-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2) Proposal for a Directive of the Europan Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the [Proposal for the Cybersecurity Act] - Information Note - Publications Office of the EU — recovery attempt 3/3
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`

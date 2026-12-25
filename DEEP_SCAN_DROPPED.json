@@ -2,7 +2,7 @@
   "profile": "radar-deep-scan-dropped-index-v1",
   "rule": "After 3 recorded failed research passes, close as dropped; no hands-on queue. Package issuance alone is not a research pass.",
   "note": "The full retrieval notes and available recovery history remain in deep_scan_work_state.json. Some legacy records have fewer retained history entries than the recorded attempt counter; no missing attempts are invented.",
-  "count": 219,
+  "count": 220,
   "records": [
     {
       "record_key": "historical:id:02d0446b10283c5c",
@@ -1781,6 +1781,21 @@
       ],
       "closed_at": "2026-10-09T16:18:14Z",
       "reason": "Identity verified; substantive evidence remains unrecovered after available source searches."
+    },
+    {
+      "record_key": "link:https://doi.org/10.1162/asep.a.1020",
+      "title": "South Korea's Economic Security Strategy",
+      "source": "Asian Economic Papers",
+      "url": "https://doi.org/10.1162/asep.a.1020",
+      "recovery_attempts_recorded": 3,
+      "recovery_history_entries_retained": 3,
+      "history_package_ids": [
+        "worker-a-20261218T122720Z-d301afe79567",
+        "worker-b-20261220T090424Z-05e70bddfe25",
+        "worker-a-20261225T094636Z-a22a4976f02a"
+      ],
+      "closed_at": "2026-12-25T10:05:25Z",
+      "reason": "Matching title, author, journal and linked DOI corroborated, but primary source remains inaccessible after expanded recovery."
     },
     {
       "record_key": "link:https://doi.org/10.1163/15691497-20263012",
