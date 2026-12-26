@@ -6,34 +6,34 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **4167** (Main **1965** + Historical **2202**)
-- Automatic queue still needing V2 verification: **57** (Main **44** + Historical **13**)
-- Currently assigned to workers: **21** (Main **20** + Historical **1**)
-- Bounded access-recovery retries still eligible: **33**
+- Authoritative V2 verified: **4184** (Main **1981** + Historical **2203**)
+- Automatic queue still needing V2 verification: **40** (Main **28** + Historical **12**)
+- Currently assigned to workers: **38** (Main **26** + Historical **12**)
+- Bounded access-recovery retries still eligible: **32**
 - Dropped after three failed recovery passes (archived): **220**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **36**
+- Automatic queue pending and not yet assigned: **2**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261226T092158Z-7ecc5069090d`
-- Assigned unresolved records: **19**
-  1. `link:https://doi.org/10.1016/j.apenergy.2026.129610` — Mapping the cost-competitiveness of alternative industrial heat supply portfolios
-  2. `link:https://doi.org/10.1177/09749284261508604` — Colonial Legacies in Africa–Europe Trade and the Eurocentric Bias of International Law
-  3. `link:https://doi.org/10.1186/s41072-026-00254-2` — Maritime connectivity, green readiness, and trade openness in Asian economies: dynamic panel evidence under the EU carbon border adjustment mechanism
-  4. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=eb440059-fe7f-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Ex‐post and ex‐ante evaluation of the protocol to the fisheries partnership agreement between the EU and the Republic of Mozambique - Publications Office of the EU
-  5. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=ac36740a-fe7e-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Can strategic dependencies harm the acceleration towards net-zero transition? - Publications Office of the EU
-  6. `link:https://doi.org/10.1016/j.stae.2026.100160` — Decarbonization Without Competitiveness? European Research and the Draghi Agenda
-  7. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=54878a79-fdb6-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Critical raw materials - Publications Office of the EU
-  8. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=085bb48d-fe81-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — EU-Australia economic analysis of the negotiated outcome of the EU-Australia trade agreement - Publications Office of the EU
-  - … plus 11 more in the package manifest
+- Current package: `worker-a-20261226T101033Z-5291e62485b4`
+- Assigned unresolved records: **36**
+  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
+  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
+  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
+  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
+  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
+  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
+  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
+  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
+  - … plus 28 more in the package manifest
 
 ### Worker B
-- Current package: `worker-b-20261225T100726Z-6de291857ecf`
+- Current package: `worker-b-20261226T101037Z-7bac24825b38`
 - Assigned unresolved records: **2**
-  1. `link:https://doi.org/10.1080/23745118.2026.2778019` — The realist-normative divide: analyzing the geopolitical, economic, and security vectors of European Union-Pakistan relations amid domestic human rights regression — recovery attempt 3/3
-  2. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=6776a2be-f7b7-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2) Proposal for a Directive of the Europan Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the [Proposal for the Cybersecurity Act] - Information Note - Publications Office of the EU — recovery attempt 3/3
+  1. `link:https://doi.org/10.1177/09749284261508604` — Colonial Legacies in Africa–Europe Trade and the Eurocentric Bias of International Law — recovery attempt 2/3
+  2. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=98e25a4c-fe17-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Working Party on Competitiveness and Growth (Public Procurement) on 9 and 10 December 2026 - Presentation by the Presidency and the forthcoming LT Presidency - Publications Office of the EU — recovery attempt 2/3
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`
