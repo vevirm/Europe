@@ -7,27 +7,27 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **4167** (Main **1965** + Historical **2202**)
-- Automatic queue still needing V2 verification: **41** (Main **29** + Historical **12**)
-- Currently assigned to workers: **38** (Main **26** + Historical **12**)
+- Automatic queue still needing V2 verification: **57** (Main **44** + Historical **13**)
+- Currently assigned to workers: **21** (Main **20** + Historical **1**)
 - Bounded access-recovery retries still eligible: **33**
 - Dropped after three failed recovery passes (archived): **220**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **3**
+- Automatic queue pending and not yet assigned: **36**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261225T100721Z-5291e62485b4`
-- Assigned unresolved records: **36**
-  1. `historical:id:437ba936a19c314d` — Zooming In On French Industrial Policy
-  2. `historical:id:0faeb1f2c45c6eb5` — Potential of a EU-Japan Digital Partnership for trade governance
-  3. `historical:id:5c6b5361fafeba75` — Digital and dev cooperation: Global Gateway and EU-Japan partnership
-  4. `historical:id:7d75ab501fa512f2` — Lithuania, China and EU lawfare to counter economic coercion
-  5. `historical:id:ab51af6af30675b0` — How to boost Spain's business presence in Singapore: EU FTA
-  6. `historical:id:7d02b161695d8e61` — Views from the capitals: Gas conflict in the eastern Mediterranean – European Council on Foreign Relations
-  7. `historical:id:582c95586fb520f7` — China and Africa: A Mutually Opportunistic Partnership? (ARI)
-  8. `historical:id:b009388c068b5451` — How to Take Advantage of Donald Trump's Strategy of Chaos
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261226T092158Z-7ecc5069090d`
+- Assigned unresolved records: **19**
+  1. `link:https://doi.org/10.1016/j.apenergy.2026.129610` — Mapping the cost-competitiveness of alternative industrial heat supply portfolios
+  2. `link:https://doi.org/10.1177/09749284261508604` — Colonial Legacies in Africa–Europe Trade and the Eurocentric Bias of International Law
+  3. `link:https://doi.org/10.1186/s41072-026-00254-2` — Maritime connectivity, green readiness, and trade openness in Asian economies: dynamic panel evidence under the EU carbon border adjustment mechanism
+  4. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=eb440059-fe7f-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Ex‐post and ex‐ante evaluation of the protocol to the fisheries partnership agreement between the EU and the Republic of Mozambique - Publications Office of the EU
+  5. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=ac36740a-fe7e-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Can strategic dependencies harm the acceleration towards net-zero transition? - Publications Office of the EU
+  6. `link:https://doi.org/10.1016/j.stae.2026.100160` — Decarbonization Without Competitiveness? European Research and the Draghi Agenda
+  7. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=54878a79-fdb6-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Critical raw materials - Publications Office of the EU
+  8. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=085bb48d-fe81-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — EU-Australia economic analysis of the negotiated outcome of the EU-Australia trade agreement - Publications Office of the EU
+  - … plus 11 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261225T100726Z-6de291857ecf`
