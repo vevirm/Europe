@@ -1,0 +1,2990 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20261230T092401Z-4934c99848c8",
+  "results": [
+    {
+      "record_key": "link:https://doi.org/10.1016/j.apenergy.2026.128619",
+      "source_hash": "bb45edce",
+      "identity_hash": "88f2df0b6ca84bd5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.apenergy.2026.128619 not accessible through web reader."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened the matching Applied Energy publisher article https://www.sciencedirect.com/science/article/pii/S0306261926012754 and inspected findings and limitations. The packaged OpenAlex PDF excerpt independently supplied matching first-page identity and methods."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0306261926012754",
+            "title": "Between energy security and sustainable energy development: quantitative identification of transformational tensions and strategic equilibrium points in the ESSTM model based on the example of European Union countries",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W7202097174.pdf",
+            "title": "Between energy security and sustainable energy development: quantitative identification of transformational tensions and strategic equilibrium points in the ESSTM model based on the example of European Union countries",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "DOI, authors Magdalena Tutak and Jarosław Brodny and Applied Energy article 128619 match publisher HTML and packaged PDF. Online publication 10 August 2026; December issue. Findings and limitations section inspected."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "EU-27 comparative empirical analysis directly measures energy-security disparities against other dimensions of the transition (Route 2)."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU energy transition exposes competing priorities",
+      "reader_what": "A comparison of EU countries reveals particularly large disparities between decarbonisation, energy security and affordability.",
+      "reader_why": "",
+      "reader_more": "The authors compare 19 indicators across all 27 EU countries in 2014 and 2023. Their index highlights imbalances that aggregate rankings can hide. The study does not demonstrate that progress in one area causes deterioration in another.",
+      "deep_analysis": {
+        "work_kind": "Comparative quantitative empirical study",
+        "research_question": "How coherent are EU energy transition objectives across five pillars?",
+        "main_finding": "The strongest measured differences were between decarbonisation, energy security and energy justice; some countries progressed in selected pillars without a more balanced energy system.",
+        "method_or_basis": "Energy Security–Sustainability Trade-off Matrix using 19 Eurostat and Energy Statistical Pocketbook indicators across EU-27 in 2014 and 2023.",
+        "qualification": "The index measures disparities, not causal trade-offs, and compares only two years.",
+        "radar_relevance": "Direct evidence on how security and resilience objectives coexist with EU energy-system transition performance.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Silesian University of Technology research team",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-08-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The index measures disparities, not causal trade-offs, and compares only two years.",
+          "text": "Across EU-27 in 2014 and 2023 the largest index disparities were between decarbonisation, energy security and energy justice.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.bruegel.org/sites/default/files/2026-12/WP%2036%202026_1.pdf",
+      "source_hash": "070d70b1",
+      "identity_hash": "363eeda200713970",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Bruegel PDF https://www.bruegel.org/sites/default/files/2026-12/WP%2036%202026_1.pdf unavailable to web reader (package also records 403)."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "Tried indexed DOI https://doi.org/10.64153/ivib4181 and Crossref endpoint; web reader could not access them."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Opened matching attributed Bruegel executive summary at https://gbfinancemag.com/how-far-has-china-got-in-building-an-alternative-monetary-system/amp/; substantive argument reproduced and agrees with indexed author abstract."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Publisher-supplied RePEc record links the exact PDF and lists both authors; Korean National Assembly Library records the matching paper and section contents."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_primary_executive_summary",
+            "url": "https://gbfinancemag.com/how-far-has-china-got-in-building-an-alternative-monetary-system/amp/",
+            "title": "How far has China got in building an alternative monetary system?",
+            "evidence_used": true
+          },
+          {
+            "kind": "indexed_author_summary",
+            "url": "https://www.scilit.com/publications/e3ff97e2e1869a50afaa84fd0925f91e",
+            "title": "How far has China got in building an alternative monetary system?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original PDF inaccessible; read the substantial author argument as reproduced with Bruegel attribution, verified author/title through https://ideas.repec.org/p/bre/wpaper/node_12792.html and section coverage through https://nsp.nanet.go.kr/plan/subject/detail.do?nationalPlanControlNo=PLAN0000070154. Full paper not claimed. Economic-security funding acknowledgement and euro comparison do not alone establish EU scope."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NON_SUBSTANTIVE_EU_SCOPE",
+        "reason": "The substantive recovered summary concerns China's monetary internationalisation; euro is a historical comparator and a Europe-specific exposure or policy mechanism is not established."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Alicia García-Herrero, Haoxin Mu",
+          "type": "working paper",
+          "text_mode": "abstract_only"
+        },
+        "unset": [],
+        "reason": "RePEc publisher-supplied metadata and Scilit matching author summary establish the two authors and working-paper series; only the executive summary was recovered in this scan."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "China builds renminbi payment channels",
+      "reader_what": "China uses trade settlement and overseas bank lending to circulate renminbi without opening its capital account.",
+      "reader_why": "",
+      "reader_more": "The authors describe an alternative China-centred payments and financing architecture. Continued dependence on dollars and limited foreign demand for renminbi assets constrain it. Recovered material does not identify a specifically European exposure.",
+      "deep_analysis": {
+        "work_kind": "Economic policy working paper",
+        "research_question": "How does China's renminbi internationalisation differ from established reserve currencies?",
+        "main_finding": "The authors identify renminbi trade settlement, bank lending and national clearing infrastructure as a means of limiting vulnerability to Western sanctions while foreign reserve demand remains weak.",
+        "method_or_basis": "Balance-sheet and cross-border monetary architecture analysis described in the author executive summary; section coverage verified from library catalogue.",
+        "qualification": "Original PDF unavailable; conclusions limited to the detailed published summary and contents; no underlying statistical tables independently inspected.",
+        "radar_relevance": "China-specific financial architecture is relevant context but does not establish a substantive Europe-specific mechanism beyond comparison with the euro.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://www.bruegel.org/policy-brief/bigger-budget-not-enough-how-make-european-union-innovation-funding-deliver#footnote_5_N1GIrZ1MPwwoOVsHXJa9NJMPOVbzkEybTyqCkFIxngg_1",
+      "source_hash": "0ae7bbb2",
+      "identity_hash": "b6357bcd9adcbc8d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.bruegel.org/policy-brief/bigger-budget-not-enough-how-make-european-union-innovation-funding-deliver#footnote_5_N1GIrZ1MPwwoOVsHXJa9NJMPOVbzkEybTyqCkFIxngg_1 and canonical page unavailable to web reader (package also records 403)."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "Indexed DOI https://doi.org/10.64153/cpgw8150 and Crossref endpoint not accessible in web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Located and read matching full policy brief text attributed and linked to Bruegel, including Sections 2–4, at https://gbfinancemag.com/a-bigger-budget-is-not-enough-how-to-make-european-union-innovation-funding-deliver/amp/."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Publisher-supplied RePEc brief metadata and Scilit author summary independently match the title, author list and argument."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_primary_full_text",
+            "url": "https://gbfinancemag.com/a-bigger-budget-is-not-enough-how-to-make-european-union-innovation-funding-deliver/amp/",
+            "title": "A bigger budget is not enough: how to make European Union innovation funding deliver",
+            "evidence_used": true
+          },
+          {
+            "kind": "indexed_author_summary",
+            "url": "https://www.scilit.com/publications/91283897f4582df50cff630f772a2f5e",
+            "title": "A bigger budget is not enough: how to make European Union innovation funding deliver",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Read the attributed Bruegel text, including the six shortcomings, proposed allocations, and recommendations; the host reproduces the work rather than reporting a related story. Publisher-supplied https://ideas.repec.org/p/bre/polbrf/node_12800.html establishes the authors and series; metadata dates have inconsistent precision so claim uses year only."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The report diagnoses European technological capacity gaps in AI, digital, clean and other strategic industries and evaluates the EU competitiveness and innovation funding architecture that addresses them (Routes 2 and 3)."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Zsolt Darvas, Bo Sangers, Reinhilde Veugelers",
+          "type": "policy brief"
+        },
+        "unset": [],
+        "reason": "Publisher-supplied RePEc listing establishes the authors and Bruegel Policy Brief series."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU innovation funding needs redesign, not just more money",
+      "reader_what": "Bruegel argues EU funding should focus on bringing frontier technologies to market and scaling young firms.",
+      "reader_why": "Better-targeted funding could strengthen Europe's weak commercialisation of technology in competition with the US and China.",
+      "reader_more": "The brief identifies low private investment in advanced technology and six problems with existing innovation funding. It examines plans for Horizon Europe and the new European Competitiveness Fund. The authors recommend clearer goals, distinct roles and independent performance evaluation.",
+      "deep_analysis": {
+        "work_kind": "Policy brief",
+        "research_question": "Will the EU's 2028–2034 innovation and competitiveness funding proposals remedy weaknesses in strategic technology commercialisation?",
+        "main_finding": "Public R&D spending is not the principal bottleneck; private-sector scale-up and commercialisation remain weak, and the proposed funds do not sufficiently differentiate their objectives or remedy monitoring and governance weaknesses.",
+        "method_or_basis": "Comparative R&D spending evidence, policy-document examination and evaluation of the Commission's proposed funding architecture against six identified shortcomings.",
+        "qualification": "Proposed 2028–2034 allocations remain under negotiation; recommendations and expected benefits are not observed outcomes.",
+        "radar_relevance": "The study examines how EU financing and governance can strengthen domestic frontier capabilities in strategically important sectors while facing international technological competition.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.system_performance",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Bruegel authors",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "intention",
+          "status_date": "2026",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Proposed 2028–2034 allocations remain under negotiation; recommendations and expected benefits are not observed outcomes.",
+          "text": "Bruegel authors recommend measurable performance objectives, separate governance for innovation instruments and stronger support for disruptive technology commercialisation.",
+          "confidence": "high",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=1e5811c9-0328-11f2-ac06-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "a7a59c92",
+      "identity_hash": "8af0a2b82d4d0af9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "All six pages of official Council decision retrieved in package from https://op.europa.eu/o/opportal-service/download-handler?identifier=1e5811c9-0328-11f2-ac06-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=; inspected articles and attached draft. Fresh web-reader opening failed, not treated as source failure because first-party document supplied."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Fresh opening https://eur-lex.europa.eu/eli/dec/2026/2871/oj not accessible. Search for exact decision ID independently surfaced matching official-law citation at LexVira."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_full_document",
+            "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=1e5811c9-0328-11f2-ac06-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+            "title": "Council Decision (EU) 2026/2871 of 16 December 2026",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Package-supplied Official Journal L 2026/2871 dated 29 December 2026, six pages; ELI http://data.europa.eu/eli/dec/2026/2871/oj, adoption 16 December. Independent exact ID search corroborated identity at https://www.lexvira.com/en/pulse/eu-proposed-battery-and-vehicle-origin-flexibility; no substantive conclusion relies on that automated summary."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_TRADE_MEASURE",
+        "reason": "The EU Council's formal negotiating position on battery-origin flexibility is a concrete policy development concerning European battery supply capacity and EU–UK market access."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Council of the European Union",
+          "source": "Official Journal of the European Union",
+          "type": "Council Decision"
+        },
+        "unset": [],
+        "reason": "Official Journal header and signature identify Council as author, not the distribution service."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU proposes flexibility for UK battery and electric vehicle trade",
+      "reader_what": "The Council adopted an EU negotiating position to ease battery and electrified-vehicle origin verification.",
+      "reader_why": "Flexibility would help exporters facing stricter origin rules while battery production capacity catches up.",
+      "reader_more": "The attached draft would allow accounting segregation through 2029 and preserve qualifying origin statements through 2028. That would permit aggregate tracking of compliant production. The EU position is adopted, but the Partnership Council amendment is not established as adopted.",
+      "deep_analysis": {
+        "work_kind": "Council Decision setting EU position",
+        "research_question": "How to accommodate battery-chain capacity delays under the EU–UK Trade and Cooperation Agreement?",
+        "main_finding": "Council sets the EU position supporting temporary accounting segregation through 31 December 2029 and conditional origin-statement validity through 31 December 2028.",
+        "method_or_basis": "Official legal text and annexed draft; recitals identify capacity delays as the Council's rationale.",
+        "qualification": "Only the EU negotiating position is in force; the attached Partnership Council decision is still a draft in this document.",
+        "radar_relevance": "Specific market-access instrument for European automotive exports and battery supply chain.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Council of the European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "becomes_conditional",
+          "status": "proposed",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Only the EU negotiating position is in force; the attached Partnership Council decision is still a draft in this document.",
+          "text": "The EU Council agreed its negotiating position to permit accounting segregation for selected battery products and electrified vehicles through 2029, conditional on Partnership Council adoption.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.ijhydene.2026.156430",
+      "source_hash": "728f281f",
+      "identity_hash": "83b008b9e5951b6f",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.ijhydene.2026.156430 not accessible via tool."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened publisher article https://www.sciencedirect.com/science/article/pii/S0360319926030685 and matching publisher PDF https://www.sciencedirect.com/science/article/pii/S0360319926030685/pdf#page=1, inspected scenarios and conclusions; package PDF excerpt matches."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0360319926030685/pdf#page=1",
+            "title": "Supplying low-carbon electro-fuels and electro-chemicals: A life cycle assessment considering technological, geospatial, and temporal heterogeneities",
+            "evidence_used": true
+          },
+          {
+            "kind": "repository_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W7167814188.pdf",
+            "title": "Supplying low-carbon electro-fuels and electro-chemicals: A life cycle assessment considering technological, geospatial, and temporal heterogeneities",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher PDF article 156430 and matching packaged PDF establish authors, DOI and online date 9 July 2026. Scenario methods compare six supplier countries and European production; findings section and conclusion inspected."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The study explicitly assesses domestic and six distinct international supply routes into the UK and Netherlands, providing technical evidence on alternative energy supply chains (Route 2)."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Alternative supply routes for low-carbon fuels in Europe",
+      "reader_what": "Modelled renewable e-fuels from several overseas suppliers could meet EU and UK transport emissions thresholds.",
+      "reader_why": "",
+      "reader_more": "The authors model more than 10,000 production and delivery cases, including deliveries to the Netherlands and UK. Shipping finished liquid fuel generally produces lower emissions than shipping hydrogen for conversion. Domestic production is assessed for comparison. These are engineering scenarios, not confirmed supply contracts.",
+      "deep_analysis": {
+        "work_kind": "Life-cycle assessment and scenario modelling",
+        "research_question": "How do alternative fuel production and delivery pathways compare in environmental impacts?",
+        "main_finding": "Renewable liquid e-fuel supply chains in modelled 2025 cases have emissions of about 1–21 gCO2e/MJ excluding infrastructure; centralised overseas supply has broadly similar emissions to within-European supply.",
+        "method_or_basis": "ISO-based life-cycle model of more than 10,000 configurations, including domestic UK/Netherlands production and overseas imports from Saudi Arabia, Nigeria, Chile, Morocco, Algeria and Australia.",
+        "qualification": "Modelled technical and emissions performance, not observed import volumes or cost competitiveness; infrastructure accounting alters emissions substantially.",
+        "radar_relevance": "Evidence on plausible alternative supply pathways for low-carbon European industrial and transport energy inputs under relevant regulation.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "supply_chain.diversification",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Lilonfe and coauthors",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-07-09",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "evidence",
+          "qualification": "Modelled technical and emissions performance, not observed import volumes or cost competitiveness; infrastructure accounting alters emissions substantially.",
+          "text": "The study estimates that multiple modelled renewable liquid e-fuel routes into the UK and Netherlands can comply with prevailing transport-fuel emissions thresholds.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.bruegel.org/external-publication/european-companies-operating-china-what-explains-their-deteriorating-sentiment",
+      "source_hash": "692d4d69",
+      "identity_hash": "db53ac112956e2d3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.bruegel.org/external-publication/european-companies-operating-china-what-explains-their-deteriorating-sentiment could not be opened."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title identified matching original research article and opened https://journals.sagepub.com/doi/10.1177/18681026261505888; inspected methods, descriptive findings and regression discussion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://journals.sagepub.com/doi/10.1177/18681026261505888",
+            "title": "European companies operating in China: What explains their deteriorating sentiment?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original SAGE Journal of Current Chinese Affairs article by Alicia García-Herrero, Théo Storella and Xu Jianwei supplies full text and DOI; Bruegel is external publication listing, not original publisher."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Peer-reviewed survey analysis explicitly investigates EU companies' investment exposure and expansion intentions in China, including geopolitical and regulatory risk (Route 1)."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Alicia García-Herrero, Théo Storella, Xu Jianwei",
+          "source": "Journal of Current Chinese Affairs",
+          "type": "peer-reviewed article"
+        },
+        "unset": [],
+        "reason": "SAGE original article identifies its authors and journal; Bruegel link is an external-publication pointer."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU firms' sentiment about China hits new lows",
+      "reader_what": "In 2025 only 37.7% of surveyed European firms planned to expand operations in China.",
+      "reader_why": "Weak growth and perceived unequal competition are associated with reduced expansion intentions.",
+      "reader_more": "The study analyses EU Chamber of Commerce in China surveys from 2017 to 2025. Lower-revenue firms show greater willingness to retrench than higher-revenue firms despite similar profitability concerns. Reported plans and perceptions do not establish actual investment changes.",
+      "deep_analysis": {
+        "work_kind": "Peer-reviewed empirical survey analysis",
+        "research_question": "Which business challenges account for European firms' weakening expansion intentions in China?",
+        "main_finding": "The share intending expansion declined to 37.7% in 2025; domestic economic slowdown and perceived unfair regulatory competition are important correlates of lower expansion intentions.",
+        "method_or_basis": "Anonymised 2017–2025 business confidence survey panel, 5,021 cumulative responses and statistical analysis of business impediments.",
+        "qualification": "Self-reported intentions are not realised investment; unbalanced survey panel and observational regressions do not establish causality.",
+        "radar_relevance": "Direct evidence on European firms' exposure to China and factors influencing expansion or retrenchment.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European companies operating in China",
+            "class": "company"
+          },
+          "mechanism": "assesses",
+          "direction": "contracts",
+          "status": "observation",
+          "status_date": "2026",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Self-reported intentions are not realised investment; unbalanced survey panel and observational regressions do not establish causality.",
+          "text": "European Chamber survey responses show plans to expand in China fell from 61.6% in 2022 to 37.7% in 2025.",
+          "confidence": "high",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://op.europa.eu/en/publication-detail/-/publication/02ef1a95-f2b6-11f1-a9c0-01aa75ed71a1/language-en",
+      "source_hash": "1685f763",
+      "identity_hash": "17ede4ab9a55231a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Inspected the package retrieved official Publications Office facts-and-figures summary and metadata from https://op.europa.eu/en/publication-detail/-/publication/02ef1a95-f2b6-11f1-a9c0-01aa75ed71a1/language-en; live web reader failed."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Cross-checked summary numbers and agreement status against the Commission's original underlying annual policy report https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52026DC0506 and Commission trade announcement https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1644."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_publication_summary",
+            "url": "https://op.europa.eu/en/publication-detail/-/publication/02ef1a95-f2b6-11f1-a9c0-01aa75ed71a1/language-en",
+            "title": "EU trade agreements: Facts and figures",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Package source directly identifies Directorate-General for Trade and Economic Security and release date 3 December 2026. Commission COM(2026)506 independently confirms 53.3% prospective preferential coverage and Mercosur provisional application on 1 May 2026; 2025 proposal announcement confirms projected export gain. No claim to full factsheet beyond provided official summary."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Official facts and figures provide concrete coverage and prospective export-access evidence for the EU's trade diversification agenda; estimates are distinguished from outcomes."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Directorate-General for Trade and Economic Security (European Commission)",
+          "type": "official factsheet"
+        },
+        "unset": [],
+        "reason": "The package's official publication metadata explicitly identifies the Commission directorate and facts-and-figures format."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU trade deals could expand preferential trade coverage",
+      "reader_what": "The Commission projects preferential agreements will cover 53.3% of EU external trade when recently concluded deals are included.",
+      "reader_why": "",
+      "reader_more": "The official factsheet cites provisional application of the Mercosur trade agreement from May 2026. It estimates EU exports to Mercosur could increase by up to 39%, or €49 billion annually. These are prospective effects, not observed post-agreement growth.",
+      "deep_analysis": {
+        "work_kind": "Official quantitative policy factsheet",
+        "research_question": "What is the projected coverage of expanded EU preferential trade arrangements?",
+        "main_finding": "Recent agreements would raise preferential trade coverage to 53.3%; the Commission projects up to €49 billion annual additional exports to Mercosur.",
+        "method_or_basis": "Official summary with trade figures and projected estimates; corroborated against Commission annual report and 2025 announcement.",
+        "qualification": "The projected gains and coverage are not realised outcomes; full factsheet was not recovered beyond the official summary.",
+        "radar_relevance": "Direct evidence on expected geographic trade diversification and market access under EU trade agreements.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2026-12-03",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "The projected gains and coverage are not realised outcomes; full factsheet was not recovered beyond the official summary.",
+          "text": "The Commission expects recently concluded agreements to raise the preferential share of EU external trade to 53.3%, rather than reporting coverage already attained.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://www.bruegel.org/external-publication/building-european-ankylosaurus",
+      "source_hash": "0e94d5e4",
+      "identity_hash": "6f9d660b96be916b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.bruegel.org/external-publication/building-european-ankylosaurus external publication pointer not read through web tool."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened original CEPR publisher page at https://cepr.org/publications/building-european-ankylosaurus and read original 19-page paper PDF at https://cepr.org/system/files/publication-files/309863-building_the_european_ankylosaurus.pdf."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://cepr.org/system/files/publication-files/309863-building_the_european_ankylosaurus.pdf",
+            "title": "Building the European Ankylosaurus",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "CEPR page confirms Jeromin Zettelmeyer and publication 18 November 2026; PDF dated 1 November draft, November series Europe 2050, clearly notes unedited paper intended for later report."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "A substantive historical and economic-policy analysis evaluates how Europe can defend itself from coercion while preserving openness, including an explicit EU economic-security policy agenda (Route 3)."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Jeromin Zettelmeyer",
+          "source": "Centre for Economic Policy Research (CEPR)",
+          "date": "2026-11-18",
+          "type": "policy paper"
+        },
+        "unset": [],
+        "reason": "Original CEPR publication page states author, publication date and Europe 2050 series; Bruegel pointer is not the original publication."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Europe should counter coercion without becoming protectionist",
+      "reader_what": "Zettelmeyer argues Europe should resist discriminatory economic nationalism while building robust defences against others' coercive actions.",
+      "reader_why": "",
+      "reader_more": "The paper reviews the historical logic of economic nationalism and compares it with Europe's institutional setting. It recommends strengthening domestic capacity through largely non-discriminatory policies while retaining defensive instruments. Its recommendations rest on assumptions about the geopolitical environment in 2050.",
+      "deep_analysis": {
+        "work_kind": "Economic policy analysis",
+        "research_question": "How should the EU respond strategically to the rise of economic nationalism?",
+        "main_finding": "The EU's single market, macroeconomic framework and social model weaken the rationale for offensive discriminatory economic nationalism; defensive economic and security measures are justified.",
+        "method_or_basis": "Historical economic-policy argument, literature review and analysis of EU institutions under explicit 2050 assumptions.",
+        "qualification": "Normative recommendations and conditional future assumptions rather than evidence of adopted policies or effects.",
+        "radar_relevance": "Central assessment of how EU economic-security instruments can defend against external coercion while preserving openness.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.strategy",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Jeromin Zettelmeyer",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "mixed",
+          "status": "intention",
+          "status_date": "2026-11-18",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Normative recommendations and conditional future assumptions rather than evidence of adopted policies or effects.",
+          "text": "Zettelmeyer recommends defensive responses to foreign discrimination and coercion alongside non-discriminatory policies that strengthen European production capacity.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.respol.2026.105662",
+      "source_hash": "fc8ac482",
+      "identity_hash": "84185731849d3450",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.respol.2026.105662 not accessible through web reader."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected package PDF excerpt at https://content.openalex.org/works/W4408615222.pdf matching DOI, journal and author affiliations; exact publisher article and Bundeswehr University publication list corroborate identity although live HTML opening failed."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W4408615222.pdf",
+            "title": "From dual-use to omni-use: How firms' strategic responses reproduce institutional lock-in in European technology governance",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching primary PDF excerpt provides first-page bibliographic identity, argument, research design and discussion. Independent university list https://www.unibw.de/strategisches-management/publikationsuebersicht identifies Research Policy 56 article 105662. Online date November 2026, 2027 issue; live ScienceDirect article https://www.sciencedirect.com/science/article/pii/S0048733326002532 not accessible to web reader."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "European defence and civilian investment rules directly constrain access to strategically important deep-technology innovation; German qualitative research establishes a mechanism (Route 1)."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European defence and civilian funding rules constrain dual-use firms",
+      "reader_what": "German interview research identifies a financing bind for firms developing technologies with civilian and military applications.",
+      "reader_why": "Firms seeking civilian investment and defence procurement face conflicting expectations that can restrict investment.",
+      "reader_more": "Interviews describe companies appearing civilian to attract conventional funding yet defence-relevant to access military programmes. Some avoid defence channels, reinforcing the separation between the two areas. The study treats Germany as an extreme case, not a representative EU-wide survey.",
+      "deep_analysis": {
+        "work_kind": "Qualitative empirical technology-governance research",
+        "research_question": "How do strategic firm responses sustain the dual-use category despite technological convergence?",
+        "main_finding": "Firms' responses to conflicting funding, reputational and procurement pressures reinforce a separation that limits innovation and deep-tech firm capital access.",
+        "method_or_basis": "32 semi-structured interviews with investors, policymakers, military officials, contractors, entrepreneurs and researchers; institutional theory applied to Germany.",
+        "qualification": "Germany is purposefully selected as an extreme case; qualitative findings do not establish prevalence or quantify EU-wide effects.",
+        "radar_relevance": "Direct evidence of institutional financing and governance barriers to European dual-use technology capacity.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "innovation.dual_use",
+          "secondary_objects": [],
+          "actor": {
+            "name": "German research team at Universität der Bundeswehr München",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "observation",
+          "status_date": "2026-11-10",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Germany"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Germany is purposefully selected as an extreme case; qualitative findings do not establish prevalence or quantify EU-wide effects.",
+          "text": "German interviews identify conflicting expectations from civilian capital and defence funding that sustain institutional separation for dual-use technology firms.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1002/jci3.70057",
+      "source_hash": "503ef4eb",
+      "identity_hash": "49ff56a837f394b4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1002/jci3.70057 could not be opened; package is stored_only with no original text."
+          },
+          {
+            "step": "doi",
+            "outcome": "limited",
+            "note": "DOI 10.1002/jci3.70057 identified in Scilit author metadata; tried https://api.crossref.org/works/10.1002/jci3.70057, DOI resolver and OpenAlex API, none retrievable via web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "limited",
+            "note": "Exact title with Türkiye and Türkiye’s variants located Wiley journal listings and Scilit matching abstract, which gives research purpose but no detailed findings."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "limited",
+            "note": "Searched Efe Duveroglu and Efe Düveroğlu with title, year 2026, PDF and institutional keywords; located related 2020 Bilkent thesis and 2025 conference paper, not the assigned article."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "Wiley Journal of Critical Infrastructure Policy index and Vol 8 issue 1 TOC list author and 28 Dec 2026 publication. Tried Wiley doi, doi/full, doi/abs, doi/pdf, doi/epdf and alternative Wiley hosts acsjournals, agupubs and wires; none opened. Searches for Ankara/Bilkent repositories and author/ORCID with exact title recovered no manuscript."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Searched DISTINCT title fragment + 70057 and OA/Unpaywall/OpenAlex; title + SSRN/ResearchGate/preprint; author Turkish spelling + kritik altyapı/siber güvenlik; title + citing article/supplemental material; and title + archive/DOAJ. Results only matched abstract, Wiley index, older different works, and unrelated policies."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Scilit Ankara University publication listing https://www.scilit.com/organizations/019e625c253672ed8de1f8bc6079222a matches DOI and author abstract, and Wiley journal/TOC listings https://acsjournals.onlinelibrary.wiley.com/journal/26933101 and https://wires.onlinelibrary.wiley.com/toc/26933101/2027/8/1 match title, author, date. Abstract alone does not establish actual results. Related different 2020 thesis https://tezara.org/theses/653929 explicitly not substituted. No CELEX/official document identifier relevant; this is a journal article. First documented recovery pass."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Bibliographic identity confirmed but article full text and specific findings inaccessible after recovery searches; the short indexed abstract does not establish sufficient findings."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.24425/gsm.2026.18189",
+      "source_hash": "94a15414",
+      "identity_hash": "305efff56ae47708",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.24425/gsm.2026.18189 not retrievable through live web reader."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected package-retrieved matching primary journal article page at https://wydawnictwo.pan.pl/index.php/gsm/article/view/18189; page supplies authors, licence and substantive author summary. Live web reader could not reopen exact page. Searches for title and DOI produced no accessible article PDF; primary summary is sufficient for narrow policy diagnosis."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_journal_summary",
+            "url": "https://wydawnictwo.pan.pl/index.php/gsm/article/view/18189",
+            "title": "A European Plan to achieve raw materials autonomy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original package article page identifies four named AGH University authors and journal. Independent Commission CRMA page https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/critical-raw-materials-act_en confirms benchmarks and scope. No claim to full text or independent article rediscovery."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "The first-party article summary supplies a concrete analysis of import concentration, two EU raw-material policy instruments and their limitations; central EU economic-security subject (Route 3)."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU raw-material autonomy still faces structural barriers",
+      "reader_what": "The authors argue that domestic production and international partnerships alone cannot guarantee secure material supplies.",
+      "reader_why": "",
+      "reader_more": "The article analyses the Critical Raw Materials Act and RESourceEU action plan in response to import and processing concentration. It identifies implementation barriers that can persist even with greater capacity and new overseas partnerships. The recovered author summary does not establish realised reductions in dependency.",
+      "deep_analysis": {
+        "work_kind": "Journal policy analysis",
+        "research_question": "Can the Critical Raw Materials Act and RESourceEU reduce external dependency and strengthen EU raw-material autonomy?",
+        "main_finding": "The two policy frameworks combine domestic capacity, diversification and preparedness; the authors caution that capacity and partnership expansion alone do not ensure secure industrial access.",
+        "method_or_basis": "Substantive author's summary of policy-design analysis, instruments and underlying concentration risk; no full-text empirical design retrieved.",
+        "qualification": "First-party summary only; no verified evidence of achieved supply diversification or detailed ranking of institutional barriers.",
+        "radar_relevance": "Direct assessment of economic-security instruments addressing strategic mineral dependencies.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "materials.critical_raw",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Kustra and coauthors",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-28",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "First-party summary only; no verified evidence of achieved supply diversification or detailed ranking of institutional barriers.",
+          "text": "The authors caution that increased EU production capacity and international partnerships do not automatically guarantee secure access to critical raw materials.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.ijhydene.2026.159314",
+      "source_hash": "411265e7",
+      "identity_hash": "3ab190487a32a203",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.ijhydene.2026.159314 unavailable to live web reader."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected matching package OpenAlex publisher PDF excerpt at https://content.openalex.org/works/W7254833630.pdf including methods, deployment metrics and author caveats; journal index on Scilit confirms exact DOI, authors, volume and online date."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W7254833630.pdf",
+            "title": "The Role of Renewable Hydrogen Hubs in Europe's Decarbonization Goals - A Review",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Published article PDF first page matches title, DOI, authors, article 159314, online 27 December 2026 (2027 volume). Independently indexed by https://www.scilit.com/sources/019f25de1f8871f2827d1bf212fbfd94. Substantive first-party PDF excerpt includes analysis design and project metrics but full text not recovered."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "EU-wide project and geospatial evidence quantifies uneven emerging renewable hydrogen production and infrastructure capacity for strategic industrial energy supply (Route 2)."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European hydrogen development clusters in northern and western regions",
+      "reader_what": "A 756-project review finds concentrated renewable hydrogen plans and substantial regional disparities in planned capacity.",
+      "reader_why": "",
+      "reader_more": "Planned electrolyser capacity exceeds 27 GW in key clusters compared with 0.25 GW in Eastern Europe. The review identifies cost, pipeline and storage barriers. Announced projects are not necessarily operational, and geographically neighbouring projects do not necessarily cooperate.",
+      "deep_analysis": {
+        "work_kind": "Regional review and geospatial project analysis",
+        "research_question": "How are European renewable hydrogen hubs and related capacity distributed?",
+        "main_finding": "Project deployments cluster in North Sea, Iberian and Gulf of Bothnia regions; planned capacity is geographically uneven and cost and infrastructure barriers persist.",
+        "method_or_basis": "IEA hydrogen project databases, 756 projects, NUTS 2 geospatial mapping and associations with energy, industrial demand, ports and funding; separate treatment of operating and proposed projects.",
+        "qualification": "Planned electrolyser capacity is not installed capacity; cluster co-location does not prove coordination and spatial associations are not causal.",
+        "radar_relevance": "Direct mapping of emerging energy supply and infrastructure capacity for Europe's hydrogen-dependent industrial transition.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Yáñez and coauthors",
+            "class": "university_group"
+          },
+          "mechanism": "measures",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-27",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Planned electrolyser capacity is not installed capacity; cluster co-location does not prove coordination and spatial associations are not causal.",
+          "text": "A European renewable hydrogen project review finds planned electrolyser capacity above 27 GW in key western and northern clusters versus 0.25 GW in Eastern Europe.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.biocon.2026.112268",
+      "source_hash": "be1e04a8",
+      "identity_hash": "faf9c99212f934be",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://doi.org/10.1016/j.biocon.2026.112268 not accessible via live tool."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected matching published article PDF excerpt in package at https://content.openalex.org/works/W7166856042.pdf; also read matching earlier author preprint at https://www.biorxiv.org/content/10.64898/2026.06.30.730850v1.full.pdf#page=1 and cross-checked published title/DOI in Scilit journal index."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "repository_pdf_excerpt",
+            "url": "https://content.openalex.org/works/W7166856042.pdf",
+            "title": "How well is Italian biodiversity represented in red lists and conservation legislation? Taxonomic biases, coverage gaps and the assessment-to-legislation bottleneck",
+            "evidence_used": true
+          },
+          {
+            "kind": "author_preprint",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.06.30.730850v1.full.pdf#page=1",
+            "title": "How well is Italian biodiversity represented in red lists and conservation legislation? Taxonomic biases, coverage gaps and the assessment-to-legislation bottleneck",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Package published PDF identifies authors, Biological Conservation article 112268, DOI and online 27 Dec 2026 (2027 issue); Scilit https://www.scilit.com/sources/019f25de21c07168b32c6c25b807ac49 matches metadata. Earlier same-team preprint has small dataset-count differences, final excerpt used for final counts."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "Italian species threat assessment and conservation-legislation coverage are biodiversity issues with no established economic-security, strategic dependency or cross-border economic mechanism."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Italian biodiversity assessments miss most species",
+      "reader_what": "Only around one-tenth of Italian taxa have red-list assessments and fewer receive explicit legal protection.",
+      "reader_why": "",
+      "reader_more": "The authors compare national species checklists with red lists and conservation legislation. Biases in threat assessment and legislative coverage leave many taxa unassessed. The focus is biodiversity conservation rather than European economic security.",
+      "deep_analysis": {
+        "work_kind": "Empirical biodiversity conservation study",
+        "research_question": "How fully are Italian taxa assessed for threats and covered by conservation law?",
+        "main_finding": "Of 76,846 taxa, only 7,350 have red-list assessment and 1,346 are listed under at least one legislative instrument.",
+        "method_or_basis": "Cross-referenced Italian checklists, IUCN red lists, and European and international conservation policy annexes.",
+        "qualification": "Coverage counts do not measure conservation outcomes; listed versus unlisted species may differ systematically.",
+        "radar_relevance": "No substantive strategic trade, supply, industrial capacity or economic-security policy nexus; conservation bottleneck is unrelated to supply-chain bottlenecks.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUnd4UTQxOUF4Z2VkbEVpbEtDaWdZdFBKczJlQ0RQVTk4aGtXN1gxMWdRQTVPcmFhNXhDX092T0JtZkVDYl94SWxkNjVHOTFCNUlBRDMyNEhnLXhuei1vQTQ4aDJRMGlULVdmOE1jUGRBZndtX2FVbUV3MnQybzRvcWhyRTlmV3J4QjZKODdNUUNuYm9GVG5zalc1V2RBZGdqT0VTRzQzdE5UZ1VMbmowZkZLUXFwaWItb1c1dDBsT2xnQU9IVm94enhZMnNxaU8wWWYzUnp3WDh5SjI4TksyZQ?oc=5",
+      "source_hash": "86420ee7",
+      "identity_hash": "03f562d23808f463",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUnd4UTQxOUF4Z2VkbEVpbEtDaWdZdFBKczJlQ0RQVTk4aGtXN1gxMWdRQTVPcmFhNXhDX092T0JtZkVDYl94SWxkNjVHOTFCNUlBRDMyNEhnLXhuei1vQTQ4aDJRMGlULVdmOE1jUGRBZndtX2FVbUV3MnQybzRvcWhyRTlmV3J4QjZKODdNUUNuYm9GVG5zalc1V2RBZGdqT0VTRzQzdE5UZ1VMbmowZkZLUXFwaWItb1c1dDBsT2xnQU9IVm94enhZMnNxaU8wWWYzUnp3WDh5SjI4TksyZQ?oc=5 unavailable via web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html Opened and read the matching Le Monde article, including European demand and Russian rerouting analysis."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article",
+            "url": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
+            "title": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_policy",
+            "url": "https://www.consilium.europa.eu/en/policies/ending-russian-energy-imports/",
+            "title": "Ending Russian energy imports",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Marie de Vergès, Le Monde, 28 December 2026, title and date match RSS. The Council's own policy page confirms 1 January 2027 phase-out for pre-existing long-term LNG contracts and earlier deadlines for short contracts, as well as emergency suspension conditions. Do not equate prospective risks with realised price increases."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_ENERGY_DEVELOPMENT",
+        "reason": "The published report connects the imminent end of LNG contract exemptions with observed last-minute imports and documented market supply risks for Europe."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
+          "authors": "Marie de Vergès"
+        },
+        "unset": [],
+        "reason": "Original Le Monde publication identifies title and byline."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU approaches final Russian LNG phase-out deadline",
+      "reader_what": "European purchases rose before the remaining long-term Russian LNG import exemption ends on 1 January 2027.",
+      "reader_why": "The end of long-term contracts may require European buyers to find replacement supplies on international markets.",
+      "reader_more": "Le Monde reports a surge in Russian gas flows in November, citing CREA. European winter storage and replacement cargo prices are potential concerns. The ban's final LNG transition deadline is already legislated; its effects are not yet observed.",
+      "deep_analysis": {
+        "work_kind": "Reported current energy-market development",
+        "research_question": "",
+        "main_finding": "The EU approaches the expiry of transitional long-term Russian LNG import allowances; buyers accelerated purchases ahead of the deadline.",
+        "method_or_basis": "Le Monde market reporting, cited CREA data and interviews; official Council legal timetable corroborates the upcoming milestone.",
+        "qualification": "1 January 2027 is the deadline for existing long-term LNG contracts; the law includes emergency-suspension provisions. Prospective market tensions are not realised effects.",
+        "radar_relevance": "Direct reduction of EU energy dependence on Russia with near-term implications for replacement supply.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "energy.lng_imports",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "restricts",
+          "direction": "contracts",
+          "status": "adopted",
+          "status_date": "2026-01-26",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "1 January 2027 is the deadline for existing long-term LNG contracts; the law includes emergency-suspension provisions. Prospective market tensions are not realised effects.",
+          "text": "Under the EU's adopted gas phase-out regulation, remaining transitional LNG import permissions for long-term Russian contracts end on 1 January 2027.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHhjX1BBOTBPVzJqWnhLQjBmMUQ4M3pYUmFDbUVKZU5hZjQ4Q2J4RURhRlZ3S2lDSXFtM1FIbHFwSTNYZzRSd21ESW5pWUxoWmtReFRBY1B2R2N0alBXbGpfWlZBNUtiM0dCNXdOa0trWTVDaU5uTlllVVBqd3o4am5mbHg4RTJncjBnZUZ0d1FIX1ZSZnQxRXBWRTEtXzE1ZURRUFByV0g?oc=5",
+      "source_hash": "49022bbe",
+      "identity_hash": "378a955b868cb064",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHhjX1BBOTBPVzJqWnhLQjBmMUQ4M3pYUmFDbUVKZU5hZjQ4Q2J4RURhRlZ3S2lDSXFtM1FIbHFwSTNYZzRSd21ESW5pWUxoWmtReFRBY1B2R2N0alBXbGpfWlZBNUtiM0dCNXdOa0trWTVDaU5uTlllVVBqd3o4am5mbHg4RTJncjBnZUZ0d1FIX1ZSZnQxRXBWRTEtXzE1ZURRUFByV0g?oc=5 unavailable via web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://live.euronext.com/en/financial-news/russia-redirect-lng-supplies-away-europe-eu-ban-looms Opened complete matching Reuters syndicated article with original byline."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_primary_full_text",
+            "url": "https://live.euronext.com/en/financial-news/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
+            "title": "Russia to redirect LNG supplies away from Europe as EU ban looms",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original Reuters dispatch by Vladimir Soldatkin dated 28 December 2026, syndicated at Euronext with matching headline. It reports Novak's stated plan, not completed deliveries; sanctions timing corroborated by official Council timetable."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_ENERGY_DEVELOPMENT",
+        "reason": "A new Russian government announcement on planned LNG redirection responds directly to the expiry of EU import transition periods."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Vladimir Soldatkin",
+          "title": "Russia to redirect LNG supplies away from Europe as EU ban looms"
+        },
+        "unset": [],
+        "reason": "Matching Reuters dispatch identifies original reporter."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Russia announces plans to redirect LNG after EU ban",
+      "reader_what": "Russia's deputy prime minister says LNG previously sold to Europe will be redirected to other countries from 2027.",
+      "reader_why": "",
+      "reader_more": "Reuters reports the plan as the EU's remaining LNG import transition ends on 1 January. Russia's largest LNG producer has announced offtake arrangements with several non-EU buyers. The volume and timing of actual redirection remain unverified.",
+      "deep_analysis": {
+        "work_kind": "Current announcement reported by independent news outlet",
+        "research_question": "",
+        "main_finding": "Novak announced planned redirection of LNG shipments previously going to Europe; Reuters expects Russia's share of European gas imports to fall further.",
+        "method_or_basis": "Reuters dispatch quotes deputy prime minister and references announced producer arrangements.",
+        "qualification": "Government claims about readiness or mitigation are not verified effects; shipments are prospective.",
+        "radar_relevance": "Direct adjustment to European energy import restrictions, relevant to dependence and supply reorientation.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "energy.lng_imports",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Russian Deputy Prime Minister Alexander Novak",
+            "class": "third_country"
+          },
+          "mechanism": "supplies",
+          "direction": "contracts",
+          "status": "announced",
+          "status_date": "2026-12-28",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Government claims about readiness or mitigation are not verified effects; shipments are prospective.",
+          "text": "Russia announced an intention to redirect LNG formerly supplied to Europe to other countries starting in 2027.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNnI0TjFWbXBKdDYyWmM5V1F1WjhkajFXNHdzWXRFclJSX0xJZ3FTWDlMUVdSaVJ2akhrVWtkTEg1NkZXWVNKMFpTVmVIVFp4Mm9qODlrUFltcFExc0ZkdVBtQ1BFWTNmVzMzT2dGM1g0SGVwelRUem05X3M3VGVpN2tveWNLUnBfdkFabDdTRXdsT1hWMEZhSXVBOGtqUEpxcml1TU9FZVctVktoeHRudFkteEFVZS1WMUVoaUo2V09nQUlaRzdTckdGZnRETko1T3BJNmpGNXZBNDV4bmxj?oc=5",
+      "source_hash": "426a9a74",
+      "identity_hash": "6df8c8c729cb1b3a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNnI0TjFWbXBKdDYyWmM5V1F1WjhkajFXNHdzWXRFclJSX0xJZ3FTWDlMUVdSaVJ2akhrVWtkTEg1NkZXWVNKMFpTVmVIVFp4Mm9qODlrUFltcFExc0ZkdVBtQ1BFWTNmVzMzT2dGM1g0SGVwelRUem05X3M3VGVpN2tveWNLUnBfdkFabDdTRXdsT1hWMEZhSXVBOGtqUEpxcml1TU9FZVctVktoeHRudFkteEFVZS1WMUVoaUo2V09nQUlaRzdTckdGZnRETko1T3BJNmpGNXZBNDV4bmxj?oc=5 unavailable via web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.lemonde.fr/en/economy/article/2026/12/28/china-s-ski-industry-is-taking-off-alarming-the-sector-s-european-competitors_6814348_19.html Opened the matching original Le Monde article and read reporting on Chinese ski equipment manufacturers, French competitor and export markets."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.lemonde.fr/en/economy/article/2026/12/28/china-s-ski-industry-is-taking-off-alarming-the-sector-s-european-competitors_6814348_19.html",
+            "title": "China's ski industry is taking off, alarming the sector's European competitors",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Jordan Pouille, Le Monde, 28 Dec 2026, title and date match RSS. Describes a shift in competitive position and Chinese winter sports industrial policy since 2015, not a new relevant European trade measure or strategic supply disruption."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_OUT_OF_SCOPE",
+        "reason": "The article concerns consumer and leisure-industry commercial competition and a multi-year Chinese localisation trend; it does not establish a strategic European dependency, policy action, or current economic-security development."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Jordan Pouille",
+          "title": "China's ski industry is taking off, alarming the sector's European competitors"
+        },
+        "unset": [],
+        "reason": "Original Le Monde publication identifies title and byline."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "China expands ski equipment manufacturing",
+      "reader_what": "Chinese ski equipment suppliers compete increasingly with French and other European manufacturers in standard leisure-market products.",
+      "reader_why": "",
+      "reader_more": "The article reports domestic ski infrastructure localisation, lower-priced snow cannons and exports to other markets. European manufacturers retain higher-specification niches. No strategic dependency or new European trade policy action is established.",
+      "deep_analysis": {
+        "work_kind": "Industry news feature",
+        "research_question": "",
+        "main_finding": "Chinese firms have become stronger competitors in ski equipment and related infrastructure over a decade.",
+        "method_or_basis": "Reporter interviews, ski-industry examples and cited market figures.",
+        "qualification": "Sectoral reporting does not establish systematic European industrial-security consequences.",
+        "radar_relevance": "Ordinary commercial competition in skiing and leisure equipment; no demonstrated strategic European economic-security mechanism.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5",
+      "source_hash": "7220ec60",
+      "identity_hash": "c6244389376e06e5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5 unavailable via web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://www.analyzednews.com/article/6430791/Italy-Drops-Planned-EU-AI-Data-Center-Bid-Due-to-Demand-Concerns Matched original Bloomberg headline, publication timestamp, canonical URL and reproduced original lede. Original full article at https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns inaccessible."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "primary_news_lede_archive",
+            "url": "https://www.analyzednews.com/article/6430791/Italy-Drops-Planned-EU-AI-Data-Center-Bid-Due-to-Demand-Concerns",
+            "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+            "evidence_used": true
+          },
+          {
+            "kind": "independent_corroborating_reporting",
+            "url": "https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/",
+            "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+            "evidence_used": true
+          },
+          {
+            "kind": "attributed_secondary_report",
+            "url": "https://www.investing.com/news/world-news/italy-drops-eu-ai-data-center-bid-amid-demand-concerns--bloomberg-93CH-5106341",
+            "title": "Italy drops EU AI data center bid amid demand concerns - Bloomberg",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original lede reproduced in feed archive matches timestamp and canonical link, explicitly attributing withdrawal plan to unnamed people familiar. Reuters independent 28 Dec dispatch confirms cancelled board review and reluctance on capital returns, not final government confirmation. Investing.com provides an AI-assisted editor-reviewed secondary summary explicitly attributing exact Bloomberg report; not substituted for original or relied on alone. Full Bloomberg not accessed."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_TECHNOLOGY_DEVELOPMENT",
+        "reason": "A contemporary report of Italy's planned withdrawal from the EU AI gigafactory tender is a concrete change in prospective European AI infrastructure capacity investment."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Italy reportedly drops planned EU AI data centre bid",
+      "reader_what": "Bloomberg reports Italy is dropping a planned EU-funded AI gigafactory bid over concerns about insufficient demand.",
+      "reader_why": "",
+      "reader_more": "The consortium's concern is whether future buyers can justify the capital-intensive investment. Reuters independently reported the expected consortium leader had cancelled a board discussion. No completed infrastructure cancellation or official withdrawal announcement is verified.",
+      "deep_analysis": {
+        "work_kind": "Current reported investment development",
+        "research_question": "",
+        "main_finding": "Italy is reportedly not pursuing a contemplated bid to build a major AI computing facility with EU funding.",
+        "method_or_basis": "Matching Bloomberg report lede plus independent Reuters corroboration of preparatory board review cancellation and risk concerns.",
+        "qualification": "Anonymous-source report of prospective bid decision, not official confirmation; full Bloomberg text unavailable.",
+        "radar_relevance": "Direct signal of investment viability for European independent AI computing infrastructure.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "compute.gigafactory",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Italian prospective AI gigafactory consortium",
+            "class": "company"
+          },
+          "mechanism": "invests",
+          "direction": "contracts",
+          "status": "announced",
+          "status_date": "2026-12-29",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Italy"
+            ]
+          },
+          "kind": "action",
+          "qualification": "Anonymous-source report of prospective bid decision, not official confirmation; full Bloomberg text unavailable.",
+          "text": "Bloomberg reports Italy is dropping plans to bid for EU support for an AI data centre because potential demand may not justify investment.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMiygFBVV95cUxOZU9FNU9Qd1JUZnJIdUhNZm1ValN1T3dIU2xLVXo4bFFIX0JSejhCNEtZVWdtbTZ4cm9SNjNZSzRfSWV4YklYMTlFX09oczZleXp3NjhfSV9KVFpCaVdvYXNQeThhSXpTMXVkUVc5R2phLUVMN0dQYXBoOUNWa3NhRW42YTZ2NXBNbF9LQkFkVjRFS3NtRWlBTVYtdXpJNUV3c2JjVTM1ZEdCQThYZmpVRkhnUi1HYmtSVnJ2cW81UEVSUGZVeWFYVl9B?oc=5",
+      "source_hash": "2b1d5c5a",
+      "identity_hash": "ee0c67ab6ee2fd8d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZU9FNU9Qd1JUZnJIdUhNZm1ValN1T3dIU2xLVXo4bFFIX0JSejhCNEtZVWdtbTZ4cm9SNjNZSzRfSWV4YklYMTlFX09oczZleXp3NjhfSV9KVFpCaVdvYXNQeThhSXpTMXVkUVc5R2phLUVMN0dQYXBoOUNWa3NhRW42YTZ2NXBNbF9LQkFkVjRFS3NtRWlBTVYtdXpJNUV3c2JjVTM1ZEdCQThYZmpVRkhnUi1HYmtSVnJ2cW81UEVSUGZVeWFYVl9B?oc=5 unavailable via web reader."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "https://euobserver.com/260065/meps-approve-eu-indonesia-trade-pact-with-tariffs-slashed-in-return-for-access-to-critical-minerals Opened original dated article and its publicly readable substantive introduction; cross-checked official Parliament procedure and research briefing."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_article_excerpt",
+            "url": "https://euobserver.com/260065/meps-approve-eu-indonesia-trade-pact-with-tariffs-slashed-in-return-for-access-to-critical-minerals",
+            "title": "MEPs approve EU-Indonesia trade pact, with tariffs slashed in return for access to critical minerals",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_document",
+            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file/pdf?reference=2026%2F0182%28NLE%29&section=KEY_EVENTS#page=1",
+            "title": "EU-Indonesia Comprehensive Economic Partnership Agreement: key events",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_policy_briefing",
+            "url": "https://research.europarl.europa.eu/EPRS_ATA(2026)799341",
+            "title": "EU–Indonesia trade agreements",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "EUobserver Benjamin Fox, 16 Dec 2026, matching headline/date. Public first section read; remainder not accessed. Official Parliament procedure 2026/0182(NLE) records decision T10-0435/2026 on 16 Dec and awaits final decision. EP briefing confirms strategic nickel relevance. Council official site distinguishes 98.5% eventual tariff-line liberalisation and 96% Indonesian tariffs within five years, so omit article's simplified percentage."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_TRADE_MEASURE",
+        "reason": "European Parliament consent is a substantive new legislative step towards an EU trade and investment partnership with a significant critical-mineral producer."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Benjamin Fox",
+          "title": "MEPs approve EU-Indonesia trade pact, with tariffs slashed in return for access to critical minerals"
+        },
+        "unset": [],
+        "reason": "Original EUobserver publication identifies reporter and article title."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European Parliament approves EU–Indonesia trade pact",
+      "reader_what": "MEPs agreed to the EU–Indonesia trade deal, a step towards broader trade and critical-materials access.",
+      "reader_why": "Indonesia is a major nickel producer and a potential partner for diversification of European supply.",
+      "reader_more": "EUobserver reports the vote on 16 December and anticipated provisional application from January. Parliament's procedure confirms its consent stage. Further formal procedures and implementation remain distinct from the vote, and future benefits are projections.",
+      "deep_analysis": {
+        "work_kind": "Current legislative development",
+        "research_question": "",
+        "main_finding": "Parliament gave consent to the Comprehensive Economic Partnership Agreement with Indonesia on 16 December 2026.",
+        "method_or_basis": "Original article public portion, Parliament procedure record and Parliament research analysis of the agreement.",
+        "qualification": "Parliamentary consent is not full entry into force; implementation remains subject to other procedures. No realised tariff savings or nickel import increases established.",
+        "radar_relevance": "New trade-law milestone for EU market access and partnerships with critical-material suppliers.",
+        "why_supported": true,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Parliament",
+            "class": "eu_body"
+          },
+          "mechanism": "adopts",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Parliamentary consent is not full entry into force; implementation remains subject to other procedures. No realised tariff savings or nickel import increases established.",
+          "text": "The European Parliament consented to the EU–Indonesia Comprehensive Economic Partnership Agreement on 16 December 2026, pending subsequent formal steps.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:ff5f729babf7db0d",
+      "source_hash": "aefb6f52",
+      "identity_hash": "f83452e35bd0bda7",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://celis.institute/parallel-proceedings-at-the-intersection-of-fdi-screening-and-investment-arbitration/ Read matching original CELIS article, including analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://celis.institute/parallel-proceedings-at-the-intersection-of-fdi-screening-and-investment-arbitration/",
+            "title": "Parallel Proceedings at the Intersection of FDI Screening and Investment Arbitration",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "CELIS original heading, citation Sally Pei and Joel Dahlquist, 16 June 2026; package full article and live matching publisher page. Title supplied was descriptive rather than formal title."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Comparative legal analysis identifies institutional and procedural tensions between national security review and investment treaty remedies; historical substantive policy evidence."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Parallel Proceedings at the Intersection of FDI Screening and Investment Arbitration",
+          "authors": "Sally Pei; Joel Dahlquist"
+        },
+        "unset": [],
+        "reason": "Formal heading and citation on publisher article."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Investment screening challenges can overlap across courts and tribunals",
+      "reader_what": "National courts often defer to executive security assessments while international investment tribunals may apply different legal standards.",
+      "reader_why": "",
+      "reader_more": "The authors compare national judicial review and investor-state arbitration. They emphasize the importance of domestic procedural fairness for any subsequent treaty claim. How tribunals handle protected security evidence and overlapping proceedings remains unsettled.",
+      "deep_analysis": {
+        "work_kind": "Comparative doctrinal legal analysis",
+        "research_question": "How do domestic screening challenges interact with international investment treaty proceedings?",
+        "main_finding": "Domestic review varies in effectiveness and commonly defers to security judgments; procedural quality may shape downstream arbitration.",
+        "method_or_basis": "Comparison of domestic judicial remedies and treaty arbitration principles, jurisdictional cases and procedural constraints.",
+        "qualification": "Arbitration questions remain unresolved; the authors do not establish case-outcome rates.",
+        "radar_relevance": "Substantive evidence of legal accountability friction and potential constraints on investment-screening powers.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_decision",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Sally Pei and Joel Dahlquist",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2026-06-16",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Arbitration questions remain unresolved; the authors do not establish case-outcome rates.",
+          "text": "Domestic review frequently defers to executive security analysis, and fairness of domestic proceedings may affect international treaty challenges.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:9ba48558c609c100",
+      "source_hash": "9bf53034",
+      "identity_hash": "356b9d9d3626831a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://publications.jrc.ec.europa.eu/repository/handle/JRC147599 displays service temporarily unavailable until 3 January inclusive."
+          },
+          {
+            "step": "doi",
+            "outcome": "limited",
+            "note": "Search JRC147599 digital sovereignty DOI found official index and RePEc bibliographic record; no DOI surfaced."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "limited",
+            "note": "Exact title recovered matching JRC indexed abstract and RePEc record; PDF keyword and OP-domain title searches did not locate accessible full text."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "limited",
+            "note": "Searched title with Manzoni and year 2026 and PDF; no manuscript or substantive results beyond indexed summary."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "Opened official JRC repository page; only maintenance notice. RePEc https://ideas.repec.org/p/ipt/iptwpa/jrc147599.html identifies publication but directs to official repository. Publications Office exact title search yielded no further document."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Searched exact title with digital sovereignty JRC147599, PDF, DOI, authors and official EU repository alternatives; only matching indexed JRC and RePEc metadata recovered."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Exact JRC repository ID JRC147599 and corresponding RePEc index establish five author names and date 6 August 2026. Package and live source both show maintenance outage until 3 January 2027 inclusive. Indexed broad description is insufficient for a specific finding; no alternative substantive text recovered."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Identity verified from JRC repository and RePEc metadata; original report unavailable during scheduled service interruption and indexed summary does not provide specific findings."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:74fd4a9765cebe11",
+      "source_hash": "958eabd7",
+      "identity_hash": "497dab5c0de0465d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://thedocs.worldbank.org/en/doc/c9162e7fdb7e1881f9b3fbc1785455ae-0080012026/original/Bulgaria-CCDR-Factsheet-ENG.pdf Opened complete two-page World Bank factsheet and inspected scenario results and qualifications."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_factsheet",
+            "url": "https://thedocs.worldbank.org/en/doc/c9162e7fdb7e1881f9b3fbc1785455ae-0080012026/original/Bulgaria-CCDR-Factsheet-ENG.pdf",
+            "title": "Bulgaria Country Climate and Development Report: Seizing the Green Transition Opportunity and Building Resilience",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_press_release",
+            "url": "https://www.worldbank.org/en/news/press-release/2026/11/24/faster-green-transition-can-boost-bulgaria-s-growth-energy-security-and-resilience",
+            "title": "Faster Green Transition Can Boost Bulgaria’s Growth, Energy Security and Resilience",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Source is report factsheet, not press release text; official release 24 November 2026 dates publication. World Bank Group team scenario estimates, not Bulgarian government commitments."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "World Bank primary factsheet gives quantified scenario evidence on national energy import dependence and investment tradeoffs."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Bulgaria Country Climate and Development Report: Seizing the Green Transition Opportunity and Building Resilience",
+          "date": "2026-11-24"
+        },
+        "unset": [],
+        "reason": "Supplied PDF is a World Bank report factsheet; associated official report release dates it."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Bulgaria's green transition could halve dependence on imported energy",
+      "reader_what": "A World Bank scenario lowers Bulgaria's energy import dependence from 42% in 2024 to 20% by 2050.",
+      "reader_why": "",
+      "reader_more": "The modeled net-zero pathway needs US$9.7 billion more investment between 2026 and 2050 than current policies. It also suggests gains from efficiency and electricity exports. These are scenario results dependent on policy implementation, not forecasts.",
+      "deep_analysis": {
+        "work_kind": "Country climate and development scenario modeling",
+        "research_question": "What are the potential growth and energy-security effects of a net-zero pathway for Bulgaria?",
+        "main_finding": "Modeled energy import dependence falls from 42% in 2024 to 20% by 2050; additional investment of US$9.7bn versus current policies.",
+        "method_or_basis": "World Bank Group country modeling and stakeholder consultations, summarized in official factsheet.",
+        "qualification": "Scenario output, not prediction or realised import reduction; reflects study team's estimates.",
+        "radar_relevance": "Quantifies possible tradeoffs between long-run energy dependence reduction and investment requirements in an EU member state.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [],
+          "actor": {
+            "name": "World Bank Group",
+            "class": "other"
+          },
+          "mechanism": "measures",
+          "direction": "contracts",
+          "status": "observation",
+          "status_date": "2026-11-24",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Bulgaria"
+            ]
+          },
+          "kind": "evidence",
+          "qualification": "Scenario output, not prediction or realised import reduction; reflects study team's estimates.",
+          "text": "A modeled Bulgarian net-zero scenario lowers energy import dependence from 42% in 2024 to 20% by 2050.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:078e2b54fd21df1b",
+      "source_hash": "0a7cf48f",
+      "identity_hash": "d43c6103c88c8bd4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en Read original announcement and linked underlying report’s official publication and executive summary."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_announcement",
+            "url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en",
+            "title": "Commission publishes new study on cybersecurity of the gas, oil and hydrogen sectors",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_study",
+            "url": "https://op.europa.eu/en/publication-detail/-/publication/7552e958-edfe-11f1-a9c0-01aa75ed71a1",
+            "title": "Preparative study for the development of a delegated act/policy initiatives on gas, hydrogen and oil cybersecurity",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_executive_summary",
+            "url": "https://op.europa.eu/en/publication-detail/-/publication/990c6b59-edfe-11f1-a9c0-01aa75ed71a1",
+            "title": "Preparative study executive summary",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original Commission Energy announcement 16 December 2026. Linked official final report and executive summary provide methods and findings, not a substitution for the announcement. It says study results informed 2 December energy-security package."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Official announcement links a completed substantive cross-country cybersecurity study that informed the energy-security package. The linked report establishes concrete evidence of uneven sectoral preparedness."
+      },
+      "metadata_correction": {
+        "fields": {
+          "date": "2026-12-16"
+        },
+        "unset": [],
+        "reason": "Publication date present in the official announcement URL and page."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU study assesses cybersecurity preparedness across gas, oil and hydrogen",
+      "reader_what": "The Commission announced a study mapping cybersecurity rules and preparedness across EU and EFTA countries.",
+      "reader_why": "",
+      "reader_more": "The linked report compares rules and practices across 27 EU and three EFTA countries and draws on interviews and surveys. It finds differing levels of cybersecurity readiness and recommends mitigation and coordinated risk assessment. Hydrogen-sector input was limited; recommendations are not verified improvements.",
+      "deep_analysis": {
+        "work_kind": "Official announcement of published cross-country preparatory study",
+        "research_question": "How can the EU improve cybersecurity resilience in gas, oil and hydrogen supply chains?",
+        "main_finding": "Linked study finds uneven preparedness and proposes an assessment methodology and mitigation measures; announcement states results fed into energy security package.",
+        "method_or_basis": "Cross-country regulatory mapping, stakeholder interviews and surveys, risk assessment approach in linked official final report and summary.",
+        "qualification": "Announcement records study publication, not evidence that proposed mitigation measures are in force or effective; limited hydrogen input.",
+        "radar_relevance": "Direct evidence on resilience of European energy infrastructure and coordinated security governance.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "critical_infrastructure.resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Announcement records study publication, not evidence that proposed mitigation measures are in force or effective; limited hydrogen input.",
+          "text": "Commission-linked study finds uneven cybersecurity preparedness across gas, oil and hydrogen sectors and recommends coordinated risk assessment.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:41f90e2bb080db86",
+      "source_hash": "0287b859",
+      "identity_hash": "e2e1a85fe727bfd6",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://celis.institute/the-upcoming-reform-of-austrias-fdi-screening-regime-what-to-expect/ Read matching original CELIS article, including analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://celis.institute/the-upcoming-reform-of-austrias-fdi-screening-regime-what-to-expect/",
+            "title": "The Upcoming Reform of Austria’s FDI Screening Regime – What to Expect",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "CELIS article by Robert Kröll and Johannes Barbist, 15 December 2026. Ministerial plans reported and analyzed, not draft law or enacted provisions."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Substantive analysis of announced national screening reform identifies specific proposed expansions and industrial-policy conditions, with unresolved EU-law compatibility."
+      },
+      "metadata_correction": {
+        "fields": {
+          "date": "2026-12-15",
+          "title": "The Upcoming Reform of Austria’s FDI Screening Regime – What to Expect",
+          "authors": "Robert Kröll; Johannes Barbist"
+        },
+        "unset": [],
+        "reason": "Publisher citation gives article date, title and author surnames and byline."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Austria considers broader foreign-investment screening and local commitments",
+      "reader_what": "Austria's announced reform would widen screening to additional sectors, licensing deals and a global manufacturing concentration test.",
+      "reader_why": "",
+      "reader_more": "The authors also discuss prospective remedies requiring local research, employment and production commitments. These could introduce industrial-policy objectives into screening. They stress that compatibility with EU law requires examination; proposals had not yet become legislation.",
+      "deep_analysis": {
+        "work_kind": "Doctrinal policy analysis of announced reform",
+        "research_question": "How would plans announced by Austria’s minister broaden investment screening?",
+        "main_finding": "Proposals would expand sensitive-sector coverage, include licence acquisitions, introduce a concentration-based trigger and add local industrial commitments as remedies.",
+        "method_or_basis": "Practitioner review of minister’s 25 November 2026 plans against existing Austrian screening and EU law.",
+        "qualification": "Plans are preliminary; no enacted amendments, and EU-law compatibility of several features remains unresolved.",
+        "radar_relevance": "Direct historical evidence of national economic-security policy expansion and friction with common EU legal obligations.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Austrian government",
+            "class": "member_state"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-11-25",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Austria"
+            ]
+          },
+          "kind": "action",
+          "qualification": "Plans are preliminary; no enacted amendments, and EU-law compatibility of several features remains unresolved.",
+          "text": "Austria’s minister announced plans to expand screening coverage, add licensing and manufacturing concentration triggers and consider local investment remedies.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:f91483b820177a7f",
+      "source_hash": "cc4d8641",
+      "identity_hash": "813a005035c93df8",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://celis.institute/tug-of-war-determining-the-mandatory-scope-for-the-new-fdi-screening-regulation/ Read matching original CELIS article, including analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://celis.institute/tug-of-war-determining-the-mandatory-scope-for-the-new-fdi-screening-regulation/",
+            "title": "Tug-of-War? Determining the mandatory scope for the new FDI Screening Regulation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "CELIS publication 22 July 2025 by A. Hill, F. Doppen and L. von Rummel; describes negotiation positions in July 2025, not current law."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "In-depth comparison of proposal texts clarifies historical disagreement about minimum EU mandatory screening coverage and security-resource tradeoff."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Tug-of-War? Determining the mandatory scope for the new FDI Screening Regulation",
+          "authors": "A. Hill; F. Doppen; L. von Rummel"
+        },
+        "unset": [],
+        "reason": "Publisher's formal article title and author citation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU screening negotiations exposed disagreement over mandatory sector coverage",
+      "reader_what": "Parliament backed broader mandatory screening coverage than the Council, which prioritized a more targeted framework.",
+      "reader_why": "",
+      "reader_more": "The authors compare proposed lists with the Commission's initial text. They frame the disagreement as coverage versus administrative efficiency and resource constraints. The article describes negotiating positions rather than the provisions ultimately adopted.",
+      "deep_analysis": {
+        "work_kind": "Comparative legislative-text analysis",
+        "research_question": "How did the EU institutions differ on the proposed minimum scope of mandatory investment screening?",
+        "main_finding": "Parliament prioritized broader screening, whereas Council supported more targeted coverage and greater administrative efficiency.",
+        "method_or_basis": "Comparison of Commission proposal and Council and Parliament negotiation positions on annexes and risk criteria.",
+        "qualification": "Proposal-stage analysis; does not establish final regulatory scope or practical screening effects.",
+        "radar_relevance": "Historical evidence of policy design tradeoffs between security coverage, administrative feasibility and economic openness.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "EU co-legislators",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "becomes_contested",
+          "status": "in_negotiation",
+          "status_date": "2025-07-22",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Proposal-stage analysis; does not establish final regulatory scope or practical screening effects.",
+          "text": "In July 2025 Parliament and Council negotiating positions diverged on how broad mandatory EU investment screening should be.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:305e9883080e9b06",
+      "source_hash": "ac517afa",
+      "identity_hash": "1e69441dc71646c9",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://celis.institute/the-first-czech-fdi-screening-prohibition/ Read matching original CELIS article, including analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://celis.institute/the-first-czech-fdi-screening-prohibition/",
+            "title": "Behind the Scenes of the First Czech FDI Screening Prohibition",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "CELIS article by Jan Kupčík published 14 April 2025. Government decision 19 March 2025 as reported; authors distinguish case facts from uncertain screening triggers."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Reports a concrete screening prohibition and assesses its significance for greenfield investment and critical space-sector infrastructure."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Behind the Scenes of the First Czech FDI Screening Prohibition",
+          "authors": "Jan Kupčík"
+        },
+        "unset": [],
+        "reason": "Publisher formal title and citation."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Czech government issues its first foreign-investment prohibition",
+      "reader_what": "Czech authorities prohibited continuation of a Chinese company's satellite ground-station investment in March 2025 on national security grounds.",
+      "reader_why": "",
+      "reader_more": "The case demonstrates that greenfield investments can fall within the screening regime. The author considers whether a voluntary filing would have been advisable and discusses the limits of mitigation. The exact filing pathway is not publicly established.",
+      "deep_analysis": {
+        "work_kind": "Legal case analysis",
+        "research_question": "What does the first Czech foreign investment prohibition reveal about screening scope and enforcement?",
+        "main_finding": "Government prohibited continuation of EMPOSAT's investment; the case indicates ex post and greenfield coverage.",
+        "method_or_basis": "Practitioner analysis of government resolution, legal screening thresholds and publicly reported facts.",
+        "qualification": "Whether mandatory notification applied and whether commitments were considered are uncertain; no inference about future prohibition rates.",
+        "radar_relevance": "Concrete historical evidence of active national security screening in strategic infrastructure.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_decision",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Czech government",
+            "class": "member_state"
+          },
+          "mechanism": "blocks",
+          "direction": "contracts",
+          "status": "adopted",
+          "status_date": "2025-03-19",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Czechia"
+            ]
+          },
+          "kind": "action",
+          "qualification": "Whether mandatory notification applied and whether commitments were considered are uncertain; no inference about future prohibition rates.",
+          "text": "Czech government prohibited continuation of EMPOSAT’s satellite ground-station investment on national security grounds on 19 March 2025.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:b733f90523a2d935",
+      "source_hash": "c3235af7",
+      "identity_hash": "e68c108180307158",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://celis.institute/wp-content/uploads/2024/11/20240616_Panel_3_SCREENING_Background_paper.pdf Packaged first-party PDF supplies all ten pages including analysis and references; live reopen unavailable."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_background_paper",
+            "url": "https://celis.institute/wp-content/uploads/2024/11/20240616_Panel_3_SCREENING_Background_paper.pdf",
+            "title": "FDI Screening Mechanisms in the EU and its Member States – FDI and EU Strategic Autonomy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "CFIS 24 background report prepared by Marcelo Sequeira de Sousa. Ten pages in package, including references. Date recorded by scanner in 2024; exact original publication day not established."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Although a conference background paper, this is a substantial ten-page source-linked policy synthesis of FDI framework and strategic sectors, not just an event announcement."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "CFIS 24 Background Paper on Panel: FDI Screening Mechanisms in the EU and its Member States – FDI and EU Strategic Autonomy",
+          "authors": "Marcelo Sequeira de Sousa"
+        },
+        "unset": [],
+        "reason": "First page identifies report title and named preparer."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU investment screening increasingly intersects with strategic autonomy",
+      "reader_what": "A 2024 background paper describes screening harmonisation alongside EU support for strategically important technology and energy sectors.",
+      "reader_why": "",
+      "reader_more": "The paper reviews the proposed EU regulation, national mechanisms and technology-policy instruments. It argues that protecting sensitive assets and remaining open to investment require balancing. This is a preparatory synthesis for panel discussion, not an empirical evaluation or adopted EU position.",
+      "deep_analysis": {
+        "work_kind": "Conference background policy synthesis",
+        "research_question": "How can EU investment openness coexist with strategic asset protection and economic security?",
+        "main_finding": "The 2024 proposal envisaged minimum sector coverage and aligned national mechanisms; the paper identifies increasing emphasis on EU-wide security and technology policy.",
+        "method_or_basis": "Document and literature synthesis, with references to EU investment-screening framework and strategic technology programmes.",
+        "qualification": "Preparatory author interpretation, not consensus of conference participants or impact assessment; policy proposals historical.",
+        "radar_relevance": "Historical analysis of scope alignment and links to strategic industrial and technological capacity.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Marcelo Sequeira de Sousa",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2024",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Preparatory author interpretation, not consensus of conference participants or impact assessment; policy proposals historical.",
+          "text": "The background paper identifies a shift toward EU-wide security concerns and more aligned national screening under the 2024 regulatory proposal.",
+          "confidence": "medium",
+          "status_date_precision": "year"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:fef0d10547721e44",
+      "source_hash": "c8b0a549",
+      "identity_hash": "d3d455ece4f766b1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://celis.institute/towards-a-centralisation-of-fdi-screening-in-the-eu/ Authentic packaged publisher article includes substantive analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://celis.institute/towards-a-centralisation-of-fdi-screening-in-the-eu/",
+            "title": "Towards a centralisation of FDI screening in the EU? On the functioning and effects of the cooperation mechanism in the Commission’s proposal for a revised screening regulation",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching publisher article in supplied source material; based on a June 2024 presentation by Steffen Hindelang. Historical legislative proposal, not final law."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Substantive legal analysis of how the proposed cooperation mechanism would redistribute authority for investment screening."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Proposed EU screening rules strengthen Commission influence",
+      "reader_what": "The revised investment-screening proposal would increase the Commission’s influence over national decisions without taking away Member States’ final decision authority.",
+      "reader_why": "",
+      "reader_more": "The author compares the existing and proposed cooperation mechanisms, and argues that the Commission’s market overview and legal expertise could limit unilateral protectionism. This is a legal interpretation and policy recommendation, not an observed impact.",
+      "deep_analysis": {
+        "work_kind": "Doctrinal comparison of legislative texts",
+        "research_question": "Would the Commission’s 2024 proposal centralise foreign investment screening?",
+        "main_finding": "The author interprets the proposed cooperation mechanism as shifting influence toward the Commission while preserving national final decisions.",
+        "method_or_basis": "Comparison of existing regulation and proposed revision, including information sharing, comments and Commission opinions.",
+        "qualification": "Historical proposal-stage interpretation; not enacted law or empirical evidence of centralisation.",
+        "radar_relevance": "Directly addresses the organisation and coordination of EU economic security screening.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "in_negotiation",
+          "status_date": "2024-09-25",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Historical proposal-stage interpretation; not enacted law or empirical evidence of centralisation.",
+          "text": "The proposed cooperation mechanism would expand Commission influence over national screening decisions while retaining national final authority.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:2c3fbc3aa1de2639",
+      "source_hash": "9d1416c4",
+      "identity_hash": "ccf631916f12eab0",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://celis.institute/the-first-court-interim-reliefs-decision-on-the-dutch-fdi-screening-regime-setting-the-boundaries/ Authentic packaged publisher article includes substantive analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://celis.institute/the-first-court-interim-reliefs-decision-on-the-dutch-fdi-screening-regime-setting-the-boundaries/",
+            "title": "The First Court (Interim Reliefs) Decision on the Dutch FDI Screening Regime: Setting the Boundaries",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher article and citation N. Zamani, 16 July 2024; reports interim relief decision of Rotterdam District Court."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Concrete judicial case demonstrates limits on national screening powers applied to a sensitive technology company."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "N. Zamani"
+        },
+        "unset": [],
+        "reason": "Publisher citation supplies author."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Dutch court limits retroactive investment screening call-in powers",
+      "reader_what": "A Dutch court rejected a notification order because the transaction was outside the statutory definition of an acquisition.",
+      "reader_why": "",
+      "reader_more": "The court distinguished reasonable suspicion of national-security risk from the prior question of whether an acquisition falls within the law. The decision concerns interim relief and the facts of one transaction, not the general validity of screening.",
+      "deep_analysis": {
+        "work_kind": "Doctrinal analysis of an interim court decision",
+        "research_question": "What are the procedural boundaries of Dutch retroactive call-in powers?",
+        "main_finding": "The court rejected a notification order when the transaction did not transfer voting or control rights and was outside the statutory definition.",
+        "method_or_basis": "Analysis of the court findings and Article 58 of the Vifo Act.",
+        "qualification": "Interim relief ruling, not a final merits judgment or general prohibition of retrospective screening.",
+        "radar_relevance": "Concrete evidence of judicial limits to economic-security intervention in strategic technologies.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_decision",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Rotterdam District Court",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2024-07-16",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Netherlands"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Interim relief ruling, not a final merits judgment or general prohibition of retrospective screening.",
+          "text": "The court held that reasonable suspicion of security risk cannot substitute for establishing that the transaction is within the statutory definition of an acquisition.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:839f55259c347740",
+      "source_hash": "13c26d89",
+      "identity_hash": "1c56228525da898c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://celis.institute/the-first-court-decision-on-the-austrian-fdi-screening-regime/ Authentic packaged publisher article includes substantive analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://celis.institute/the-first-court-decision-on-the-austrian-fdi-screening-regime/",
+            "title": "The First Court Decision on the Austrian FDI Screening Regime",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching publisher article by Johannes Barbist, 29 May 2024; references Austrian Federal Administrative Court ruling W177 2283132-1/2E, 25 January 2024."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "First Austrian court decision and critical legal assessment of reviewability of screening jurisdiction."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Johannes Barbist"
+        },
+        "unset": [],
+        "reason": "Publisher citation supplies author."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Austrian screening case raises questions about judicial review",
+      "reader_what": "An Austrian court dismissed an investor’s challenge to a screening decision after the authorities had cleared the transaction.",
+      "reader_why": "",
+      "reader_more": "The investor had originally requested confirmation that the deal was outside screening jurisdiction. The author disputes the reasoning because that request had been converted into an approval procedure. The limited published case facts constrain the analysis.",
+      "deep_analysis": {
+        "work_kind": "Doctrinal case analysis",
+        "research_question": "Can an investor challenge screening jurisdiction after a transaction is cleared?",
+        "main_finding": "The court dismissed the complaint for lack of burden; the author argues that automatic conversion of the initial request was inadequately considered.",
+        "method_or_basis": "Comparison of the decision and statutory non-jurisdiction and approval procedures under InvKG.",
+        "qualification": "Single atypical ruling with sparse case facts; author’s legal criticism is not a court holding.",
+        "radar_relevance": "Historical evidence of procedural constraints and contested judicial accountability for investment screening.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_decision",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Austrian Federal Administrative Court",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2024-01-25",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Austria"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Single atypical ruling with sparse case facts; author’s legal criticism is not a court holding.",
+          "text": "The court dismissed a challenge to screening jurisdiction after the investment had been cleared, finding no legally cognisable burden.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=38d67121-ea10-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "source_hash": "bfe934a8",
+      "identity_hash": "9ccb2912dd7b06a1",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "identity_only_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://op.europa.eu/o/opportal-service/download-handler?identifier=38d67121-ea10-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part= Download handler returned unavailable."
+          },
+          {
+            "step": "doi",
+            "outcome": "failed",
+            "note": "https://doi.org/10.2870/0715489 could not be opened."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "limited",
+            "note": "Exact title including subtitle searched; official metadata confirmed but no accessible full text."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "limited",
+            "note": "Searched semiconductor industrial policy, Lukas Cavada, 2026, repository handle and PDF; no full text recovered."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "limited",
+            "note": "Opened official Publications Office detail (https://op.europa.eu/en/publication-detail/-/publication/38d67121-ea10-11f1-b745-01aa75ed71a1/language-en); states no downloadable documents and points to https://hdl.handle.net/1814/96597, which failed; https://cadmus.eui.eu/handle/1814/96597 also failed."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "limited",
+            "note": "Searched exact title with full subtitle, author, EUI, repository handle, DOI and PDF, without accessible matching manuscript."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Official OP metadata identifies Lukas Cavada, EUI capstone, 2026, DOI 10.2870/0715489 and subtitle A comparative analysis of US and EU paths to resilience and success factors. Abstract alone is insufficient under package rules."
+      },
+      "admission": {
+        "decision": "defer",
+        "target_strand": "A",
+        "reason_code": "EVIDENCE_ACCESS_LIMITED",
+        "reason": "Official metadata establishes the capstone identity; accessible text is only the abstract, and the linked repository could not be opened."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:e3ba8983841f5b87",
+      "source_hash": "d1060faf",
+      "identity_hash": "2220555447aa6d07",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.epc.eu/publication/Cost-of-aggression-EU-sanctions-against-Russia-two-years-on-58f570/ Matching primary source including substantive text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.epc.eu/publication/Cost-of-aggression-EU-sanctions-against-Russia-two-years-on-58f570/",
+            "title": "Cost of aggression: EU sanctions against Russia two years on",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact EPC primary article by Svitlana Taran, 13 March 2024; includes trade statistics and analysis of sanctions enforcement."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Policy analysis with trade and enforcement evidence quantifies direct EU exposure reduction and persistent sanctions enforcement gaps."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Svitlana Taran",
+          "date": "2024-03-13"
+        },
+        "unset": [],
+        "reason": "Publisher byline and date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU-Russia trade declined sharply but sanctions enforcement remained uneven",
+      "reader_what": "EU imports from Russia fell 69% in value in 2023 compared with 2021; enforcement gaps remained.",
+      "reader_why": "",
+      "reader_more": "The author reviews trade data, energy dependencies and barriers to export control enforcement. The article recommends stronger cross-border due diligence. Trade-value changes reflect multiple forces and do not isolate the causal effect of sanctions.",
+      "deep_analysis": {
+        "work_kind": "Evidence-led policy analysis",
+        "research_question": "How effective were EU sanctions after two years, and what enforcement shortcomings remained?",
+        "main_finding": "Imports from Russia declined 69% and exports to Russia 57% in value in 2023 versus 2021; enforcement shortcomings persisted.",
+        "method_or_basis": "Synthesis of trade statistics and energy and sanctions policy sources.",
+        "qualification": "Descriptive trade-value comparison; cannot isolate sanctions from other factors, and historical findings are not a current assessment.",
+        "radar_relevance": "Evidence of European economic decoupling and enforcement limits in a key strategic relationship.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "sanctions.circumvention",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Policy Centre",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2024-03-13",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Descriptive trade-value comparison; cannot isolate sanctions from other factors, and historical findings are not a current assessment.",
+          "text": "The analysis identifies substantial trade decoupling from Russia alongside persistent sanctions enforcement gaps.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:f35205a562a11039",
+      "source_hash": "29caa56e",
+      "identity_hash": "7b02f7e7e069b93c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://epc.eu/publication/EU-crash-course-in-geopolitics-Navigating-the-transatlantic-minefield-426030/ Matching original full article recovered at publisher without www."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://epc.eu/publication/EU-crash-course-in-geopolitics-Navigating-the-transatlantic-minefield-426030/",
+            "title": "EU crash course in geopolitics: Navigating the transatlantic minefield",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Ricardo Borges de Castro, EPC, 1 October 2021. Article concerns Afghanistan and AUKUS, transatlantic diplomatic relations and suggested high-level strategic dialogue. No economic-security evidence beyond mention of the TTC."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_OUT_OF_SCOPE",
+        "reason": "The full article focuses on diplomatic failures and security alliance coordination, with the TTC mentioned as a diplomatic channel but no substantive economic-security mechanism analysed."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Ricardo Borges de Castro",
+          "date": "2021-10-01"
+        },
+        "unset": [],
+        "reason": "Publisher byline and date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:39de99fe322ffc7a",
+      "source_hash": "c04168d5",
+      "identity_hash": "9ce4f7a50f751503",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://globaltradealert.org/state-act/47465-hungary-government-temporarily-tightens-fdi-screening-mechanism-in-response-of-covid-19-pandemic/ Public case record identifies dates and Government Decree 227/2020; expanded record requires sign-in."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Official English translation of Decree 227/2020 https://njt.jog.gov.hu/jogszabaly/en/2020-227-20-22 confirms coverage and notification obligations."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "database_record",
+            "url": "https://globaltradealert.org/state-act/47465-hungary-government-temporarily-tightens-fdi-screening-mechanism-in-response-of-covid-19-pandemic/",
+            "title": "Hungary: Government temporarily tightens FDI screening mechanism in response of Covid-19 pandemic - Global Trade Alert",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_legal_text",
+            "url": "https://njt.jog.gov.hu/jogszabaly/en/2020-227-20-22",
+            "title": "Government Decree 227/2020 (25 May), as in force on 9 June 2020",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact GTA intervention 47465; government decree matches event and date. GTA record identifies implementation 26 May 2020 and recorded revocation 30 June 2021."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Identified historical policy intervention is corroborated by the original government decree, which defines specific screening coverage."
+      },
+      "metadata_correction": {
+        "fields": {
+          "date": "2020-05-25"
+        },
+        "unset": [],
+        "reason": "GTA record announcement date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Hungary introduced additional pandemic-era investment screening",
+      "reader_what": "Hungary added a temporary regime covering transactions in strategic companies in May 2020.",
+      "reader_why": "",
+      "reader_more": "The original decree covers strategic activities including energy, transport and communications, and requires notification and acknowledgement for covered deals. Certain acquisitions by EU and EEA investors are included. The database records this tracked intervention ending in June 2021, not the end of all Hungarian screening.",
+      "deep_analysis": {
+        "work_kind": "Historical regulatory intervention database record corroborated by legislation",
+        "research_question": "How did Hungary expand investment screening during the pandemic?",
+        "main_finding": "Decree 227/2020 added notification and approval requirements for covered transactions in strategic companies, including certain acquisitions by EU/EEA investors.",
+        "method_or_basis": "GTA record and government decree in force on 9 June 2020, particularly sections 1–2.",
+        "qualification": "Historical temporary regime, not description of current Hungarian law or evidence of screening outcomes.",
+        "radar_relevance": "Direct evidence of national economic-security instrument expansion during a crisis.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "fdi.screening_regulation",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Hungarian government",
+            "class": "member_state"
+          },
+          "mechanism": "adopts",
+          "direction": "expands",
+          "status": "adopted",
+          "status_date": "2020-05-25",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "Hungary"
+            ]
+          },
+          "kind": "action",
+          "qualification": "Historical temporary regime, not description of current Hungarian law or evidence of screening outcomes.",
+          "text": "Hungary adopted an additional temporary screening regime for covered acquisitions of strategic companies in May 2020.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:437ba936a19c314d",
+      "source_hash": "4820d7f2",
+      "identity_hash": "ff2ab3dd3a5fecae",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "https://www.institutmontaigne.org/en/expressions/zooming-french-industrial-policy Matching primary source including substantive text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.institutmontaigne.org/en/expressions/zooming-french-industrial-policy",
+            "title": "Zooming In On French Industrial Policy",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matching Institut Montaigne substantive article in supplied publisher text; Aloïs Kirchner, 10 March 2022."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Source-linked policy analysis examines structural industrial capacity and strategic industrial policy, with quantitative deindustrialisation evidence and European comparisons."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Aloïs Kirchner",
+          "date": "2022-03-10"
+        },
+        "unset": [],
+        "reason": "Publisher article byline and date."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "French industrial policy faces a legacy of deindustrialisation",
+      "reader_what": "The analysis reports that French industry lost 2.2 million jobs since 1980 and calls for more coherent strategic-sector support.",
+      "reader_why": "",
+      "reader_more": "It compares France with European neighbours and examines the shift toward targeted industrial investment under France Relance and France 2030. The author advocates longer-term strategic funding and EU policy coordination. The analysis does not measure programme effectiveness causally.",
+      "deep_analysis": {
+        "work_kind": "Policy analysis and descriptive industrial indicators",
+        "research_question": "How have French industrial capacity and industrial policy evolved?",
+        "main_finding": "France experienced sustained employment and GDP-share declines in industry; the author calls for coherent strategic support and EU-level protection tools.",
+        "method_or_basis": "Review of industrial indicators, public assistance composition and French industrial programmes.",
+        "qualification": "Descriptive policy assessment and recommendations dated 2022; no causal programme evaluation or current capacity estimate.",
+        "radar_relevance": "Evidence of historical industrial capacity erosion and policy response in a major EU economy.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "industry.manufacturing_capacity",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Institut Montaigne",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "contracts",
+          "status": "observation",
+          "status_date": "2022-03-10",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "France"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Descriptive policy assessment and recommendations dated 2022; no causal programme evaluation or current capacity estimate.",
+          "text": "The article reports a loss of approximately 2.2 million French industrial jobs since 1980 and identifies the need for more coherent strategic-sector policy.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:0faeb1f2c45c6eb5",
+      "source_hash": "fce9b795",
+      "identity_hash": "d97793c235187e8e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.realinstitutoelcano.org/en/analyses/exploring-the-potential-of-a-future-eu-japan-digital-partnership-for-trade-governance/ Packaged retrieval did not obtain source text."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://media.realinstitutoelcano.org/wp-content/uploads/2022/03/ari24-2022-burri-exploring-the-potential-of-a-future-eu-japan-digital-partnership-for-trade-governance.pdf Exact original seven-page publisher PDF, including analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://media.realinstitutoelcano.org/wp-content/uploads/2022/03/ari24-2022-burri-exploring-the-potential-of-a-future-eu-japan-digital-partnership-for-trade-governance.pdf",
+            "title": "Exploring the potential of a future EU-Japan Digital Partnership for trade governance",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact original publisher PDF gives Mira Burri, 2022-03-25, and formal title. Read analysis and conclusion; proposal-era findings."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Substantive primary policy analysis of European digital strategic partnerships and associated economic-security mechanisms."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Exploring the potential of a future EU-Japan Digital Partnership for trade governance",
+          "authors": "Mira Burri",
+          "date": "2022-03-25"
+        },
+        "unset": [],
+        "reason": "Original PDF first page establishes bibliographic fields."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU-Japan digital cooperation could improve global data-governance rules",
+      "reader_what": "The author argues that closer EU-Japan digital cooperation could combine safeguards for personal data with less fragmented digital trade rules.",
+      "reader_why": "",
+      "reader_more": "The paper compares trade-agreement models, privacy frameworks and WTO negotiations. Reciprocal adequacy recognition offers a basis for cooperation, although differences remain and the potential gains were not yet realised.",
+      "deep_analysis": {
+        "work_kind": "Comparative legal and policy analysis",
+        "research_question": "How could an EU-Japan Digital Partnership contribute to global digital trade governance?",
+        "main_finding": "Existing points of convergence in privacy standards and data-flow governance could support coordinated action and bridge divergent WTO positions.",
+        "method_or_basis": "Comparison of digital free-trade agreement rules, EU and Japanese positions, reciprocal adequacy and WTO negotiations.",
+        "qualification": "Prospective 2022 author analysis, not an evaluation of a concluded partnership or proof of policy effects.",
+        "radar_relevance": "Historical evidence on European digital rule-setting, strategic partnerships and competing digital governance models.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "digital.international_partnerships",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Mira Burri",
+            "class": "university_group"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "intention",
+          "status_date": "2022-03-25",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Prospective 2022 author analysis, not an evaluation of a concluded partnership or proof of policy effects.",
+          "text": "The author advocates EU-Japan coordination on safeguarded data flows and global digital trade rules, building on reciprocal adequacy recognition.",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:5c6b5361fafeba75",
+      "source_hash": "ae871df8",
+      "identity_hash": "562418dac189703e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "https://www.realinstitutoelcano.org/en/analyses/digital-and-development-cooperation-the-global-gateway-and-a-future-eu-japan-digital-partnership/ Packaged retrieval did not obtain source text."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "https://media.realinstitutoelcano.org/wp-content/uploads/2022/03/ari25-2022-armanini-esteban-digital-and-development-cooperation-the-global-gateway-and-a-future-eu-japan-digital-partnership.pdf Exact original seven-page publisher PDF, including analysis and conclusions."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "publisher_full_text",
+            "url": "https://media.realinstitutoelcano.org/wp-content/uploads/2022/03/ari25-2022-armanini-esteban-digital-and-development-cooperation-the-global-gateway-and-a-future-eu-japan-digital-partnership.pdf",
+            "title": "Digital and development cooperation: the Global Gateway and a future EU-Japan Digital Partnership",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact original publisher PDF gives Ugo Armani; Mario Esteban, 2022-03-29, and formal title. Read analysis and conclusion; proposal-era findings."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Substantive primary policy analysis of European digital strategic partnerships and associated economic-security mechanisms."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Digital and development cooperation: the Global Gateway and a future EU-Japan Digital Partnership",
+          "authors": "Ugo Armani; Mario Esteban",
+          "date": "2022-03-29"
+        },
+        "unset": [],
+        "reason": "Original PDF first page establishes bibliographic fields."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU-Japan connectivity ambitions face investment and capability constraints",
+      "reader_what": "The authors identify potential benefits of linking the Global Gateway with EU-Japan digital cooperation, alongside gaps in technology capacity.",
+      "reader_why": "",
+      "reader_more": "The paper identifies competition in cloud, AI and digital infrastructure, difficulties in mobilising private finance, and cost and delivery challenges for standards-based projects. Its recommendations concern a prospective partnership, not measured outcomes.",
+      "deep_analysis": {
+        "work_kind": "Comparative strategic policy analysis",
+        "research_question": "What opportunities and constraints would link EU Global Gateway and Japanese digital cooperation?",
+        "main_finding": "Coordination could amplify shared standards and connectivity ambitions but faces limited market influence, transaction costs and challenges attracting private finance.",
+        "method_or_basis": "Review of connectivity strategies, bilateral cooperation, third-country initiatives and comparative digital sector positions.",
+        "qualification": "Prospective analysis as of March 2022; identified constraints and recommendations do not establish later delivery or market effects.",
+        "radar_relevance": "Direct analysis of European strategic digital infrastructure and coordination with a major partner.",
+        "why_supported": false,
+        "confidence": "high"
+      },
+      "claims": [
+        {
+          "object": "partnership.global_gateway",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Elcano Royal Institute",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2022-03-29",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Prospective analysis as of March 2022; identified constraints and recommendations do not establish later delivery or market effects.",
+          "text": "The analysis identifies potential EU-Japan Global Gateway synergies in digital connectivity, constrained by sector capabilities, cost and private finance mobilisation.",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}
