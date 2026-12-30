@@ -7,27 +7,27 @@ Scheduling policy: preserve active worker reservations; fill new slots with Main
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
 - Authoritative V2 verified: **4184** (Main **1981** + Historical **2203**)
-- Automatic queue still needing V2 verification: **90** (Main **62** + Historical **28**)
-- Currently assigned to workers: **68** (Main **42** + Historical **26**)
+- Automatic queue still needing V2 verification: **94** (Main **62** + Historical **32**)
+- Currently assigned to workers: **58** (Main **43** + Historical **15**)
 - Bounded access-recovery retries still eligible: **32**
 - Dropped after three failed recovery passes (archived): **220**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **22**
+- Automatic queue pending and not yet assigned: **36**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261230T092401Z-4934c99848c8`
-- Assigned unresolved records: **36**
-  1. `link:https://doi.org/10.1016/j.apenergy.2026.128619` — Between energy security and sustainable energy development: quantitative identification of transformational tensions and strategic equilibrium points in the ESSTM model based on the example of European Union countries
-  2. `link:https://www.bruegel.org/sites/default/files/2026-12/WP%2036%202026_1.pdf` — How far has China got in building an alternative monetary system?
-  3. `link:https://www.bruegel.org/policy-brief/bigger-budget-not-enough-how-make-european-union-innovation-funding-deliver#footnote_5_N1GIrZ1MPwwoOVsHXJa9NJMPOVbzkEybTyqCkFIxngg_1` — A bigger budget is not enough: how to make European Union innovation funding deliver
-  4. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=1e5811c9-0328-11f2-ac06-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Council Decision (EU) 2026/2871 of 16 December 2026 on the position to be taken on behalf of the European Union within the Partnership Council established by the Trade and Cooperation Agreement between the European Union and the European Atomic Energy Community, of the one part, and the United Kingdom of Great Britain and Northern Ireland, of the other part, on the application of accounting segregation to batteries for electrified vehicles and battery cells, battery modules and battery packs, and their main components, and on origin documents - Publications Office of the EU
-  5. `link:https://doi.org/10.1016/j.ijhydene.2026.156430` — Supplying low-carbon electro-fuels and electro-chemicals: A life cycle assessment considering technological, geospatial, and temporal heterogeneities
-  6. `link:https://www.bruegel.org/external-publication/european-companies-operating-china-what-explains-their-deteriorating-sentiment` — European companies operating in China: What explains their deteriorating sentiment?
-  7. `link:https://op.europa.eu/en/publication-detail/-/publication/02ef1a95-f2b6-11f1-a9c0-01aa75ed71a1/language-en` — EU trade agreements - Publications Office of the EU
-  8. `link:https://www.bruegel.org/external-publication/building-european-ankylosaurus` — Building the European Ankylosaurus
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261230T134643Z-d2808d2a2b54`
+- Assigned unresolved records: **26**
+  1. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=2ae22974-f3b9-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Judgment of the General Court (Fourth Chamber, sitting with five Judges) of 9 December 2026. - Publications Office of the EU
+  2. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=13c35d10-f2ec-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw material for 2030 pursuant to Article 44(1) of the Critical Raw Materials Act - Publications Office of the EU
+  3. `link:https://doi.org/10.1177/2336825x261466888` — Turning legacy into alliance relevance: Czechia’s defense-industrial imaginary and the politics of selective sovereignty
+  4. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=75d03cc3-f4c2-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — ANNEXES to the Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulation (EU) 2018/858 of the European Parliament and of the Council for the purposes of strengthening the resilience of the internal market against certain risks affecting its economic security - Publications Office of the EU
+  5. `link:https://doi.org/10.1596/46012` — Diagnostic Report on Romania's Disaster Recovery Framework
+  6. `link:https://doi.org/10.1016/j.nxener.2026.101299` — Prospective techno-economic assessment of Chbika 1: From green hydrogen production in Morocco to green ammonia delivered in Europe
+  7. `link:https://doi.org/10.1186/s13705-026-00622-7` — Securing sustainable energy supply for corporations in the 21st century: a systematic literature review
+  8. `link:https://doi.org/10.1016/j.enconman.2026.122554` — Performance assessment of concentrated solar heat and power (CSHP) plant, solar PV-driven water electrolysis, and hydrogen storage to support continuous pyrolysis oil-based sustainable aviation fuel (SAF) production
+  - … plus 18 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261230T092407Z-87de521d1741`
