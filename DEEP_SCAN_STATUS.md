@@ -6,36 +6,31 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **4246** (Main **2021** + Historical **2225**)
-- Automatic queue still needing V2 verification: **43** (Main **30** + Historical **13**)
-- Currently assigned to workers: **40** (Main **28** + Historical **12**)
-- Bounded access-recovery retries still eligible: **7**
-- Dropped after three failed recovery passes (archived): **223**
+- Authoritative V2 verified: **4280** (Main **2043** + Historical **2237**)
+- Automatic queue still needing V2 verification: **8** (Main **7** + Historical **1**)
+- Currently assigned to workers: **8** (Main **7** + Historical **1**)
+- Bounded access-recovery retries still eligible: **8**
+- Dropped after three failed recovery passes (archived): **224**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **3**
+- Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20261231T161859Z-f9544cfd2518`
-- Assigned unresolved records: **36**
-  1. `link:https://doi.org/10.1080/23738871.2026.2765655` — Securing the European Union’s critical infrastructure from cyber attack: dual-use technologies and the EU’s quest for strategic autonomy
-  2. `link:https://doi.org/10.1080/23745118.2026.2785736` — The European Union in US–China technology competition: asymmetric interdependence in semiconductors and critical raw materials
-  3. `link:https://doi.org/10.54503/3045-3216.2026.3-50` — Competitiveness In Transition: Geopolitics Versus Geoeconomics
-  4. `link:https://doi.org/10.1111/eulj.70035` — Rearming Europe Through Industry Consolidation: Is the EU Merger Control Ready?
-  5. `link:https://doi.org/10.1177/00084298261507600` — Protecting places of worship in Canada: Lessons from the European Union
-  6. `link:https://doi.org/10.1021/acs.oprd.6c00025` — Considerations for Recycling of Acetonitrile in Oligonucleotide Synthesis
-  7. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=2ae22974-f3b9-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Judgment of the General Court (Fourth Chamber, sitting with five Judges) of 9 December 2026. - Publications Office of the EU
-  8. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=13c35d10-f2ec-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — REPORT FROM THE COMMISSION TO THE COUNCIL AND THE EUROPEAN PARLIAMENT on the indicative projections of the annual consumption of critical raw materials in 2030, 2040 and 2050, and indicative benchmarks for extraction and processing per strategic raw material for 2030 pursuant to Article 44(1) of the Critical Raw Materials Act - Publications Office of the EU
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20261231T170102Z-919ff5215167`
+- Assigned unresolved records: **8**
+  1. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=38d67121-ea10-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Semiconductor industrial policy - Publications Office of the EU — recovery attempt 3/3
+  2. `link:https://doi.org/10.1002/jci3.70057` — Critical Infrastructure Cybersecurity Governance: An Assessment of Türkiye's Policy Effectiveness — recovery attempt 2/3
+  3. `historical:id:9ba48558c609c100` — Strengthening Digital Sovereignty in EU Public Governance — recovery attempt 2/3
+  4. `link:https://doi.org/10.4337/9781035369188.00028` — State aid, tax integration and state sovereignty — recovery attempt 2/3
+  5. `link:https://doi.org/10.1080/23745118.2026.2785736` — The European Union in US–China technology competition: asymmetric interdependence in semiconductors and critical raw materials — recovery attempt 2/3
+  6. `link:https://doi.org/10.1111/eulj.70035` — Rearming Europe Through Industry Consolidation: Is the EU Merger Control Ready? — recovery attempt 2/3
+  7. `link:https://doi.org/10.1177/09749284261508604` — Colonial Legacies in Africa–Europe Trade and the Eurocentric Bias of International Law — recovery attempt 3/3
+  8. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=98e25a4c-fe17-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Working Party on Competitiveness and Growth (Public Procurement) on 9 and 10 December 2026 - Presentation by the Presidency and the forthcoming LT Presidency - Publications Office of the EU — recovery attempt 3/3
 
 ### Worker B
 - Current package: `worker-b-20261231T161916Z-c9f733b09ac7`
-- Assigned unresolved records: **4**
-  1. `historical:id:fba85a9a28d7956e` — Research data policy
-  2. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=6776a2be-f7b7-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2) Proposal for a Directive of the Europan Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the [Proposal for the Cybersecurity Act] - Information Note - Publications Office of the EU — recovery attempt 3/3
-  3. `link:https://doi.org/10.1177/09749284261508604` — Colonial Legacies in Africa–Europe Trade and the Eurocentric Bias of International Law — recovery attempt 2/3
-  4. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=98e25a4c-fe17-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Working Party on Competitiveness and Growth (Public Procurement) on 9 and 10 December 2026 - Presentation by the Presidency and the forthcoming LT Presidency - Publications Office of the EU — recovery attempt 2/3
+- Assigned unresolved records: **0**
 
 ### Worker SINGLE
 - Current package: `20260925T114333Z-23119bacb823`

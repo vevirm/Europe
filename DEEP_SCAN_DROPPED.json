@@ -2,7 +2,7 @@
   "profile": "radar-deep-scan-dropped-index-v1",
   "rule": "After 3 recorded failed research passes, close as dropped; no hands-on queue. Package issuance alone is not a research pass.",
   "note": "The full retrieval notes and available recovery history remain in deep_scan_work_state.json. Some legacy records have fewer retained history entries than the recorded attempt counter; no missing attempts are invented.",
-  "count": 223,
+  "count": 224,
   "records": [
     {
       "record_key": "historical:id:02d0446b10283c5c",
@@ -2990,6 +2990,21 @@
       ],
       "closed_at": "2026-10-15T08:30:16Z",
       "reason": "European Commission register lists COM(2026)545 about the EU–Mauritius agreement, but the supplied original PDF is inaccessible."
+    },
+    {
+      "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=6776a2be-f7b7-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "title": "Proposal for a Regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification framework, and ICT supply chain security and repealing Regulation (EU) 2019/881 (The Cybersecurity Act 2) Proposal for a Directive of the Europan Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with the [Proposal for the Cybersecurity Act] - Information Note - Publications Office of the EU",
+      "source": "Publications Office of the EU",
+      "url": "https://op.europa.eu/o/opportal-service/download-handler?identifier=6776a2be-f7b7-11f1-a9c0-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
+      "recovery_attempts_recorded": 3,
+      "recovery_history_entries_retained": 3,
+      "history_package_ids": [
+        "worker-a-20261222T102728Z-029a07e343b0",
+        "worker-a-20261225T094636Z-a22a4976f02a",
+        "worker-b-20261231T161916Z-c9f733b09ac7"
+      ],
+      "closed_at": "2026-12-31T16:59:01Z",
+      "reason": "The specific Council information note exists but its contents were not accessible, so its substantive progress or policy findings cannot be established."
     },
     {
       "record_key": "link:https://op.europa.eu/o/opportal-service/download-handler?identifier=ab289355-d3aa-11f1-9458-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=",
