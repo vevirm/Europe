@@ -6,28 +6,28 @@ It shows what is verified, what each worker owns, and what is still eligible. Ex
 Scheduling policy: preserve active worker reservations; fill new slots with Main Radar first, then Historical Radar. Do not fill packages artificially at saturation.
 A validated unsuccessful recovery is one pass; packaging alone is not a pass. After **3** failed passes, close the work as **dropped**, keeping an audit. No work-by-hand loop.
 
-- Authoritative V2 verified: **4280** (Main **2043** + Historical **2237**)
-- Automatic queue still needing V2 verification: **44** (Main **31** + Historical **13**)
-- Currently assigned to workers: **36** (Main **24** + Historical **12**)
-- Bounded access-recovery retries still eligible: **8**
+- Authoritative V2 verified: **4315** (Main **2066** + Historical **2249**)
+- Automatic queue still needing V2 verification: **9** (Main **8** + Historical **1**)
+- Currently assigned to workers: **9** (Main **8** + Historical **1**)
+- Bounded access-recovery retries still eligible: **9**
 - Dropped after three failed recovery passes (archived): **224**
 - Legacy work-by-hand requiring reconciliation: **0**
-- Automatic queue pending and not yet assigned: **8**
+- Automatic queue pending and not yet assigned: **0**
 
 ## Worker lanes
 
 ### Worker A
-- Current package: `worker-a-20270102T095453Z-fe62758919bb`
-- Assigned unresolved records: **36**
-  1. `link:https://doi.org/10.1016/j.resourpol.2026.106132` — European critical minerals securitization and limited domestic politicization: The case of manganese production in the Czech Republic
-  2. `link:https://doi.org/10.1177/10704965261520907` — Economic Growth and Pollution in The European Union: Testing Renewable Energy Consumption and Foreign Direct Investment as Mediating Channels
-  3. `link:https://doi.org/10.1080/09662839.2026.2780651` — The dynamic sequence of wedging, binding and state’s response: Sino-American competition on 5G in Germany and Sweden (2016–2024)
-  4. `link:https://doi.org/10.1016/j.apenergy.2026.129653` — Building the EU-MENA hydrogen bridge: How do alternative demand scenarios shape infrastructure investments and trade?
-  5. `link:https://doi.org/10.1080/14786451.2026.2713927` — The role of local heating and cooling plans as pathways to buildings decarbonisation in Greece
-  6. `link:https://doi.org/10.1016/j.sftr.2026.102405` — Renewable energy consumption and inflation across regulatory quality regimes: panel threshold evidence from the European Union
-  7. `link:https://doi.org/10.1016/j.enpol.2026.115779` — Energy policy complexity, renewables and geopolitical risk: Dose-response evidence from EU imports of secondary materials
-  8. `link:https://doi.org/10.1163/18719732-bja10189` — Trade Agreements, Environmental Rights and the International Community
-  - … plus 28 more in the package manifest
+- Current package: `worker-a-20270102T103914Z-07cb668ad431`
+- Assigned unresolved records: **9**
+  1. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=38d67121-ea10-11f1-b745-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Semiconductor industrial policy - Publications Office of the EU — recovery attempt 3/3
+  2. `link:https://doi.org/10.1177/09749284261508604` — Colonial Legacies in Africa–Europe Trade and the Eurocentric Bias of International Law — recovery attempt 3/3
+  3. `link:https://op.europa.eu/o/opportal-service/download-handler?identifier=98e25a4c-fe17-11f1-b38b-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar&part=` — Working Party on Competitiveness and Growth (Public Procurement) on 9 and 10 December 2026 - Presentation by the Presidency and the forthcoming LT Presidency - Publications Office of the EU — recovery attempt 3/3
+  4. `link:https://doi.org/10.4337/9781035369188.00028` — State aid, tax integration and state sovereignty — recovery attempt 2/3
+  5. `link:https://doi.org/10.1002/jci3.70057` — Critical Infrastructure Cybersecurity Governance: An Assessment of Türkiye's Policy Effectiveness — recovery attempt 2/3
+  6. `link:https://doi.org/10.1080/23745118.2026.2785736` — The European Union in US–China technology competition: asymmetric interdependence in semiconductors and critical raw materials — recovery attempt 2/3
+  7. `link:https://doi.org/10.1111/eulj.70035` — Rearming Europe Through Industry Consolidation: Is the EU Merger Control Ready? — recovery attempt 2/3
+  8. `historical:id:9ba48558c609c100` — Strengthening Digital Sovereignty in EU Public Governance — recovery attempt 2/3
+  - … plus 1 more in the package manifest
 
 ### Worker B
 - Current package: `worker-b-20261231T161916Z-c9f733b09ac7`
