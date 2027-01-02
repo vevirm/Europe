@@ -1,0 +1,2771 @@
+{
+  "format": "radar-deep-scan-results-v2",
+  "claims_format": "radar-claims-v1",
+  "package_id": "worker-a-20270102T095453Z-fe62758919bb",
+  "results": [
+    {
+      "record_key": "link:https://doi.org/10.1016/j.resourpol.2026.106132",
+      "source_hash": "2d4aa978",
+      "identity_hash": "68e73a89393d5455",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1016/j.resourpol.2026.106132 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7255060416.pdf; publication header and substantive text match the assigned work."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Exact DOI search located matching bibliographic entry in Scilit for Deberdt, Resources Policy 124."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7255060416.pdf",
+            "title": "European critical minerals securitization and limited domestic politicization: The case of manganese production in the Czech Republic",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct EU critical mineral dependency and implementation of the Critical Raw Materials Act."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU strategic manganese project receives little Czech political attention",
+      "reader_what": "Czech manganese policy incorporates EU security priorities without generating sustained domestic political mobilization.",
+      "reader_why": "Formal EU strategic recognition does not necessarily translate into domestic political backing.",
+      "reader_more": "The Chvaletice project received strategic designation from both the Czech government and the Commission in March 2025. Interviews and documentary analysis identify a gap between administrative adoption and national political salience.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Czech manganese policy incorporates EU security priorities without generating sustained domestic political mobilization.",
+        "method_or_basis": "15 interviews with 16 participants, document and media analysis, and site visit.",
+        "qualification": "Single qualitative case; designation does not establish production or supply diversification.",
+        "radar_relevance": "Direct EU critical mineral dependency and implementation of the Critical Raw Materials Act.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "materials.strategic_project",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Czech Republic",
+            "class": "member_state"
+          },
+          "mechanism": "aligns",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-29",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "CZ"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Single qualitative case; designation does not establish production or supply diversification.",
+          "text": "Czech manganese policy incorporates EU security priorities without generating sustained domestic political mobilization.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1177/10704965261520907",
+      "source_hash": "f8b9ba6d",
+      "identity_hash": "fff2dc6e4c7f489c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1177/10704965261520907 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7255266940.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7255266940.pdf",
+            "title": "Economic Growth and Pollution in The European Union: Testing Renewable Energy Consumption and Foreign Direct Investment as Mediating Channels",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "The substantive object is growth and pollution, not strategic investment exposure, energy supply dependence or an economic-security policy instrument."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Mihaela Simionescu, Emanuela-Adina Nicula"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU economic growth and emissions mediation",
+      "reader_what": "Across the EU, income is positively associated with CO2 emissions, with foreign investment partially mediating that relationship.",
+      "reader_why": "",
+      "reader_more": "The authors compare EU-27 panel results with Germany and Sweden. Renewable consumption has different estimated indirect effects across country models.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Across the EU, income is positively associated with CO2 emissions, with foreign investment partially mediating that relationship.",
+        "method_or_basis": "System GMM panel estimates for 1990–2024 and annual and mixed-frequency country models.",
+        "qualification": "Long-term associations, not causal evaluation of the Green Deal.",
+        "radar_relevance": "The substantive object is growth and pollution, not strategic investment exposure, energy supply dependence or an economic-security policy instrument.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/09662839.2026.2780651",
+      "source_hash": "e5fe5a5c",
+      "identity_hash": "6b17473fbe02cbe5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1080/09662839.2026.2780651 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7255267552.pdf; publication header and substantive text match the assigned work."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Exact DOI search returned publisher full article at https://www.tandfonline.com/doi/full/10.1080/09662839.2026.2780651; title, author, date and methods matched."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7255267552.pdf",
+            "title": "The dynamic sequence of wedging, binding and state’s response: Sino-American competition on 5G in Germany and Sweden (2016–2024)",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Directly examines geopolitical leverage over European critical telecommunications infrastructure."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Great-power competition over German and Swedish 5G choices",
+      "reader_what": "The study finds that Chinese and US influence strategies adapt to rival actions and European target-state responses.",
+      "reader_why": "Domestic vendor choices are shaped by both commercial relationships and great-power strategic pressure.",
+      "reader_more": "The analysis compares Germany and Sweden over 2016–2024. China used market entry, lobbying and economic pressure, while the United States sought to maintain transatlantic alignment.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The study finds that Chinese and US influence strategies adapt to rival actions and European target-state responses.",
+        "method_or_basis": "Comparative process tracing, official and corporate documents and ten interviews.",
+        "qualification": "Two purposively selected national cases; qualitative findings are not a population-wide effect estimate.",
+        "radar_relevance": "Directly examines geopolitical leverage over European critical telecommunications infrastructure.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "infrastructure.high_risk_vendor",
+          "secondary_objects": [],
+          "actor": {
+            "name": "China and United States",
+            "class": "other"
+          },
+          "mechanism": "shapes",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-29",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "DE",
+              "SE"
+            ]
+          },
+          "kind": "diagnosis",
+          "qualification": "Two purposively selected national cases; qualitative findings are not a population-wide effect estimate.",
+          "text": "The study finds that Chinese and US influence strategies adapt to rival actions and European target-state responses.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.apenergy.2026.129653",
+      "source_hash": "52e74de3",
+      "identity_hash": "02c2ea4ae3e9ed28",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1016/j.apenergy.2026.129653 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7167894454.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7167894454.pdf",
+            "title": "Building the EU-MENA hydrogen bridge: How do alternative demand scenarios shape infrastructure investments and trade?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct European cross-border energy import dependence, infrastructure and supply diversification."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU hydrogen trade could depend on concentrated MENA corridors",
+      "reader_what": "Modelled MENA supplies reach up to 35% of EU hydrogen demand, concentrated along a few cost-efficient corridors.",
+      "reader_why": "Concentrated least-cost routes raise a resilience trade-off that diversification could address.",
+      "reader_more": "The model compares three future demand trajectories across 48 countries through 2050. Reusing existing gas pipelines reduces estimated pipeline investment substantially. The authors identify a trade-off between least-cost infrastructure and supply security.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Modelled MENA supplies reach up to 35% of EU hydrogen demand, concentrated along a few cost-efficient corridors.",
+        "method_or_basis": "Multi-period mixed-integer linear optimization of generation, electrolysis, transport and trade.",
+        "qualification": "Model scenarios, not realized future trade; results depend on demand, cost and financing assumptions.",
+        "radar_relevance": "Direct European cross-border energy import dependence, infrastructure and supply diversification.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Baumgarten, Erdmann and Möst",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-29",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Model scenarios, not realized future trade; results depend on demand, cost and financing assumptions.",
+          "text": "Modelled MENA supplies reach up to 35% of EU hydrogen demand, concentrated along a few cost-efficient corridors.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/14786451.2026.2713927",
+      "source_hash": "e72c895a",
+      "identity_hash": "51b5f6d2c28107b3",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1080/14786451.2026.2713927 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7255049443.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7255049443.pdf",
+            "title": "The role of local heating and cooling plans as pathways to buildings decarbonisation in Greece",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Local building decarbonisation and municipal planning without a central strategic or cross-border economic-security mechanism."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Local heating and cooling planning in Greece",
+      "reader_what": "Two Greek municipalities would need faster emissions reductions to achieve their decarbonisation targets on schedule.",
+      "reader_why": "",
+      "reader_more": "The comparison identifies older building stock, local energy poverty, and limited energy performance certification. Its indicative trajectories describe municipal implementation gaps rather than verified future emissions.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Two Greek municipalities would need faster emissions reductions to achieve their decarbonisation targets on schedule.",
+        "method_or_basis": "Municipal plans, census and climate records, local energy-poverty surveys, and an indicative scenario comparison.",
+        "qualification": "Two local cases and simplified target trajectories; no causal impact estimate.",
+        "radar_relevance": "Local building decarbonisation and municipal planning without a central strategic or cross-border economic-security mechanism.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.sftr.2026.102405",
+      "source_hash": "b9ae317b",
+      "identity_hash": "253dde1dcac4a812",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1016/j.sftr.2026.102405 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7255202171.pdf; publication header and substantive text match the assigned work."
+          },
+          {
+            "step": "doi",
+            "outcome": "success",
+            "note": "Exact DOI search returned matching Sustainable Futures article title, authors and date on Scilit."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7255202171.pdf",
+            "title": "Renewable energy consumption and inflation across regulatory quality regimes: panel threshold evidence from the European Union",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Energy import exposure and external energy-price transmission are an explicit motivation, but the main empirical result concerns aggregate inflation and is weak; human review warranted."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Renewable consumption and inflation depend on regulatory context",
+      "reader_what": "Higher renewable shares correlate with lower inflation only in the high-regulatory-quality regime of the baseline EU sample.",
+      "reader_why": "",
+      "reader_more": "The paper compares 23 member states across 2011–2021. The threshold is not statistically established by bootstrap testing, and the negative association loses significance in a larger country sample.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Higher renewable shares correlate with lower inflation only in the high-regulatory-quality regime of the baseline EU sample.",
+        "method_or_basis": "Panel threshold estimator with country and year fixed effects; lagged regulatory quality, energy imports and other controls.",
+        "qualification": "Noncausal conditional association; threshold test insignificant, expanded sample result insignificant, and 2022 energy shock excluded.",
+        "radar_relevance": "Energy import exposure and external energy-price transmission are an explicit motivation, but the main empirical result concerns aggregate inflation and is weak; human review warranted.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.energy_transition",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Özaydın and coauthors",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Noncausal conditional association; threshold test insignificant, expanded sample result insignificant, and 2022 energy shock excluded.",
+          "text": "Higher renewable shares correlate with lower inflation only in the high-regulatory-quality regime of the baseline EU sample.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.enpol.2026.115779",
+      "source_hash": "c086c9fc",
+      "identity_hash": "d1cf602d67a00510",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1016/j.enpol.2026.115779 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7255192376.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7255192376.pdf",
+            "title": "Energy policy complexity, renewables and geopolitical risk: Dose-response evidence from EU imports of secondary materials",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Central European raw-material import exposure and policy coordination for energy transition."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU secondary metal import exposure varies with energy policy and renewables",
+      "reader_what": "Energy policy complexity correlates with higher recyclable metal imports in EU countries with high renewable deployment.",
+      "reader_why": "Renewable deployment and materials policy need coordination because the import relationship varies with energy-system composition.",
+      "reader_more": "The study examines recyclable copper, aluminium and nickel imports across 25 EU states from 2005 to 2024. Higher pre-2008 reliance also correlates with greater import reductions when geopolitical risk increases.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Energy policy complexity correlates with higher recyclable metal imports in EU countries with high renewable deployment.",
+        "method_or_basis": "Panel fixed effects, dose-response and threshold estimators, splines and robustness tests.",
+        "qualification": "Associations, not causal estimates; does not show actual supplier diversification.",
+        "radar_relevance": "Central European raw-material import exposure and policy coordination for energy transition.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.supply_resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Islam, Mariev and Blueschke",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Associations, not causal estimates; does not show actual supplier diversification.",
+          "text": "Energy policy complexity correlates with higher recyclable metal imports in EU countries with high renewable deployment.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1163/18719732-bja10189",
+      "source_hash": "ac7bf6d0",
+      "identity_hash": "df6c2f9a99dee80b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1163/18719732-bja10189 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7254301331.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7254301331.pdf",
+            "title": "Trade Agreements, Environmental Rights and the International Community",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "The primary subject is environmental rights and treaty enforcement in Viet Nam rather than European strategic trade exposure or security."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "Trade Agreements, Environmental Rights and the International Community: Reframing Environmental Clauses in Three Agreements Associated with Viet Nam"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Environmental clauses in Viet Nam trade agreements",
+      "reader_what": "The EU–Viet Nam agreement relies principally on cooperative review for environmental commitments, unlike other treaty designs.",
+      "reader_why": "",
+      "reader_more": "The author compares environmental clauses in three trade agreements associated with Viet Nam. The analysis considers protection, non-regression, participation and accountability.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The EU–Viet Nam agreement relies principally on cooperative review for environmental commitments, unlike other treaty designs.",
+        "method_or_basis": "Comparative legal doctrinal analysis of EVFTA, CPTPP and VIFTA.",
+        "qualification": "Analysis of legal architecture, not observed compliance or economic effects.",
+        "radar_relevance": "The primary subject is environmental rights and treaty enforcement in Viet Nam rather than European strategic trade exposure or security.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.2478/ssidt-2026-0012",
+      "source_hash": "62be1aff",
+      "identity_hash": "e9a8a536ac82e0fc",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.2478/ssidt-2026-0012 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://reference-global.com/article/10.2478/ssidt-2026-0012; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://reference-global.com/article/10.2478/ssidt-2026-0012",
+            "title": "Export Potential of EU Wheat: A Scenario-Based Analysis of Price Volatility, Sustainability and Market Dependence",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Cross-border European agricultural export resilience is relevant, but the analysis is largely price association with limited evidence on strategic market dependence."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU wheat export revenue is sensitive to global prices",
+      "reader_what": "EU wheat export values correlate strongly with international wheat prices; scenarios illustrate revenue sensitivity to price assumptions.",
+      "reader_why": "",
+      "reader_more": "The regression uses annual 2014–2023 trade data and the qualitative component uses one interview. The authors suggest assessing additional destinations and logistics digitalisation, but do not establish their benefits.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "EU wheat export values correlate strongly with international wheat prices; scenarios illustrate revenue sensitivity to price assumptions.",
+        "method_or_basis": "Pearson correlation, linear regression, conditional scenarios and interview with a Baltic grain trader.",
+        "qualification": "Short annual time series; regression cannot isolate quantities, and proposed diversification benefits are not estimated.",
+        "radar_relevance": "Cross-border European agricultural export resilience is relevant, but the analysis is largely price association with limited evidence on strategic market dependence.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Yakısık and Auzina-Emsina",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12-23",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Short annual time series; regression cannot isolate quantities, and proposed diversification benefits are not estimated.",
+          "text": "EU wheat export values correlate strongly with international wheat prices; scenarios illustrate revenue sensitivity to price assumptions.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://wiiw.ac.at/viewing-the-reconstruction-of-ukraine-as-a-strategic-opportunity-for-europe-dlp-7707.pdf",
+      "source_hash": "e7385df6",
+      "identity_hash": "18ee42eb8cb0ae27",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original wiiw PDF at https://wiiw.ac.at/viewing-the-reconstruction-of-ukraine-as-a-strategic-opportunity-for-europe-dlp-7707.pdf; title, issue 112, author, September 2026 and substantive financing analysis matched."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://wiiw.ac.at/viewing-the-reconstruction-of-ukraine-as-a-strategic-opportunity-for-europe-dlp-7707.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://wiiw.ac.at/viewing-the-reconstruction-of-ukraine-as-a-strategic-opportunity-for-europe-dlp-7707.pdf",
+            "title": "Viewing the reconstruction of Ukraine as a strategic opportunity for Europe",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original 28-page official PDF opened; read abstract, financing-needs discussion, and document structure alongside package excerpts."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct EU economic security, cross-border investment and integration with Ukraine."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Ukraine reconstruction as European strategic investment",
+      "reader_what": "The report argues that reconstruction requires sustained external grants, investment risk mitigation, institutional reform and closer EU integration.",
+      "reader_why": "Ukraine’s reconstruction needs exceed its domestic fiscal capacity, motivating external financing and risk-sharing.",
+      "reader_more": "The report assesses reconstruction financing relative to Ukrainian domestic resources and examines South Korea and Croatia as comparison cases. It evaluates blended finance and public-private partnerships to attract private capital.",
+      "deep_analysis": {
+        "work_kind": "policy analysis",
+        "research_question": "",
+        "main_finding": "The report argues that reconstruction requires sustained external grants, investment risk mitigation, institutional reform and closer EU integration.",
+        "method_or_basis": "Reconstruction needs and financing assessment, comparison with post-conflict recovery cases, and policy instrument analysis.",
+        "qualification": "Policy recommendations and prospective benefits, not demonstrated reconstruction outcomes.",
+        "radar_relevance": "Direct EU economic security, cross-border investment and integration with Ukraine.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "finance.strategic_investment",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Olga Pindyuk / wiiw",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-09",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Policy recommendations and prospective benefits, not demonstrated reconstruction outcomes.",
+          "text": "The report argues that reconstruction requires sustained external grants, investment risk mitigation, institutional reform and closer EU integration.",
+          "confidence": "medium",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1093/jeg/lbag094",
+      "source_hash": "15fd7cea",
+      "identity_hash": "a95d1ab5613b3e15",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "DOI https://doi.org/10.1093/jeg/lbag094 inaccessible via web open."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "success",
+            "note": "Searched exact title with five authors; located matching CESifo working paper 12271 and author manuscript."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Opened Oxford Academic journal page and author-hosted October 2026 manuscript, checked title, author list and substantive network method."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "author_manuscript",
+            "url": "https://fabrizioleone.github.io/files/How_Global_Are_Local_Value_Chains.pdf",
+            "title": "How Global Are Local Value Chains?",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_identity",
+            "url": "https://academic.oup.com/joeg/advance-article/doi/10.1093/jeg/lbag094/9303027",
+            "title": "How global are local value chains?",
+            "evidence_used": false
+          },
+          {
+            "kind": "working_paper_issuer",
+            "url": "https://www.ifo.de/en/cesifo/publications/2026/working-paper/how-global-are-local-value-chains",
+            "title": "How Global Are Local Value Chains?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Journal and canonical CESifo working paper have identical title, all five authors, findings and network focus; author manuscript provides substantive evidence."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "DUPLICATE_WORK",
+        "reason": "Substantive European import-risk study, but the same research is already represented by the supplied canonical CESifo working-paper key."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "duplicate",
+        "duplicate_of": "link:https://doi.org/10.65864/pnqk9r15q1",
+        "reason": "Same normalized title, five authors and study findings; published version of the supplied canonical working paper."
+      },
+      "reader_title": "Italian value chains transmit foreign input-cost exposure",
+      "reader_what": "Indirect import exposure through domestic supplier networks exceeds direct exposure in most Italian local labour markets.",
+      "reader_why": "",
+      "reader_more": "The study uses transaction data for approximately 1.8 million firms. Wholesalers and large importers play an important role in spreading exposure. The assigned journal article duplicates the canonical working-paper study.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Indirect import exposure through domestic supplier networks exceeds direct exposure in most Italian local labour markets.",
+        "method_or_basis": "Firm-to-firm invoices and import declarations for 2022; network cost-exposure indicators and counterfactual accounting exercises.",
+        "qualification": "Ex ante exposure, not realized output or employment losses; journal and working-paper versions share the same underlying research.",
+        "radar_relevance": "Substantive European import-risk study, but the same research is already represented by the supplied canonical CESifo working-paper key.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1080/13523260.2026.2779746",
+      "source_hash": "9caa6f98",
+      "identity_hash": "613e2dc61fa35264",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1080/13523260.2026.2779746 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7255210618.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7255210618.pdf",
+            "title": "Beyond institutional survival: Formal and substantive resilience under hybrid warfare in Ukraine",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Hybrid security context is European but the central topic is human rights governance, not economic-security dependencies, assets, trade or strategic economic capacity."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Legal institutional resilience under hybrid warfare in Ukraine",
+      "reader_what": "Ukraine maintained formal judicial continuity, while effective and accessible human rights protection remained uneven.",
+      "reader_why": "",
+      "reader_more": "The analysis examines Ukrainian judicial and legislative institutions from 2014–2022. It distinguishes organizational continuity from actual delivery of rights protection.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Ukraine maintained formal judicial continuity, while effective and accessible human rights protection remained uneven.",
+        "method_or_basis": "Court decisions, legislation, civil-society monitoring and European Court of Human Rights judgments.",
+        "qualification": "Qualitative legal institutional case; not a study of economic security instruments or economic outcomes.",
+        "radar_relevance": "Hybrid security context is European but the central topic is human rights governance, not economic-security dependencies, assets, trade or strategic economic capacity.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://wiiw.ac.at/geo-economics-and-sovereign-risk-in-europe-the-fiscal-challenges-of-a-more-expensive-world-dlp-7822.pdf",
+      "source_hash": "0df6f082",
+      "identity_hash": "95b1707c1574e9ed",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://wiiw.ac.at/geo-economics-and-sovereign-risk-in-europe-the-fiscal-challenges-of-a-more-expensive-world-dlp-7822.pdf did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://wiiw.ac.at/geo-economics-and-sovereign-risk-in-europe-the-fiscal-challenges-of-a-more-expensive-world-dlp-7822.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://wiiw.ac.at/geo-economics-and-sovereign-risk-in-europe-the-fiscal-challenges-of-a-more-expensive-world-dlp-7822.pdf",
+            "title": "Geo-economics and sovereign risk in Europe: The fiscal challenges of a more expensive world",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct fiscal consequences of European defence, energy security, infrastructure and technology spending."
+      },
+      "metadata_correction": {
+        "fields": {
+          "type": "policy report"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European security spending creates uneven sovereign risks",
+      "reader_what": "Higher security-related public expenditure creates different fiscal vulnerabilities across European countries.",
+      "reader_why": "Fiscal constraints can limit security investment and make fragmented procurement and import leakage more consequential.",
+      "reader_more": "Romania illustrates the interaction of weak growth, external imbalances and financing risks. Poland faces fiscal pressure but has a stronger external position. The author advocates coordinated European spending and credible national fiscal plans.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Higher security-related public expenditure creates different fiscal vulnerabilities across European countries.",
+        "method_or_basis": "Debt sustainability simulations and sovereign-risk framework covering fiscal adjustment, external capacity, market pricing and financing vulnerability.",
+        "qualification": "Scenario-based risk framework; no generalized sovereign debt crisis is established.",
+        "radar_relevance": "Direct fiscal consequences of European defence, energy security, infrastructure and technology spending.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.financial_resilience",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Richard Grieveson / wiiw",
+            "class": "ngo_thinktank"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12",
+          "scope": {
+            "level": "europe",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Scenario-based risk framework; no generalized sovereign debt crisis is established.",
+          "text": "Higher security-related public expenditure creates different fiscal vulnerabilities across European countries.",
+          "confidence": "medium",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.jup.2026.102406",
+      "source_hash": "fea15d6a",
+      "identity_hash": "3e5304de81b4c1a0",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1016/j.jup.2026.102406 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7255279628.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7255279628.pdf",
+            "title": "A discrete choice experiment on consumer preferences for energy sharing",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Consumer energy tariff preferences do not establish strategic energy supply, external exposure or economic-security policy effects."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "German consumers show interest in energy sharing",
+      "reader_what": "German survey participants chose energy sharing in about 60% of choices when tariffs matched existing prices.",
+      "reader_why": "",
+      "reader_more": "The experiment finds that willingness to switch falls sharply with price premiums. Some participants value municipal organization, membership and additional ecological goals.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "German survey participants chose energy sharing in about 60% of choices when tariffs matched existing prices.",
+        "method_or_basis": "Discrete choice experiment involving 2,199 German respondents.",
+        "qualification": "Stated choices, not actual switching or renewable capacity effects.",
+        "radar_relevance": "Consumer energy tariff preferences do not establish strategic energy supply, external exposure or economic-security policy effects.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://wiiw.ac.at/competition-over-regional-and-global-standards-regulatory-alignment-and-trade-integration-dlp-7791.pdf",
+      "source_hash": "033441c0",
+      "identity_hash": "bc22134f280611ac",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Official 74-page wiiw working paper 287 opened; abstract, methods and reported estimates inspected."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://wiiw.ac.at/competition-over-regional-and-global-standards-regulatory-alignment-and-trade-integration-dlp-7791.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://wiiw.ac.at/competition-over-regional-and-global-standards-regulatory-alignment-and-trade-integration-dlp-7791.pdf",
+            "title": "Competition over regional and global standards: Regulatory alignment and trade integration",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official PDF opened and matching substantive primary text read."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Substantive EU-specific market-access analysis of regulatory alignment and cross-border trade integration."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Regulatory mismatch is associated with lower bilateral trade",
+      "reader_what": "Greater regulatory distance correlates with reduced bilateral trade, with more negative EU-specific coefficients than US reference estimates.",
+      "reader_why": "Differences in regulatory objectives can impede access to foreign markets even after tariff reductions.",
+      "reader_more": "The researchers compare the objectives of technical and sanitary trade measures across countries. A 0.10 increase in distance is associated with 1.9% lower technical-barrier trade and 1.6% lower sanitary-measure trade in the baseline.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Greater regulatory distance correlates with reduced bilateral trade, with more negative EU-specific coefficients than US reference estimates.",
+        "method_or_basis": "Structural gravity PPML models on WTO notifications, trade flows and agreements, 1996–2021.",
+        "qualification": "Associations vary across regions, products and samples; the index captures policy-objective mismatch rather than stringency.",
+        "radar_relevance": "Substantive EU-specific market-access analysis of regulatory alignment and cross-border trade integration.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "trade.market_access",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Ghodsi and Sabouniha",
+            "class": "university_group"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2026-12",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Associations vary across regions, products and samples; the index captures policy-objective mismatch rather than stringency.",
+          "text": "Greater regulatory distance correlates with reduced bilateral trade, with more negative EU-specific coefficients than US reference estimates.",
+          "confidence": "medium",
+          "status_date_precision": "month"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.jalmes.2026.100309",
+      "source_hash": "a3ab2be5",
+      "identity_hash": "a5f547de7ab8af9e",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "DOI redirected to ScienceDirect full article; author, title, DOI and abstract matched."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W7254869392.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W7254869392.pdf",
+            "title": "Critical metals for advanced nuclear reactors: Radiation tolerance, functional applications and circular-economy pathways for rhenium, gold and rare-earth elements",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_full_text",
+            "url": "https://www.sciencedirect.com/science/article/pii/S2949917826000787",
+            "title": "Critical metals for advanced nuclear reactors: Radiation tolerance, functional applications and circular-economy pathways for rhenium, gold and rare-earth elements",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher article and package journal pre-proof inspected; published issue March 2027, accepted December 2026."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Global materials engineering is central; European exposure is a contextual example rather than a substantive European economic-security research object."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Strategic metals face material constraints in advanced nuclear systems",
+      "reader_what": "Rhenium and rare-earth applications face concentrated supply, while radiation and activation complicate material reuse.",
+      "reader_why": "",
+      "reader_more": "The review surveys radiation performance and technical applications of rhenium, gold and rare earths. It discusses scarcity and recycling constraints; Europe appears as a supply concentration example.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Rhenium and rare-earth applications face concentrated supply, while radiation and activation complicate material reuse.",
+        "method_or_basis": "Technical literature review of radiation behaviour, component function and circular economy pathways.",
+        "qualification": "Technical review with uneven irradiation evidence; not an EU-focused supply chain analysis.",
+        "radar_relevance": "Global materials engineering is central; European exposure is a contextual example rather than a substantive European economic-security research object.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://doi.org/10.1016/j.jval.2026.09.1477",
+      "source_hash": "15cb2ead",
+      "identity_hash": "5a36de585356ef39",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1016/j.jval.2026.09.1477 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Exact title and HPR133 author search returned official ISPOR conference database with complete structured objectives, methods, results and conclusions; matching author names, code and Value in Health 29(12S). Direct open was inaccessible, but retrieved official page text was substantive."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_conference_summary",
+            "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-3-4/access-to-ema-approved-medicines-and-oncology-drugs-in-central-and-eastern-europe-an-updated-comparative-analysis-of-hta-and-reimbursement-frameworks",
+            "title": "HPR133 ACCESS TO EMA-APPROVED MEDICINES AND ONCOLOGY DRUGS IN CENTRAL AND EASTERN EUROPE: AN UPDATED COMPARATIVE ANALYSIS OF HTA AND REIMBURSEMENT FRAMEWORKS",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official conference database record, not full journal article or poster PDF. Structured conference summary is substantive for the limited conclusion."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "The actual work concerns reimbursement and health technology assessment rather than strategic medicine supply or production dependency."
+      },
+      "metadata_correction": {
+        "fields": {
+          "type": "conference abstract"
+        },
+        "unset": [],
+        "reason": "Official ISPOR conference database identifies HPR133 as a poster presentation abstract in Value in Health 29(12S)."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Medicine reimbursement access varies across Central and Eastern Europe",
+      "reader_what": "Access to EMA-approved medicines ranged from 22% in Romania to 62% in Slovenia in this comparative assessment.",
+      "reader_why": "",
+      "reader_more": "The poster compares seven countries and relates access to health technology assessment and reimbursement practices. Oncology access also varies substantially across national systems.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "Access to EMA-approved medicines ranged from 22% in Romania to 62% in Slovenia in this comparative assessment.",
+        "method_or_basis": "Conference poster research summary; comparative access estimates and prior mixed-methods assessment framework.",
+        "qualification": "Poster-level evidence; reimbursement access is distinct from physical medicine availability and supply security.",
+        "radar_relevance": "The actual work concerns reimbursement and health technology assessment rather than strategic medicine supply or production dependency.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEtsREg4d0E0MlBGZS1fN0JuWEZ6cmJ5bUVMWTJMejB1ZDRDTWdsSkdyNHpZSDhWUElqWUpqYm95QzNFTkYzQ3loWlllRXRMWmNJUlRMTERFU2RfR0VQd1ppZ04wMEdOUVhHbjZIdXlZWm5kZjcyRjdoNVd6ZjFKV2EzQ2JscXVkVFlnOGdKVUNtclpQdWdjaFVOVVpZeW10NHk0SnU3MHdrV2V1cXhHUmx2dUI?oc=5",
+      "source_hash": "0e2aee6a",
+      "identity_hash": "314b3825825d9564",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEtsREg4d0E0MlBGZS1fN0JuWEZ6cmJ5bUVMWTJMejB1ZDRDTWdsSkdyNHpZSDhWUElqWUpqYm95QzNFTkYzQ3loWlllRXRMWmNJUlRMTERFU2RfR0VQd1ppZ04wMEdOUVhHbjZIdXlZWm5kZjcyRjdoNVd6ZjFKV2EzQ2JscXVkVFlnOGdKVUNtclpQdWdjaFVOVVpZeW10NHk0SnU3MHdrV2V1cXhHUmx2dUI?oc=5 did not expose the document."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline search found Bloomberg-authored Energy Connects syndication; opened full report and verified date, byline and proposals."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "syndicated_original_news_article",
+            "url": "https://www.energyconnects.com/news/renewables/2026/december/millions-of-old-cellphones-may-help-fix-eu-s-rare-earth-frailty/",
+            "title": "Commission proposes recycling measures to reduce critical-material dependence",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_announcement",
+            "url": "https://commission.europa.eu/news-and-media/news/stronger-circular-economy-more-resource-independent-europe-2026-12-15_en?prefLang=de",
+            "title": "A stronger circular economy for a more resource-independent Europe",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Matched original syndicated Bloomberg article and official Commission announcement."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Current substantive EU critical-material supply and waste trade policy development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Commission proposes recycling measures to reduce critical-material dependence",
+      "reader_what": "The Commission proposed more electronic waste recycling and potential restrictions on exports of critical-material waste during shortages.",
+      "reader_why": "Keeping more recyclable critical materials within Europe could increase secondary supply and reduce external exposure.",
+      "reader_more": "The proposals target secondary materials from products including mobile phones. The Commission describes circularity as a way to increase EU resilience; the proposals have not yet been adopted or demonstrated to reduce imports.",
+      "deep_analysis": {
+        "work_kind": "news report on legislative proposal",
+        "research_question": "",
+        "main_finding": "The Commission proposed more electronic waste recycling and potential restrictions on exports of critical-material waste during shortages.",
+        "method_or_basis": "Bloomberg syndicated report and matching European Commission announcement of the Circular Economy Act package.",
+        "qualification": "Proposed measures only; future recovery targets and reduced import dependence are not observed outcomes.",
+        "radar_relevance": "Current substantive EU critical-material supply and waste trade policy development.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "materials.critical_raw",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "proposes",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-15",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Proposed measures only; future recovery targets and reduced import dependence are not observed outcomes.",
+          "text": "The Commission proposed more electronic waste recycling and potential restrictions on exports of critical-material waste during shortages.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://borderlex.net/2026/12/15/wto-overhaul-talks-stall-as-india-blocks-investment-deal/",
+      "source_hash": "fc032561",
+      "identity_hash": "02f3714c14660060",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://borderlex.net/2026/12/15/wto-overhaul-talks-stall-as-india-blocks-investment-deal/ did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Borderlex direct URL not accessible; substantive cached article inspected; official WTO year-end General Council report and EU investment facilitation memo corroborate event and EU relevance."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "matching_news_or_official_text",
+            "url": "https://borderlex.net/2026/12/15/wto-overhaul-talks-stall-as-india-blocks-investment-deal/",
+            "title": "WTO overhaul talks stall as India blocks investment deal - Borderlex - European trade policy",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_wto_report",
+            "url": "https://www.wto.org/english/news_e/news26_e/gc_11dec26_586_e.htm",
+            "title": "Members address WTO reform, ongoing negotiations at year-end General Council",
+            "evidence_used": true
+          },
+          {
+            "kind": "commission_memo",
+            "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/eu-and-wto/memo-wto-investment-facilitation-development-agreement_en?prefLang=pl",
+            "title": "MEMO: The WTO Investment Facilitation for Development Agreement",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Borderlex direct URL not accessible; substantive cached article inspected; official WTO year-end General Council report and EU investment facilitation memo corroborate event and EU relevance."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Current WTO investment rulemaking impasse affects a trade initiative supported by the EU."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "India again blocks WTO investment facilitation agreement",
+      "reader_what": "India blocked incorporation of the Investment Facilitation for Development Agreement into WTO law for the thirteenth time.",
+      "reader_why": "The consensus requirement prevents supporters from incorporating the investment rules into the multilateral framework.",
+      "reader_more": "The December General Council also made limited progress on broader reform. The EU supports the investment facilitation initiative, which requires consensus for inclusion in the WTO legal framework.",
+      "deep_analysis": {
+        "work_kind": "news report or official briefing",
+        "research_question": "",
+        "main_finding": "India blocked incorporation of the Investment Facilitation for Development Agreement into WTO law for the thirteenth time.",
+        "method_or_basis": "Package-supplied Borderlex article body, cross-checked against WTO General Council account and Commission policy memo.",
+        "qualification": "Failed incorporation, not abandonment of the agreement or demonstrated trade fragmentation effects.",
+        "radar_relevance": "Current WTO investment rulemaking impasse affects a trade initiative supported by the EU.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "trade.wto_compatibility",
+          "secondary_objects": [],
+          "actor": {
+            "name": "India",
+            "class": "third_country"
+          },
+          "mechanism": "blocks",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2026-12-15",
+          "scope": {
+            "level": "external",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Failed incorporation, not abandonment of the agreement or demonstrated trade fragmentation effects.",
+          "text": "India blocked incorporation of the Investment Facilitation for Development Agreement into WTO law for the thirteenth time.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1VVenpURzJTUjctUmZtT1EtNFlBWTBwb2lhMk5aZGhFR2NNbHdCYV9RdjJ0d1JCX1k2TURVQXVaMG9nWVExVFdRWmhWaWItZG1JQnd5b284ZTRRNHlsMXI1aFZOc3VWd2U5T1dGeHdOSlY4WmVscGx0VHZBZ0h4Z0UyMUdMb2VPajMwVXFoVmhSU29LMG1seVdGNVJBWHNiWTYxcjFVUnBJSFI5eFE0VzVR?oc=5",
+      "source_hash": "412e2fea",
+      "identity_hash": "d9a9b9b7e90897cc",
+      "verification": {
+        "identity_verified": false,
+        "evidence_depth": "unverified_after_recovery",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Opened supplied Google News RSS redirect https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1VVenpURzJTUjctUmZtT1EtNFlBWTBwb2lhMk5aZGhFR2NNbHdCYV9RdjJ0d1JCX1k2TURVQXVaMG9nWVExVFdRWmhWaWItZG1JQnd5b284ZTRRNHlsMXI1aFZOc3VWd2U5T1dGeHdOSlY4WmVscGx0VHZBZ0h4Z0UyMUdMb2VPajMwVXFoVmhSU29LMG1seVdGNVJBWHNiWTYxcjFVUnBJSFI5eFE0VzVR?oc=5; not accessible."
+          },
+          {
+            "step": "doi",
+            "outcome": "not_applicable",
+            "note": "Table.Media news item has no DOI or scholarly identifier."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "failed",
+            "note": "Searched exact English headline German 5G core networks are free of Chinese technology with Table 2026; no matching article recovered."
+          },
+          {
+            "step": "title_author_year",
+            "outcome": "failed",
+            "note": "Searched headline fragments and Table.Briefings, December 14 2026; no matching item; author not provided."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "failed",
+            "note": "Site-restricted Table.Media searches for Kernnetze/Huawei and 5G/ZTE over 10–20 December 2026, Table briefing archive search, plus exact headline with Table Media archive, did not locate article."
+          },
+          {
+            "step": "broader_identity_search",
+            "outcome": "failed",
+            "note": "English and German title variants (Kritische Infrastruktur, 5G-Kernnetze, chinesischer Technik/Technologie, frei), date-specific search, Google News encoded ID fragment, BMI site query, Telekom and Vodafone operator newsroom queries and Bundestag search recovered only earlier planned deadline, not the claimed completion or matching article."
+          }
+        ],
+        "recovered_sources": [],
+        "verification_note": "Stored-only headline; no cached source body. Multiple title, multilingual, publisher/newsletter archive, identifier, regulator and operator searches recovered only related 2024–2026 obligations, not this article. No DOI, preprint, journal issue or scholarly repository applies to news. Bundestag https://www.bundestag.de/presse/hib/kurzmeldungen-1161490 establishes deadline only, not completion; may not substitute for assigned item."
+      },
+      "admission": {
+        "decision": "drop_unverifiable",
+        "target_strand": "C",
+        "reason_code": "SOURCE_IDENTITY_UNVERIFIABLE",
+        "reason": "Claimed Table.Briefings article could not be substantiated and completion was not confirmed after retrieval ladder."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "",
+      "reader_what": "",
+      "reader_why": "",
+      "reader_more": "",
+      "deep_analysis": {
+        "work_kind": "",
+        "research_question": "",
+        "main_finding": "",
+        "method_or_basis": "",
+        "qualification": "",
+        "radar_relevance": "",
+        "why_supported": false,
+        "confidence": "low"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMijwFBVV95cUxOYS1SQ0R5al85TXc1Mlh6RDVkRTRobVAwZ0d5c0FYTTV5QUthUHVnZEhTc2xzUkVCRENseGxiODJ4R09SbEVpU2hwcGg3N2tOeGY1UXdDeXAxd09LZ2lqTi1KRlgzVDhvMGJvVGNXMWVIZG91VmZsSU5DSXBSNTE4ajVJeXVMOGlpZGdoQ2F1cw?oc=5",
+      "source_hash": "41812a27",
+      "identity_hash": "348035974e1ee24c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://news.google.com/rss/articles/CBMijwFBVV95cUxOYS1SQ0R5al85TXc1Mlh6RDVkRTRobVAwZ0d5c0FYTTV5QUthUHVnZEhTc2xzUkVCRENseGxiODJ4R09SbEVpU2hwcGg3N2tOeGY1UXdDeXAxd09LZ2lqTi1KRlgzVDhvMGJvVGNXMWVIZG91VmZsSU5DSXBSNTE4ajVJeXVMOGlpZGdoQ2F1cw?oc=5 did not expose the document."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact headline located matching POLITICO RSS copy with date and original URL; opened and read full report. Original publisher page unavailable."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "matching_news_or_official_text",
+            "url": "https://situation.mto.sh/read/67961115",
+            "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_statement",
+            "url": "https://www.government.nl/documents/2026/12/21/statement-by-the-netherlands-on-the-passage-of-the-match-act",
+            "title": "Statement by the Netherlands on the passage of the MATCH Act",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact headline located matching POLITICO RSS copy with date and original URL; opened and read full report. Original publisher page unavailable."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Direct exposure of European chip equipment exports to US extraterritorial policy pressure."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Dutch prime minister opposes proposed US chip export-control legislation",
+      "reader_what": "Dutch Prime Minister Rob Jetten announced plans to seek US presidential help stopping the MATCH Act.",
+      "reader_why": "The proposed US rules would limit allied discretion over controls on semiconductor manufacturing equipment.",
+      "reader_more": "The bill would pressure allies to align semiconductor manufacturing equipment export controls. Dutch officials opposed the proposal on sovereignty and industry grounds. A later Dutch government statement confirms that lobbying did not prevent congressional passage.",
+      "deep_analysis": {
+        "work_kind": "news report or official briefing",
+        "research_question": "",
+        "main_finding": "Dutch Prime Minister Rob Jetten announced plans to seek US presidential help stopping the MATCH Act.",
+        "method_or_basis": "Matched POLITICO RSS article body, original article URL and later Dutch government statement.",
+        "qualification": "The report describes lobbying intentions at publication, not successful blockage; Congress later passed the act.",
+        "radar_relevance": "Direct exposure of European chip equipment exports to US extraterritorial policy pressure.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "export_control.third_country_regime",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Netherlands",
+            "class": "member_state"
+          },
+          "mechanism": "opposes",
+          "direction": "becomes_contested",
+          "status": "announced",
+          "status_date": "2026-12-14",
+          "scope": {
+            "level": "member_state",
+            "countries": [
+              "NL"
+            ]
+          },
+          "kind": "action",
+          "qualification": "The report describes lobbying intentions at publication, not successful blockage; Congress later passed the act.",
+          "text": "Dutch Prime Minister Rob Jetten announced plans to seek US presidential help stopping the MATCH Act.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRGkzampxdGlPaFQxUUNqcGt0MFM3Y3BYSDJaRlBtUzZDSk05eXNnN2N3Z2l3QURHaWh5NTIwXzNaZXpnQnlRdXplRGROcUNhZUN3MUwyNzZ3LUxPVFZzUnFBbjhfeXF5LUJRYWwwcG9udlJsRlQ4TEhnMTF2YWh4d2dwdkNWVjZlUW4xTUllZDFUN2hJQXVUVjhUZTQtMWJ6ZjNIYndnQVpYNkU2QUl4Nk9GMmgxa3piaDF6OUFReDBYMUR3b0hpWlNIUzJ4LTVlSkFnZVNZaDBHRlRTWmtpbVBsc2wyMjNF?oc=5",
+      "source_hash": "bc594e1c",
+      "identity_hash": "c9de9c423ca7291a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRGkzampxdGlPaFQxUUNqcGt0MFM3Y3BYSDJaRlBtUzZDSk05eXNnN2N3Z2l3QURHaWh5NTIwXzNaZXpnQnlRdXplRGROcUNhZUN3MUwyNzZ3LUxPVFZzUnFBbjhfeXF5LUJRYWwwcG9udlJsRlQ4TEhnMTF2YWh4d2dwdkNWVjZlUW4xTUllZDFUN2hJQXVUVjhUZTQtMWJ6ZjNIYndnQVpYNkU2QUl4Nk9GMmgxa3piaDF6OUFReDBYMUR3b0hpWlNIUzJ4LTVlSkFnZVNZaDBHRlRTWmtpbVBsc2wyMjNF?oc=5 did not expose the document."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title found official EEAS article dated 1 January 2027; opened and read entire article."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "matching_news_or_official_text",
+            "url": "https://www.eeas.europa.eu/delegations/united-kingdom/uks-association-horizon-europe-three-years-our-partnership-science-and-research-has-strengthened_en?s=3225",
+            "title": "UK’s association to Horizon Europe – three years on our partnership in science and research has strengthened",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact title found official EEAS article dated 1 January 2027; opened and read entire article."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "C",
+        "reason_code": "C_NO_NEW_DEVELOPMENT",
+        "reason": "Retrospective programme update rather than a new substantive economic-security policy development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU delegation reviews three years of UK Horizon association",
+      "reader_what": "The EU delegation reports cumulative UK grant participation and reiterates existing research programme access.",
+      "reader_why": "",
+      "reader_more": "The January 2027 anniversary article recounts association since 2024 and expanded calls since 2025. It lists existing programmes and upcoming information events.",
+      "deep_analysis": {
+        "work_kind": "news report or official briefing",
+        "research_question": "",
+        "main_finding": "The EU delegation reports cumulative UK grant participation and reiterates existing research programme access.",
+        "method_or_basis": "Official EEAS anniversary communication providing programme participation statistics and previously announced opportunities.",
+        "qualification": "Cumulative figures are issuer-reported; no newly announced security policy or relevant event identified.",
+        "radar_relevance": "Retrospective programme update rather than a new substantive economic-security policy development.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFU3cWpfLWE5Tm1VeW1TZFI4TjJYMWJmTVgwM3Jsc3YwV2ozSGxmTUtYb3dIZ01GblRuWm9SZklRUGhCVklhdHltVlZzcnRoZm52WnEtQ3hMVWg1cVNMRWRrMElhZmpIVVg4eHAtWXRnUnluc201WmRDb1l0OTh1cDhQaGM2OW1LQU94MHlOSE1BZDgxeU0yQ2w1QUpmRW5wbDdzUF9XbHFIUnpRRUd6MnQwOGtXbF9PS0VwVG1WQVJwU1RLRVp4TTd5Q1k0ckRlY0toWDNn?oc=5",
+      "source_hash": "6b72398d",
+      "identity_hash": "9c54db70516ca69c",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFU3cWpfLWE5Tm1VeW1TZFI4TjJYMWJmTVgwM3Jsc3YwV2ozSGxmTUtYb3dIZ01GblRuWm9SZklRUGhCVklhdHltVlZzcnRoZm52WnEtQ3hMVWg1cVNMRWRrMElhZmpIVVg4eHAtWXRnUnluc201WmRDb1l0OTh1cDhQaGM2OW1LQU94MHlOSE1BZDgxeU0yQ2w1QUpmRW5wbDdzUF9XbHFIUnpRRUd6MnQwOGtXbF9PS0VwVG1WQVJwU1RLRVp4TTd5Q1k0ckRlY0toWDNn?oc=5 did not expose the document."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title found original Le Monde report; opened and read article, confirmed legal milestone against EUR-Lex."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "matching_news_or_official_text",
+            "url": "https://www.lemonde.fr/en/economy/article/2027/01/01/eu-bans-russian-lng-posing-major-challenges-for-both-europe-and-russia_6814513_20.html",
+            "title": "EU bans Russian LNG, posing challenges for both Europe and Russia - Le Monde.fr",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_law",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833-20260724",
+            "title": "Council Regulation (EU) No 833/2014 consolidated, Article 3ra",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact title found original Le Monde report; opened and read article, confirmed legal milestone against EUR-Lex."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Current material European energy-security and sanctions implementation."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Russian LNG import phase-out reaches January 2027 milestone",
+      "reader_what": "The EU prohibition on long-term Russian LNG import contracts took effect on 1 January 2027.",
+      "reader_why": "Replacing Russian LNG changes European supply options while reducing exposure to Russian gas.",
+      "reader_more": "Le Monde discusses alternative cargo sourcing and Russian export redirection difficulties. The final pipeline gas phase-out is separate. The legal text confirms the January transition for qualifying long-term contracts.",
+      "deep_analysis": {
+        "work_kind": "news report or official briefing",
+        "research_question": "",
+        "main_finding": "The EU prohibition on long-term Russian LNG import contracts took effect on 1 January 2027.",
+        "method_or_basis": "Matching Le Monde report cross-checked against EU sanctions regulation, Article 3ra.",
+        "qualification": "Legal phase-out does not establish observed price effects or complete elimination of Russian pipeline gas.",
+        "radar_relevance": "Current material European energy-security and sanctions implementation.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "energy.lng_imports",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "restricts",
+          "direction": "contracts",
+          "status": "in_force",
+          "status_date": "2027-01-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Legal phase-out does not establish observed price effects or complete elimination of Russian pipeline gas.",
+          "text": "The EU prohibition on long-term Russian LNG import contracts took effect on 1 January 2027.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "link:https://news.google.com/rss/articles/CBMilAFBVV95cUxQX185VEppWndmOHhvTG1ObTZ2T0pXU0VTWjFsQUxnZWsxRWFlWkcteHFyendOWkRERWtLMWRKSHZ6MVlCdVlIcmdPLU92c2Judl9JUWNvekVGM1A0QXJBYTY3Z2dUUUlKbTd2dU1fM0dDdngwQ0hROEE0VjBUaUxRQkpsWkp0Q1ZTTjRMVWxnMEVXVHg1?oc=5",
+      "source_hash": "451ba378",
+      "identity_hash": "46517920f684c1d8",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://news.google.com/rss/articles/CBMilAFBVV95cUxQX185VEppWndmOHhvTG1ObTZ2T0pXU0VTWjFsQUxnZWsxRWFlWkcteHFyendOWkRERWtLMWRKSHZ6MVlCdVlIcmdPLU92c2Judl9JUWNvekVGM1A0QXJBYTY3Z2dUUUlKbTd2dU1fM0dDdngwQ0hROEE0VjBUaUxRQkpsWkp0Q1ZTTjRMVWxnMEVXVHg1?oc=5 did not expose the document."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title plus EPRS December 2026 returned briefing 799354; opened substantive briefing and verified signing against Council summit statement."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "matching_news_or_official_text",
+            "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)799354?locale=EN",
+            "title": "The EU-India free trade agreement",
+            "evidence_used": true
+          },
+          {
+            "kind": "official_summit_statement",
+            "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/16/",
+            "title": "EU-India leaders’ meeting",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Exact title plus EPRS December 2026 returned briefing 799354; opened substantive briefing and verified signing against Council summit statement."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "C",
+        "reason_code": "C_SUBSTANTIVE_DEVELOPMENT",
+        "reason": "Current major EU trade diversification and market-access development."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU and India sign free trade agreement",
+      "reader_what": "The EU and India signed their free trade agreement on 16 December, pending European Parliament consent.",
+      "reader_why": "The agreement expands potential market-access options and supports diversification of European trading relationships.",
+      "reader_more": "The EPRS briefing identifies tariff liberalisation and market-access commitments across major sectors. Investment protection and geographical indications remain separate negotiations. The briefing highlights diversification motivations.",
+      "deep_analysis": {
+        "work_kind": "news report or official briefing",
+        "research_question": "",
+        "main_finding": "The EU and India signed their free trade agreement on 16 December, pending European Parliament consent.",
+        "method_or_basis": "Official European Parliament Research Service briefing and EU leaders’ meeting account.",
+        "qualification": "Signature is not full entry into force; predicted opportunities are not observed trade outcomes.",
+        "radar_relevance": "Current major EU trade diversification and market-access development.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "trade.agreement",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union and India",
+            "class": "other"
+          },
+          "mechanism": "partners",
+          "direction": "expands",
+          "status": "announced",
+          "status_date": "2026-12-16",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "action",
+          "qualification": "Signature is not full entry into force; predicted opportunities are not observed trade outcomes.",
+          "text": "The EU and India signed their free trade agreement on 16 December, pending European Parliament consent.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:64aa35c3688625d1",
+      "source_hash": "2001fa2b",
+      "identity_hash": "9e86de66f41f212a",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "official_full_document",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "JRC149492 repository returned temporary service-unavailable notice until 4 January."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title plus JRC149492 located official cached repository record and PDF bitstream; opened original matching eight-page PDF."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "official_pdf",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC149492/JRC149492_01.pdf",
+            "title": "EU’s strategic autonomy in a resource-constrained world - Solutions for a more independent and resilient EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Official PDF and repository metadata independently matched document number; repository lists December publication and four editors separately."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct EU economic-security strategy and resource-dependency policy analysis."
+      },
+      "metadata_correction": {
+        "fields": {
+          "date": "2026-12-01",
+          "authors": "Luisa Marelli, Matteo Trane, Steve Borchardt, Chiara Gastaldi, Michael John Bennett, Fabrice Mathieux, David Pennington",
+          "source": "European Commission Joint Research Centre",
+          "type": "policy brief"
+        },
+        "unset": [],
+        "reason": "Official JRC149492 repository metadata identifies the December 1, 2026 issue date, seven named authors and separate editorial credits; official PDF identifies the Science for Policy brief."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "JRC identifies three pathways for European resource resilience",
+      "reader_what": "The JRC proposes protecting natural capital, lowering resource demand and scaling responsible innovation to strengthen strategic autonomy.",
+      "reader_why": "Lower primary-resource demand and stronger domestic resource capacity can reduce vulnerability to external disruptions.",
+      "reader_more": "The policy brief identifies efficient resource use and recycling as complements to external supply diversification. It emphasizes deployment conditions, including finance, markets, regulation and data. Its historical value is the broader framing of resource resilience beyond import substitution.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The JRC proposes protecting natural capital, lowering resource demand and scaling responsible innovation to strengthen strategic autonomy.",
+        "method_or_basis": "Referenced JRC Science for Policy brief, part II of three; syntheses of resource and circularity studies with policy recommendations.",
+        "qualification": "Recommendations and mechanisms, not realized impacts; does not advocate self-sufficiency.",
+        "radar_relevance": "Direct EU economic-security strategy and resource-dependency policy analysis.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.strategy",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Commission Joint Research Centre",
+            "class": "eu_body"
+          },
+          "mechanism": "advocates",
+          "direction": "expands",
+          "status": "proposed",
+          "status_date": "2026-12-01",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "advocacy",
+          "qualification": "Recommendations and mechanisms, not realized impacts; does not advocate self-sufficiency.",
+          "text": "The JRC proposes protecting natural capital, lowering resource demand and scaling responsible innovation to strengthen strategic autonomy.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:23830473edaac8c6",
+      "source_hash": "4887a049",
+      "identity_hash": "bd4a3e08bcefa1e2",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original issuing site https://celis.institute/the-eu-anti-coercion-regulation-a-new-tool-against-economic-pressure/ and inspected matching article alongside substantive package text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://celis.institute/the-eu-anti-coercion-regulation-a-new-tool-against-economic-pressure/",
+            "title": "The EU Anti-Coercion Instrument: How It Works | CELIS",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original publisher page and matching supplied primary text inspected."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Direct economic-security toolbox subject; review whether the practitioner guide meets the high-quality completed evidence-led study threshold."
+      },
+      "metadata_correction": {
+        "fields": {
+          "title": "The EU Anti-Coercion Regulation: A New Tool Against Economic Pressure",
+          "authors": "Georgia Tzifa, Mariia Shulha",
+          "source": "CELIS Blog",
+          "type": "legal commentary"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU Anti-Coercion Regulation procedures and business exposure",
+      "reader_what": "The regulation enables a structured EU response to third-country trade or investment coercion, emphasizing dialogue before countermeasures.",
+      "reader_why": "The legal mechanism links threatened sovereign policy interference to a structured trade response.",
+      "reader_more": "The practitioners describe the statutory investigation, Council determination and potential Union response measures. They assess hypothetical business implications and recommend preparation. This is a historical practitioner interpretation rather than a record of actual enforcement.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The regulation enables a structured EU response to third-country trade or investment coercion, emphasizing dialogue before countermeasures.",
+        "method_or_basis": "Legal explainer and client-alert adaptation discussing Regulation (EU) 2023/2675 and its procedures.",
+        "qualification": "Non-peer-reviewed practitioner commentary; potential business costs are not measured effects.",
+        "radar_relevance": "Direct economic-security toolbox subject; review whether the practitioner guide meets the high-quality completed evidence-led study threshold.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "coercion.anti_coercion_instrument",
+          "secondary_objects": [],
+          "actor": {
+            "name": "European Union",
+            "class": "eu_body"
+          },
+          "mechanism": "governs",
+          "direction": "becomes_conditional",
+          "status": "observation",
+          "status_date": "2025-05-19",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Non-peer-reviewed practitioner commentary; potential business costs are not measured effects.",
+          "text": "The regulation enables a structured EU response to third-country trade or investment coercion, emphasizing dialogue before countermeasures.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:419685734b441c9b",
+      "source_hash": "b50e9390",
+      "identity_hash": "4e24764cabbfde04",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Web open of https://doi.org/10.1111/jcms.13670 did not expose the document."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Inspected supplied source extract from https://content.openalex.org/works/W4401468778.pdf; publication header and substantive text match the assigned work."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W4401468778.pdf",
+            "title": "More or Less Borrell? A Critical Analysis of Josep Borrell as the European Union's High Representative",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Substantive primary-source extract in the package, not claimed as a fresh full-text download. Bibliographic header and research content checked against the assignment."
+      },
+      "admission": {
+        "decision": "review",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Substantive economic-security policy case within a wider foreign-policy leadership study; scope merits human adjudication."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Borrell and the integration of EU energy and foreign policy",
+      "reader_what": "The authors identify REPowerEU as a vehicle for incorporating energy security into EU foreign policy during Borrell’s tenure.",
+      "reader_why": "REPowerEU connected energy diversification and strategic autonomy to EU foreign policy responses.",
+      "reader_more": "The study reviews Borrell’s leadership from 2019 to 2024 across multiple crises. REPowerEU is one significant policy case, but the article’s broader focus is the High Representative’s role. It provides historical context for institutional coordination.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The authors identify REPowerEU as a vehicle for incorporating energy security into EU foreign policy during Borrell’s tenure.",
+        "method_or_basis": "Qualitative review of policy developments and leadership performance, including REPowerEU.",
+        "qualification": "Interpretive leadership analysis; no independent causal estimate of reduced energy dependence.",
+        "radar_relevance": "Substantive economic-security policy case within a wider foreign-policy leadership study; scope merits human adjudication.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.toolbox_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Josep Borrell and European Commission",
+            "class": "eu_body"
+          },
+          "mechanism": "aligns",
+          "direction": "expands",
+          "status": "observation",
+          "status_date": "2024-08-09",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Interpretive leadership analysis; no independent causal estimate of reduced energy dependence.",
+          "text": "The authors identify REPowerEU as a vehicle for incorporating energy security into EU foreign policy during Borrell’s tenure.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:38d7005ddc9c9d3d",
+      "source_hash": "e6bb57b9",
+      "identity_hash": "00e86406c251819b",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original issuing site https://celis.institute/the-eu-anti-coercion-instrument-anti-what-exactly/ and inspected matching article alongside substantive package text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://celis.institute/the-eu-anti-coercion-instrument-anti-what-exactly/",
+            "title": "The EU Anti-Coercion Instrument: Anti-What, Exactly? - CELIS Institute",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original publisher page and matching supplied primary text inspected."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct historical analysis of the EU economic-security toolbox and its international legal scope."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "J. Schäffer",
+          "source": "CELIS Blog",
+          "type": "legal commentary"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Legal boundaries of the EU Anti-Coercion Instrument",
+      "reader_what": "The legal analysis identifies uncertainty about how EU-defined economic coercion relates to international law and permissible countermeasures.",
+      "reader_why": "Legal uncertainty may constrain which countermeasures can be justified under the instrument.",
+      "reader_more": "The author examines the instrument’s meaning of coercion and the boundaries of sovereign choice and international responsibility. Future application could clarify uncertain legal concepts, but the article does not establish that it has done so.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The legal analysis identifies uncertainty about how EU-defined economic coercion relates to international law and permissible countermeasures.",
+        "method_or_basis": "Doctrinal analysis of Regulation 2023/2675, international law, cases and scholarly sources.",
+        "qualification": "Named expert blog analysis rather than judicial ruling; prospective legal interpretation.",
+        "radar_relevance": "Direct historical analysis of the EU economic-security toolbox and its international legal scope.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "coercion.anti_coercion_instrument",
+          "secondary_objects": [],
+          "actor": {
+            "name": "J. Schäffer",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "observation",
+          "status_date": "2024-02-19",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Named expert blog analysis rather than judicial ruling; prospective legal interpretation.",
+          "text": "The legal analysis identifies uncertainty about how EU-defined economic coercion relates to international law and permissible countermeasures.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:1bad4810ed023149",
+      "source_hash": "87d02cdf",
+      "identity_hash": "53902487112af222",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original issuing site https://celis.institute/the-european-unions-anti-coercion-instrument-a-closer-look-at-decision-making-under-a-politicized-trade-instrument/ and inspected matching article alongside substantive package text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://celis.institute/the-european-unions-anti-coercion-instrument-a-closer-look-at-decision-making-under-a-politicized-trade-instrument/",
+            "title": "The European Union’s Anti-Coercion Instrument – A Closer Look at Decision-Making under a Politicized Trade Instrument - CELIS Institute",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original publisher page and matching supplied primary text inspected."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_SOURCE_ACCOUNTABILITY_LIMITED",
+        "reason": "Relevant policy subject, but anonymous interpretive blog commentary is not an adequately accountable evidence product for admission."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "CELIS Blog",
+          "type": "legal commentary"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU anti-coercion decision-making presents institutional trade-offs",
+      "reader_what": "The article argues that Council involvement in the coercion determination could make the instrument slower but more politically legitimate.",
+      "reader_why": "",
+      "reader_more": "It discusses the competence compromise and the Council’s qualified-majority decision. The argument about slower action is prospective and the author is not publicly identified.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The article argues that Council involvement in the coercion determination could make the instrument slower but more politically legitimate.",
+        "method_or_basis": "Unattributed legal commentary using legislative text and case citations.",
+        "qualification": "Author details are held by editors, but anonymous commentary does not provide sufficient accountable evidence or observed effects.",
+        "radar_relevance": "Relevant policy subject, but anonymous interpretive blog commentary is not an adequately accountable evidence product for admission.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:0357951b810085ea",
+      "source_hash": "d40772e7",
+      "identity_hash": "8246eaef123d1a95",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original issuing site https://celis.institute/the-anti-coercion-instrument-the-practical-repercussions-of-the-acis-entry-into-force-part-ii/ and inspected matching article alongside substantive package text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://celis.institute/the-anti-coercion-instrument-the-practical-repercussions-of-the-acis-entry-into-force-part-ii/",
+            "title": "The Anti-Coercion Instrument – The Practical Repercussions of the ACI’s Entry into Force (Part II) - CELIS Institute",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original publisher page and matching supplied primary text inspected."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct analysis of the EU economic-security toolbox and its interaction with rules-based trade obligations."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Anh Nguyen",
+          "source": "CELIS Blog",
+          "type": "legal commentary"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "EU anti-coercion countermeasures may face WTO disputes",
+      "reader_what": "The author argues that EU countermeasures under the Anti-Coercion Instrument could trigger WTO dispute settlement obligations.",
+      "reader_why": "Possible WTO litigation can constrain the legal design and deployment of EU response measures.",
+      "reader_more": "The legal analysis compares potential Annex I responses with WTO substantive and procedural obligations. It questions whether customary countermeasure arguments eliminate WTO jurisdiction. This supplies historical context for legal constraints on economic coercion responses.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The author argues that EU countermeasures under the Anti-Coercion Instrument could trigger WTO dispute settlement obligations.",
+        "method_or_basis": "Doctrinal legal analysis of WTO agreements, DSU Article 23, international countermeasure law and relevant cases.",
+        "qualification": "Author’s legal interpretation, not a binding judgment or observed WTO dispute under the instrument.",
+        "radar_relevance": "Direct analysis of the EU economic-security toolbox and its interaction with rules-based trade obligations.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "coercion.anti_coercion_instrument",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Anh Nguyen",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "observation",
+          "status_date": "2024-01-12",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Author’s legal interpretation, not a binding judgment or observed WTO dispute under the instrument.",
+          "text": "The author argues that EU countermeasures under the Anti-Coercion Instrument could trigger WTO dispute settlement obligations.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:6e6ea4a8097cf7d3",
+      "source_hash": "cb5cec36",
+      "identity_hash": "462da202cfd69f1d",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original issuing site https://celis.institute/the-anti-coercion-instrument-the-practical-repercussions-of-the-acis-entry-into-force-part-i/ and inspected matching article alongside substantive package text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://celis.institute/the-anti-coercion-instrument-the-practical-repercussions-of-the-acis-entry-into-force-part-i/",
+            "title": "The Anti-Coercion Instrument – The Practical Repercussions of the ACI’s Entry into Force (Part I) - CELIS Institute",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original publisher page and matching supplied primary text inspected."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct substantive historical analysis of the EU anti-coercion toolbox and legal conditions."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Anh Nguyen",
+          "source": "CELIS Blog",
+          "type": "legal commentary"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Anti-coercion measures face uncertain international legal foundations",
+      "reader_what": "The author argues that the EU instrument’s concept of economic coercion is difficult to reconcile with existing non-intervention doctrine.",
+      "reader_why": "Uncertainty over what constitutes unlawful intervention affects the legal basis for countermeasures.",
+      "reader_more": "The analysis examines the difference between economic pressure and prohibited intervention, including pressure on private operators. It argues that invoking countermeasures entails legal uncertainty. This is historical legal context for implementing the instrument.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The author argues that the EU instrument’s concept of economic coercion is difficult to reconcile with existing non-intervention doctrine.",
+        "method_or_basis": "Doctrinal analysis of international law, ICJ case law and the EU Anti-Coercion Regulation.",
+        "qualification": "Author’s legal interpretation of unsettled doctrine, not a binding legal judgment.",
+        "radar_relevance": "Direct substantive historical analysis of the EU anti-coercion toolbox and legal conditions.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "coercion.anti_coercion_instrument",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Anh Nguyen",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_conditional",
+          "status": "observation",
+          "status_date": "2024-01-10",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Author’s legal interpretation of unsettled doctrine, not a binding legal judgment.",
+          "text": "The author argues that the EU instrument’s concept of economic coercion is difficult to reconcile with existing non-intervention doctrine.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:b9fa02943749d491",
+      "source_hash": "24bc8cf2",
+      "identity_hash": "4f1537e7acbad027",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original issuing site https://celis.institute/the-anti-coercion-instrument-has-been-adopted/ and inspected matching article alongside substantive package text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://celis.institute/the-anti-coercion-instrument-has-been-adopted/",
+            "title": "The Anti-Coercion Instrument has been adopted - CELIS Institute",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original publisher page and matching supplied primary text inspected."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct EU economic-security instrument institutional competence and accountability analysis."
+      },
+      "metadata_correction": {
+        "fields": {
+          "authors": "Thomas Verellen",
+          "source": "CELIS Blog",
+          "type": "legal commentary"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Anti-coercion instrument raises democratic accountability questions",
+      "reader_what": "The author argues that the adopted instrument grants executive powers without sufficient European Parliament control.",
+      "reader_why": "Trade countermeasures involve discretionary choices with political and redistributive consequences.",
+      "reader_more": "The analysis compares the final Council role with the Commission’s original proposal. It advocates legislative oversight of coercion determinations and discusses discretion in adopting measures. It is a historical institutional critique of the initial design.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The author argues that the adopted instrument grants executive powers without sufficient European Parliament control.",
+        "method_or_basis": "Doctrinal and institutional analysis of legislative proposal, adopted regulation and EU delegated powers.",
+        "qualification": "Normative assessment, not an observed enforcement outcome; the article predates entry into force.",
+        "radar_relevance": "Direct EU economic-security instrument institutional competence and accountability analysis.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "econsec.toolbox_coordination",
+          "secondary_objects": [],
+          "actor": {
+            "name": "Thomas Verellen",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "becomes_contested",
+          "status": "observation",
+          "status_date": "2023-10-30",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Normative assessment, not an observed enforcement outcome; the article predates entry into force.",
+          "text": "The author argues that the adopted instrument grants executive powers without sufficient European Parliament control.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:90aa96d6c9f982e2",
+      "source_hash": "7d72dc40",
+      "identity_hash": "53cc01d95eb9d5f5",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original issuing site https://doi.org/10.1111/jcms.13389 and inspected matching article alongside substantive package text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://content.openalex.org/works/W4286213286.pdf",
+            "title": "After Merkel – The 2021 German Election and its Implications for European Union Politics",
+            "evidence_used": true
+          },
+          {
+            "kind": "publisher_full_text",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1111/jcms.13389",
+            "title": "After Merkel – The 2021 German Election and its Implications for European Union Politics",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original publisher page and matching supplied primary text inspected."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Central topic is German electoral politics and European integration, not economic-security instruments or strategic dependency."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "German coalition positions on EU integration after Merkel",
+      "reader_what": "The study identifies coalition agreement on deeper EU decision-making integration and common security and defence policy.",
+      "reader_why": "",
+      "reader_more": "It examines the 2021 election, party manifestos and coalition agreement. Fiscal capacity and European investment are discussed as dimensions of EU political integration.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The study identifies coalition agreement on deeper EU decision-making integration and common security and defence policy.",
+        "method_or_basis": "Qualitative analysis of political platforms and coalition commitments.",
+        "qualification": "Prospective political assessment, not measured policy implementation.",
+        "radar_relevance": "Central topic is German electoral politics and European integration, not economic-security instruments or strategic dependency.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:35e9c7b1029e3373",
+      "source_hash": "a44d7359",
+      "identity_hash": "bf492fc518136edb",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_or_substantive_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "DOI resolver 10.1007/s10308-021-00610-w not accessible via web open."
+          },
+          {
+            "step": "official_publisher_or_repository",
+            "outcome": "success",
+            "note": "Direct Springer article page opened; abstract and substantive excerpt from package matched. Retrieved article extract on ResearchGate; RePEc and KU Leuven LIRIAS3472013 corroborate bibliographic identity. Full publisher access not claimed."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://link.springer.com/article/10.1007/s10308-021-00610-w",
+            "title": "A comparative analysis of the role of the state in Chinese, Japanese, and Korean investment in the EU",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Publisher preview, package extract and matching ResearchGate article text returned by search; sufficient for narrow comparison, no complete full text claimed."
+      },
+      "admission": {
+        "decision": "keep",
+        "target_strand": "A",
+        "reason_code": "A_SUBSTANTIVE_EU_RI",
+        "reason": "Direct comparison of state-linked foreign investment in the EU and geoeconomic implications."
+      },
+      "metadata_correction": {
+        "fields": {},
+        "unset": [],
+        "reason": ""
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Chinese state support for EU investment differs from Japanese and Korean models",
+      "reader_what": "The study distinguishes Chinese investment in the EU through stronger state-firm links and economic statecraft.",
+      "reader_why": "Differences in ownership and home-state support matter for assessing European investment exposure.",
+      "reader_more": "The comparative study considers home-state support, ownership and subsidies in China, Japan and South Korea. Chinese firms’ relationships with the state are identified as qualitatively different. It offers historical context for EU investment security concerns.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The study distinguishes Chinese investment in the EU through stronger state-firm links and economic statecraft.",
+        "method_or_basis": "Comparative policy and institutional analysis of East Asian outward investment; publisher abstract, substantive excerpt and article text extract inspected.",
+        "qualification": "Qualitative comparative findings; available excerpts do not establish causal effects or imply every Chinese investment is state-directed.",
+        "radar_relevance": "Direct comparison of state-linked foreign investment in the EU and geoeconomic implications.",
+        "why_supported": true,
+        "confidence": "medium"
+      },
+      "claims": [
+        {
+          "object": "fdi.inbound_flows",
+          "secondary_objects": [],
+          "actor": {
+            "name": "China, Japan and South Korea",
+            "class": "other"
+          },
+          "mechanism": "assesses",
+          "direction": "mixed",
+          "status": "observation",
+          "status_date": "2021-05-21",
+          "scope": {
+            "level": "eu",
+            "countries": []
+          },
+          "kind": "diagnosis",
+          "qualification": "Qualitative comparative findings; available excerpts do not establish causal effects or imply every Chinese investment is state-directed.",
+          "text": "The study distinguishes Chinese investment in the EU through stronger state-firm links and economic statecraft.",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "record_key": "historical:id:8401c31bdf5a503e",
+      "source_hash": "a9a4058a",
+      "identity_hash": "87f52c727067e292",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_primary",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "success",
+            "note": "Opened original issuing site https://defence-industry-space.ec.europa.eu/pact-skills-launch-large-scale-skills-partnership-space-sector-2023-04-25_en and inspected matching article alongside substantive package text."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "package_primary_source_excerpt",
+            "url": "https://defence-industry-space.ec.europa.eu/pact-skills-launch-large-scale-skills-partnership-space-sector-2023-04-25_en",
+            "title": "Pact for Skills: Launch of large-scale Skills Partnership in the space sector",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Original publisher page and matching supplied primary text inspected."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "Relevant strategic capability initiative but historical archive requires substantive structural evidence or study, not a programme-launch announcement."
+      },
+      "metadata_correction": {
+        "fields": {
+          "date": "2023-04-25",
+          "type": "official announcement"
+        },
+        "unset": [],
+        "reason": "Publisher article header in supplied primary source supports correction."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "European space-sector skills partnership launched",
+      "reader_what": "The Commission announced a partnership to develop workforce skills for space data, services and applications in April 2023.",
+      "reader_why": "",
+      "reader_more": "The initiative links industry, training centres and academia and complements existing aerospace and defence partnerships. The announcement presents aims rather than assessed outcomes.",
+      "deep_analysis": {
+        "work_kind": "official announcement",
+        "research_question": "",
+        "main_finding": "The Commission announced a partnership to develop workforce skills for space data, services and applications in April 2023.",
+        "method_or_basis": "Official Commission news announcement on partnership launch.",
+        "qualification": "No evidence of actual workforce gains or capability impact; stated future market projection is not an outcome.",
+        "radar_relevance": "Relevant strategic capability initiative but historical archive requires substantive structural evidence or study, not a programme-launch announcement.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    },
+    {
+      "record_key": "historical:id:6743632d381524ff",
+      "source_hash": "3db44c9e",
+      "identity_hash": "cbeb88410e3490a4",
+      "verification": {
+        "identity_verified": true,
+        "evidence_depth": "full_text_repository_copy",
+        "retrieval_attempts": [
+          {
+            "step": "supplied_url",
+            "outcome": "failed",
+            "note": "Original Penn State eLibrary PDF URL not accessible via web open."
+          },
+          {
+            "step": "exact_title",
+            "outcome": "success",
+            "note": "Exact title plus author located author-hosted published PDF, Penn State repository listing and Tilburg university listing. Opened matching full article and read abstract, study scope and EU data transfer discussion."
+          }
+        ],
+        "recovered_sources": [
+          {
+            "kind": "author_hosted_published_article",
+            "url": "https://pernot-leplay.com/wp-content/uploads/2020/05/China-Approach-on-Data-Privacy-Law_-A-Third-Way-Between-the-US-and-the-EU_Emmanuel-Pernot-Leplay.pdf",
+            "title": "China's Approach on Data Privacy Law: A Third Way Between the U.S. and the E.U.?",
+            "evidence_used": true
+          }
+        ],
+        "verification_note": "Author-hosted published PDF matched Penn State journal, volume 8 issue 1, May 2020, author and title."
+      },
+      "admission": {
+        "decision": "drop",
+        "target_strand": "A",
+        "reason_code": "A_NO_CENTRAL_ECONSEC_MECHANISM",
+        "reason": "EU is a comparator and cross-border data safeguards are discussed, but the main subject is Chinese consumer privacy, not a central European economic-security mechanism."
+      },
+      "metadata_correction": {
+        "fields": {
+          "source": "Penn State Journal of Law & International Affairs",
+          "date": "2020-05"
+        },
+        "unset": [],
+        "reason": "Author-hosted published PDF cover and Penn State journal citation identify May 2020 and the full journal name."
+      },
+      "duplicate": {
+        "status": "unique",
+        "duplicate_of": "",
+        "reason": ""
+      },
+      "reader_title": "Chinese consumer data privacy partly converged toward European rules",
+      "reader_what": "The author finds partial convergence with EU consumer privacy rules alongside China’s distinctive state surveillance and cybersecurity framework.",
+      "reader_why": "",
+      "reader_more": "The comparison reviews Chinese, EU and US data protection law as of 2020. It also discusses safeguards for EU-to-China data flows and prospective AI regulation. The central inquiry concerns China’s privacy-law development.",
+      "deep_analysis": {
+        "work_kind": "research article",
+        "research_question": "",
+        "main_finding": "The author finds partial convergence with EU consumer privacy rules alongside China’s distinctive state surveillance and cybersecurity framework.",
+        "method_or_basis": "Comparative doctrinal legal analysis of data privacy, legislation and standards, with author-hosted published article.",
+        "qualification": "Historical legal snapshot preceding later Chinese privacy legislation; future implications are speculative.",
+        "radar_relevance": "EU is a comparator and cross-border data safeguards are discussed, but the main subject is Chinese consumer privacy, not a central European economic-security mechanism.",
+        "why_supported": false,
+        "confidence": "medium"
+      },
+      "claims": []
+    }
+  ]
+}
